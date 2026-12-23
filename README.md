@@ -1,18 +1,17 @@
 # Cyber incident catalogue
 
-An Australia-first index of publicly reported cyber incidents, grouped by related event and ordered by most recent material update. International entries are included when especially significant. The catalogue is curated, not exhaustive, and is not an official register.
+[**Search the catalogue**](https://adrianiam.github.io/hack-updates/)
 
-## View the catalogue
+Find public reports of data breaches, cyberattacks and service disruptions from **November 2026** onwards. The catalogue focuses on Australia and includes selected major incidents overseas.
 
-The site is a static single page and needs no build tools, packages, account keys or backend.
+Search for an organisation or filter by location, sector or the type of information affected. The latest updates appear first. Open **Update history** to see what changed and follow the links to the original reports.
 
-- GitHub Pages: enable **Settings → Pages → Build and deployment → Deploy from a branch → main → / (root) → Save**. Once deployment finishes the project URL is https://adrianiam.github.io/hack-updates/.
-- Local preview: download or clone this repository and run `python3 -m http.server 8000` from its root. Open http://localhost:8000/. Opening index.html directly as a local file may prevent JSON loading because of browser file restrictions.
-- Search across organisations, summaries, affected information, location and history; combine filters by location, sector, incident type, status and information affected. Latest-update-first is default; first-known-report and alphabetic sorting are available.
-- Download the current raw dataset using the link on the page.
+## Reading an entry
 
-## Updates and evidence
+- **First reported** is the earliest public report included here. The incident may have happened earlier.
+- Several organisations can share one entry if the same supplier was affected.
+- A service may go offline as a precaution. That alone doesn’t mean anyone accessed personal information.
 
-`incidents.json` is the only file that needs regular data updates. It contains a UTC `updatedAt` and an `incidents` array. Each item has a stable `id`, `organisation`, `country`, `sector`, `type`, `status`, `firstReported`, `lastUpdated`, `summary`, `affected`, `tags`, `sources` and `updates`. Sources are objects with `title` and public `url`; updates contain a date, text and sources. Dates represent public report or update dates captured in the catalogue, not the incident's occurrence date. Do not mistake record counts for numbers of people.
+This is an independent selection of reports. It may miss incidents, and details can change as investigations continue.
 
-Keep existing IDs and historical updates. Append a dated update for material changes, merge related supplier incidents, don't conflate precautionary outages with confirmed breaches, and never publish personal records, leaked material or operational attack instructions. Prioritise official notices and credible news; state uncertainty where reporting is incomplete. Sort by latest update and then first reported date descending before saving. The page also sorts at render time and fetches the current JSON without cache.
+[View the full dataset (JSON)](incidents.json)

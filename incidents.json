@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:10:00Z",
+  "updatedAt": "2026-12-23T15:13:01Z",
   "incidents": [
     {
       "id": "asic",
@@ -66,39 +66,6 @@
             {
               "title": "Details",
               "url": "https://www.ausleisure.com.au/news/golf-australia-cyber-incident-affects-4405-golfers-across-38-clubs"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "nestle",
-      "organisation": "Nestlé",
-      "country": "Switzerland",
-      "sector": "Retail",
-      "type": "Data breach",
-      "status": "Investigating",
-      "firstReported": "2026-12-23",
-      "lastUpdated": "2026-12-23",
-      "summary": "Over one million emails verified, mainly employees and external guests.",
-      "affected": "Some additional consumer and partner information accessed; full scope unknown.",
-      "tags": [
-        "Personal information"
-      ],
-      "sources": [
-        {
-          "title": "Details",
-          "url": "https://haveibeenpwned.com/Breach/Nestle"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-23",
-          "text": "Over one million emails verified, mainly employees and external guests. Some additional consumer and partner information accessed; full scope unknown.",
-          "sources": [
-            {
-              "title": "Details",
-              "url": "https://haveibeenpwned.com/Breach/Nestle"
             }
           ]
         }
@@ -500,13 +467,68 @@
       ]
     },
     {
+      "id": "nestle",
+      "organisation": "Nestlé",
+      "country": "Switzerland",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-11",
+      "lastUpdated": "2026-12-23",
+      "summary": "Over one million emails verified, mainly employees and external guests.",
+      "affected": "Some additional consumer and partner information accessed; full scope unknown.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Details",
+          "url": "https://haveibeenpwned.com/Breach/Nestle"
+        },
+        {
+          "title": "The Nightly’s timeline of Australian incidents",
+          "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+        },
+        {
+          "title": "BleepingComputer on Nestlé’s response",
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-23",
+          "text": "Over one million emails verified, mainly employees and external guests. Some additional consumer and partner information accessed; full scope unknown.",
+          "sources": [
+            {
+              "title": "Details",
+              "url": "https://haveibeenpwned.com/Breach/Nestle"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Nestlé confirmed access to employee information and some consumer and partner data. The impact on people in Australia was unclear.",
+          "sources": [
+            {
+              "title": "The Nightly’s timeline of Australian incidents",
+              "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+            },
+            {
+              "title": "BleepingComputer on Nestlé’s response",
+              "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "yotpo",
       "organisation": "Yotpo – Australian retailers",
       "country": "Australia",
       "sector": "Retail",
       "type": "Supplier breach",
       "status": "Confirmed",
-      "firstReported": "2026-12-17",
+      "firstReported": "2026-12-10",
       "lastUpdated": "2026-12-23",
       "summary": "Shared provider breach affected Kathmandu, Rip Curl, Sportscraft, Purebaby, Bonds, Kmart, IKEA, Maggie Beer, The Hamper Emporium and Gifts Australia.",
       "affected": "Names, contacts and orders depending on brand; total unknown.",
@@ -599,6 +621,36 @@
               "url": "https://www.yotpo.com/blog/notice-of-security-incident/"
             }
           ]
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Yotpo said independent specialists had confirmed that the unauthorised access was contained.",
+          "sources": [
+            {
+              "title": "Yotpo’s notice",
+              "url": "https://www.yotpo.com/blog/notice-of-security-incident/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "text": "Yotpo sent affected merchants reports identifying which store and shopper data was involved.",
+          "sources": [
+            {
+              "title": "Yotpo’s notice",
+              "url": "https://www.yotpo.com/blog/notice-of-security-incident/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Yotpo alerted merchants to claims of unauthorised access to data held by its service.",
+          "sources": [
+            {
+              "title": "Yotpo’s notice",
+              "url": "https://www.yotpo.com/blog/notice-of-security-incident/"
+            }
+          ]
         }
       ]
     },
@@ -678,48 +730,6 @@
             {
               "title": "Company update",
               "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "flight-centre",
-      "organisation": "Flight Centre",
-      "country": "Australia",
-      "sector": "Travel",
-      "type": "Supplier breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-22",
-      "lastUpdated": "2026-12-22",
-      "summary": "Passport replacement offer for impacted adults; passports still valid.",
-      "affected": "Some children's passport details and other identifiers exposed.",
-      "tags": [
-        "Personal information",
-        "Identity documents"
-      ],
-      "sources": [
-        {
-          "title": "Flight Centre update",
-          "url": "https://www.fctgl.com/news/unusual-activity-in-a-third-party-booking-system"
-        },
-        {
-          "title": "Passport Office advice",
-          "url": "https://www.passports.gov.au/news/flight-centre-travel-group-data-breach"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-22",
-          "text": "Passport replacement offer for impacted adults; passports still valid. Some children's passport details and other identifiers exposed.",
-          "sources": [
-            {
-              "title": "Flight Centre update",
-              "url": "https://www.fctgl.com/news/unusual-activity-in-a-third-party-booking-system"
-            },
-            {
-              "title": "Passport Office advice",
-              "url": "https://www.passports.gov.au/news/flight-centre-travel-group-data-breach"
             }
           ]
         }
@@ -827,65 +837,6 @@
       ]
     },
     {
-      "id": "bazaarvoice",
-      "organisation": "Bazaarvoice – Australian retailers",
-      "country": "Australia",
-      "sector": "Retail",
-      "type": "Supplier breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-18",
-      "lastUpdated": "2026-12-22",
-      "summary": "Shared reviews provider incident impacted Officeworks, Baby Bunting and JB Hi-Fi.",
-      "affected": "Customer emails, review or order identifiers; passwords and payment details unaffected.",
-      "tags": [
-        "Personal information"
-      ],
-      "sources": [
-        {
-          "title": "JB Hi-Fi",
-          "url": "https://7news.com.au/news/cyber-attack/jb-hi-fi-customers-caught-up-in-cyber-breach-impacting-hundreds-of-businesses-across-australia-c-23329954"
-        },
-        {
-          "title": "Baby Bunting notice",
-          "url": "https://investors.babybunting.com.au/cyber-security"
-        },
-        {
-          "title": "Officeworks statement",
-          "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/bazaarvoice_media_release.pdf#page=1"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-22",
-          "text": "Shared reviews provider incident impacted Officeworks, Baby Bunting and JB Hi-Fi. Customer emails, review or order identifiers; passwords and payment details unaffected.",
-          "sources": [
-            {
-              "title": "JB Hi-Fi",
-              "url": "https://7news.com.au/news/cyber-attack/jb-hi-fi-customers-caught-up-in-cyber-breach-impacting-hundreds-of-businesses-across-australia-c-23329954"
-            },
-            {
-              "title": "Baby Bunting notice",
-              "url": "https://investors.babybunting.com.au/cyber-security"
-            },
-            {
-              "title": "Officeworks statement",
-              "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/bazaarvoice_media_release.pdf#page=1"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-18",
-          "text": "Baby Bunting confirmed supplier breach.",
-          "sources": [
-            {
-              "title": "investors.babybunting.com.au",
-              "url": "https://investors.babybunting.com.au/cyber-security"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "woolworths-au",
       "organisation": "Woolworths Australia",
       "country": "Australia",
@@ -928,6 +879,10 @@
         {
           "title": "announcements.asx.com.au",
           "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vcyp89z1rc9.pdf"
+        },
+        {
+          "title": "Woolworths ASX announcement on the second incident",
+          "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf#page=2"
         }
       ],
       "updates": [
@@ -992,6 +947,16 @@
           ]
         },
         {
+          "date": "2026-12-08",
+          "text": "Woolworths reported a second incident. It isolated systems and suspended online shopping and Everyday Rewards while stores remained open.",
+          "sources": [
+            {
+              "title": "Woolworths ASX announcement on the second incident",
+              "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf#page=2"
+            }
+          ]
+        },
+        {
           "date": "2026-12-04",
           "text": "Initial Australian customer database access disclosed.",
           "sources": [
@@ -1004,33 +969,182 @@
       ]
     },
     {
-      "id": "fdr-register",
-      "organisation": "Family Dispute Resolution Register",
+      "id": "bazaarvoice",
+      "organisation": "Bazaarvoice – Australian retailers",
       "country": "Australia",
-      "sector": "Government",
-      "type": "Data breach",
-      "status": "Investigating",
-      "firstReported": "2026-12-21",
-      "lastUpdated": "2026-12-21",
-      "summary": "Practitioner records accessed without authorisation; notifications underway.",
-      "affected": "Contact, address and DOB information possibly involved; around 2,500 entries held, not affected count; no client or financial records.",
+      "sector": "Retail",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-11-30",
+      "lastUpdated": "2026-12-22",
+      "summary": "A breach at product review provider Bazaarvoice affected customers of Sparky Direct, Officeworks, Baby Bunting and JB Hi-Fi in Australia, and Noel Leeming in New Zealand.",
+      "affected": "Depending on the retailer, details included names, emails, order numbers and purchase information. The notices excluded passwords and payment details.",
       "tags": [
         "Personal information"
       ],
       "sources": [
         {
-          "title": "Official statement",
-          "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement"
+          "title": "JB Hi-Fi",
+          "url": "https://7news.com.au/news/cyber-attack/jb-hi-fi-customers-caught-up-in-cyber-breach-impacting-hundreds-of-businesses-across-australia-c-23329954"
+        },
+        {
+          "title": "Baby Bunting notice",
+          "url": "https://investors.babybunting.com.au/cyber-security"
+        },
+        {
+          "title": "Officeworks statement",
+          "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/bazaarvoice_media_release.pdf#page=1"
+        },
+        {
+          "title": "Cyber Daily on the Noel Leeming notification",
+          "url": "https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach"
+        },
+        {
+          "title": "Sparky Direct customer notice",
+          "url": "https://www.sparkydirect.com.au/security-notice"
         }
       ],
       "updates": [
         {
-          "date": "2026-12-21",
-          "text": "Practitioner records accessed without authorisation; notifications underway. Contact, address and DOB information possibly involved; around 2,500 entries held, not affected count; no client or financial records.",
+          "date": "2026-12-22",
+          "text": "Shared reviews provider incident impacted Officeworks, Baby Bunting and JB Hi-Fi. Customer emails, review or order identifiers; passwords and payment details unaffected.",
           "sources": [
             {
-              "title": "Official statement",
-              "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement"
+              "title": "JB Hi-Fi",
+              "url": "https://7news.com.au/news/cyber-attack/jb-hi-fi-customers-caught-up-in-cyber-breach-impacting-hundreds-of-businesses-across-australia-c-23329954"
+            },
+            {
+              "title": "Baby Bunting notice",
+              "url": "https://investors.babybunting.com.au/cyber-security"
+            },
+            {
+              "title": "Officeworks statement",
+              "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/bazaarvoice_media_release.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Baby Bunting confirmed supplier breach.",
+          "sources": [
+            {
+              "title": "investors.babybunting.com.au",
+              "url": "https://investors.babybunting.com.au/cyber-security"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Sparky Direct warned that data linked to the incident was circulating online and said the types of information affected had not changed.",
+          "sources": [
+            {
+              "title": "Sparky Direct customer notice",
+              "url": "https://www.sparkydirect.com.au/security-notice"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Sparky Direct emailed about 17,300 customers about exposure of order information shared with the review platform.",
+          "sources": [
+            {
+              "title": "Sparky Direct customer notice",
+              "url": "https://www.sparkydirect.com.au/security-notice"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "text": "New Zealand retailer Noel Leeming notified customers that information shared with Bazaarvoice had been accessed.",
+          "sources": [
+            {
+              "title": "Cyber Daily on the Noel Leeming notification",
+              "url": "https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flight-centre",
+      "organisation": "Flight Centre",
+      "country": "Australia",
+      "sector": "Travel",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-11-26",
+      "lastUpdated": "2026-12-22",
+      "summary": "Passport replacement offer for impacted adults; passports still valid.",
+      "affected": "Most records contained names, sometimes with travel details. Some included contact details or passport information, including children’s passport details. A few may have included health or mobility information. The company found no evidence of payment data access.",
+      "tags": [
+        "Personal information",
+        "Identity documents",
+        "Health information"
+      ],
+      "sources": [
+        {
+          "title": "Flight Centre update",
+          "url": "https://www.fctgl.com/news/unusual-activity-in-a-third-party-booking-system"
+        },
+        {
+          "title": "Passport Office advice",
+          "url": "https://www.passports.gov.au/news/flight-centre-travel-group-data-breach"
+        },
+        {
+          "title": "Flight Centre ASX announcement",
+          "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf#page=1"
+        },
+        {
+          "title": "The Nightly’s timeline of Australian incidents",
+          "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-22",
+          "text": "Passport replacement offer for impacted adults; passports still valid. Some children's passport details and other identifiers exposed.",
+          "sources": [
+            {
+              "title": "Flight Centre update",
+              "url": "https://www.fctgl.com/news/unusual-activity-in-a-third-party-booking-system"
+            },
+            {
+              "title": "Passport Office advice",
+              "url": "https://www.passports.gov.au/news/flight-centre-travel-group-data-breach"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Flight Centre said its findings were consistent with the initial assessment and outlined support for customers whose passport details were involved.",
+          "sources": [
+            {
+              "title": "Flight Centre customer update",
+              "url": "https://www.fctgl.com/news/unusual-activity-in-a-third-party-booking-system"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Flight Centre reported that it had emailed affected customers to explain what details were exposed and what assistance was available.",
+          "sources": [
+            {
+              "title": "Flight Centre customer notice",
+              "url": "https://www.fctgl.com/news/unusual-activity-in-a-third-party-booking-system"
+            },
+            {
+              "title": "The Nightly’s timeline of Australian incidents",
+              "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "text": "Flight Centre disclosed possible access to a supplier’s accommodation booking system used by Flight Centre, Travel Associates, Cruiseabout and some independent agents.",
+          "sources": [
+            {
+              "title": "Flight Centre ASX announcement",
+              "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf#page=1"
             }
           ]
         }
@@ -1073,6 +1187,60 @@
             {
               "title": "Client notice summary",
               "url": "https://trustnothing.au/blog/isentia-december-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fdr-register",
+      "organisation": "Family Dispute Resolution Register",
+      "country": "Australia",
+      "sector": "Government",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-10",
+      "lastUpdated": "2026-12-21",
+      "summary": "Practitioner records accessed without authorisation; notifications underway.",
+      "affected": "Contact, address and DOB information possibly involved; around 2,500 entries held, not affected count; no client or financial records.",
+      "tags": [
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Official statement",
+          "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-21",
+          "text": "Practitioner records accessed without authorisation; notifications underway. Contact, address and DOB information possibly involved; around 2,500 entries held, not affected count; no client or financial records.",
+          "sources": [
+            {
+              "title": "Official statement",
+              "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "text": "The department said the register had been offline since 11 December for security checks and that it had found no further unauthorised access.",
+          "sources": [
+            {
+              "title": "Attorney-General’s Department statement",
+              "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "text": "The Attorney-General’s Department disclosed unauthorised access to personal information on the register for family dispute resolution practitioners.",
+          "sources": [
+            {
+              "title": "Attorney-General’s Department statement",
+              "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement"
             }
           ]
         }
@@ -1289,47 +1457,6 @@
       ]
     },
     {
-      "id": "coles",
-      "organisation": "Coles",
-      "country": "Australia",
-      "sector": "Retail",
-      "type": "Cyberattack",
-      "status": "Contained",
-      "firstReported": "2026-12-18",
-      "lastUpdated": "2026-12-19",
-      "summary": "November attack disrupted refunds and distribution; three stores lost network access but served customers.",
-      "affected": "No evidence customer, staff or supplier data compromised.",
-      "tags": [
-        "Service disruption"
-      ],
-      "sources": [
-        {
-          "title": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
-        },
-        {
-          "title": "Coles statement",
-          "url": "https://www.colesgroup.com.au/updates"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-19",
-          "text": "November attack disrupted refunds and distribution; three stores lost network access but served customers. No evidence customer, staff or supplier data compromised.",
-          "sources": [
-            {
-              "title": "ABC News",
-              "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
-            },
-            {
-              "title": "Coles statement",
-              "url": "https://www.colesgroup.com.au/updates"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "qld-justice",
       "organisation": "Queensland Justice",
       "country": "Australia",
@@ -1375,6 +1502,65 @@
             {
               "title": "www.justice.qld.gov.au",
               "url": "https://www.justice.qld.gov.au/legals/privacy/cyber-security-incident"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coles",
+      "organisation": "Coles",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Cyberattack",
+      "status": "Contained",
+      "firstReported": "2026-11-16",
+      "lastUpdated": "2026-12-19",
+      "summary": "November attack disrupted refunds and distribution; three stores lost network access but served customers.",
+      "affected": "No evidence customer, staff or supplier data compromised.",
+      "tags": [
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
+        },
+        {
+          "title": "Coles statement",
+          "url": "https://www.colesgroup.com.au/updates"
+        },
+        {
+          "title": "Coles ASX announcement",
+          "url": "https://announcements.asx.com.au/asxpdf/20261116/pdf/076mbypg72n06s.pdf#page=2"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "text": "November attack disrupted refunds and distribution; three stores lost network access but served customers. No evidence customer, staff or supplier data compromised.",
+          "sources": [
+            {
+              "title": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
+            },
+            {
+              "title": "Coles statement",
+              "url": "https://www.colesgroup.com.au/updates"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "text": "Coles announced an investigation. Stores and online shopping remained open, and the company had found no evidence that customer, staff or supplier data had been taken.",
+          "sources": [
+            {
+              "title": "Coles ASX announcement",
+              "url": "https://announcements.asx.com.au/asxpdf/20261116/pdf/076mbypg72n06s.pdf#page=2"
+            },
+            {
+              "title": "Coles Group update",
+              "url": "https://www.colesgroup.com.au/updates"
             }
           ]
         }
@@ -1486,73 +1672,6 @@
       ]
     },
     {
-      "id": "cabrini",
-      "organisation": "Cabrini Health",
-      "country": "Australia",
-      "sector": "Healthcare",
-      "type": "Data breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-17",
-      "lastUpdated": "2026-12-18",
-      "summary": "Compromised information published; contacts underway.",
-      "affected": "Core health records unaffected; services normal.",
-      "tags": [
-        "Personal information"
-      ],
-      "sources": [
-        {
-          "title": "Cabrini Health confirmed",
-          "url": "https://www.cabrini.com.au/cyber-incident-update-17-december-2026/"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-18",
-          "text": "Compromised information published; contacts underway. Core health records unaffected; services normal.",
-          "sources": [
-            {
-              "title": "Cabrini Health confirmed",
-              "url": "https://www.cabrini.com.au/cyber-incident-update-17-december-2026/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "lchs",
-      "organisation": "Latrobe Community Health Service",
-      "country": "Australia",
-      "sector": "Healthcare",
-      "type": "Data breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-17",
-      "lastUpdated": "2026-12-18",
-      "summary": "Provider confirmed affected data was posted online.",
-      "affected": "Some patient and staff information; scope not established.",
-      "tags": [
-        "Personal information",
-        "Health information"
-      ],
-      "sources": [
-        {
-          "title": "Latrobe Community Health Service",
-          "url": "https://www.lchs.com.au/updates/"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-18",
-          "text": "Provider confirmed affected data was posted online. Some patient and staff information; scope not established.",
-          "sources": [
-            {
-              "title": "Latrobe Community Health Service",
-              "url": "https://www.lchs.com.au/updates/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "orlen",
       "organisation": "Orlen",
       "country": "Poland",
@@ -1586,34 +1705,91 @@
       ]
     },
     {
-      "id": "awh",
-      "organisation": "Albury Wodonga Health",
-      "country": "Australia",
-      "sector": "Healthcare",
+      "id": "jcu-singapore",
+      "organisation": "James Cook University Singapore",
+      "country": "Singapore",
+      "sector": "Education",
       "type": "Data breach",
       "status": "Confirmed",
-      "firstReported": "2026-12-11",
+      "firstReported": "2026-12-10",
       "lastUpdated": "2026-12-18",
-      "summary": "Provider confirmed affected data was posted online.",
-      "affected": "Potential patient and staff information; scope unknown.",
+      "summary": "James Cook University confirmed unauthorised access to student and staff records in Singapore after detecting suspicious activity in Australia and Singapore.",
+      "affected": "Records could include names, addresses, contact information and identification numbers. The university said it found no evidence of a bulk download.",
       "tags": [
         "Personal information",
-        "Health information"
+        "Identity documents"
       ],
       "sources": [
         {
-          "title": "Albury Wodonga Health",
-          "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health-december-11-update/"
+          "title": "James Cook University Singapore notice",
+          "url": "https://www.jcu.edu.sg/personal-data-breach-notice"
         }
       ],
       "updates": [
         {
           "date": "2026-12-18",
-          "text": "Provider confirmed affected data was posted online. Potential patient and staff information; scope unknown.",
+          "text": "The university reported that its investigation had also identified older staff records and that it had sent further notifications.",
           "sources": [
             {
-              "title": "Albury Wodonga Health",
-              "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health-december-11-update/"
+              "title": "James Cook University Singapore notice",
+              "url": "https://www.jcu.edu.sg/personal-data-breach-notice"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "text": "The Singapore campus sent individual notices to potentially affected students and alumni.",
+          "sources": [
+            {
+              "title": "James Cook University Singapore notice",
+              "url": "https://www.jcu.edu.sg/personal-data-breach-notice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cabrini",
+      "organisation": "Cabrini Health",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-09",
+      "lastUpdated": "2026-12-18",
+      "summary": "Compromised information published; contacts underway.",
+      "affected": "One administrative account contained business records and some patient information. Core health records were unaffected.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Cabrini Health confirmed",
+          "url": "https://www.cabrini.com.au/cyber-incident-update-17-december-2026/"
+        },
+        {
+          "title": "Cabrini Health patient update",
+          "url": "https://www.cabrini.com.au/update-on-cyber-security-incident-9-december/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-18",
+          "text": "Compromised information published; contacts underway. Core health records unaffected; services normal.",
+          "sources": [
+            {
+              "title": "Cabrini Health confirmed",
+              "url": "https://www.cabrini.com.au/cyber-incident-update-17-december-2026/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Cabrini said it had secured a staff account and sent text alerts to potentially affected patients for whom it had contact details.",
+          "sources": [
+            {
+              "title": "Cabrini Health patient update",
+              "url": "https://www.cabrini.com.au/update-on-cyber-security-incident-9-december/"
             }
           ]
         }
@@ -1685,6 +1861,180 @@
             {
               "title": "auspost.com.au",
               "url": "https://auspost.com.au/cybersecurityincident"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forhealth",
+      "organisation": "ForHealth Group",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2026-12-08",
+      "lastUpdated": "2026-12-18",
+      "summary": "ForHealth contained unauthorised access to one internal account. Its clinics stayed open.",
+      "affected": "Personal and health information was accessed. ForHealth found no evidence of access to card or bank account details.",
+      "tags": [
+        "Personal information",
+        "Health information"
+      ],
+      "sources": [
+        {
+          "title": "ForHealth notices and investigation update",
+          "url": "https://www.forhealth.com.au/notification-of-cyber-incident/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-18",
+          "text": "The investigation confirmed access to health information. ForHealth said it was starting to notify affected people directly.",
+          "sources": [
+            {
+              "title": "ForHealth notices and investigation update",
+              "url": "https://www.forhealth.com.au/notification-of-cyber-incident/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "text": "ForHealth reported that someone had accessed personal information and said the incident had not disrupted care.",
+          "sources": [
+            {
+              "title": "ForHealth notices and investigation update",
+              "url": "https://www.forhealth.com.au/notification-of-cyber-incident/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lchs",
+      "organisation": "Latrobe Community Health Service",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-07",
+      "lastUpdated": "2026-12-18",
+      "summary": "Provider confirmed affected data was posted online.",
+      "affected": "Some patient and staff information; scope not established.",
+      "tags": [
+        "Personal information",
+        "Health information"
+      ],
+      "sources": [
+        {
+          "title": "Latrobe Community Health Service",
+          "url": "https://www.lchs.com.au/updates/"
+        },
+        {
+          "title": "The Nightly’s timeline of Australian incidents",
+          "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-18",
+          "text": "Provider confirmed affected data was posted online. Some patient and staff information; scope not established.",
+          "sources": [
+            {
+              "title": "Latrobe Community Health Service",
+              "url": "https://www.lchs.com.au/updates/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Latrobe Community Health Service reported unauthorised access to internal information and said it was investigating a claim about that data.",
+          "sources": [
+            {
+              "title": "Latrobe Community Health Service",
+              "url": "https://www.lchs.com.au/updates/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "text": "The Nightly’s timeline dates the first report of an incident at Latrobe Community Health Service to 7 December. The extent of any data exposure was unclear.",
+          "sources": [
+            {
+              "title": "The Nightly’s timeline of Australian incidents",
+              "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "awh",
+      "organisation": "Albury Wodonga Health",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-03",
+      "lastUpdated": "2026-12-18",
+      "summary": "Provider confirmed affected data was posted online.",
+      "affected": "Potential patient and staff information; scope unknown.",
+      "tags": [
+        "Personal information",
+        "Health information"
+      ],
+      "sources": [
+        {
+          "title": "Albury Wodonga Health",
+          "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health-december-11-update/"
+        },
+        {
+          "title": "Albury Wodonga Health initial statement",
+          "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/"
+        },
+        {
+          "title": "Albury Wodonga Health investigation update",
+          "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health-2/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-18",
+          "text": "Provider confirmed affected data was posted online. Potential patient and staff information; scope unknown.",
+          "sources": [
+            {
+              "title": "Albury Wodonga Health",
+              "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health-december-11-update/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": "The health service confirmed that data had appeared online and was assessing who was affected.",
+          "sources": [
+            {
+              "title": "Albury Wodonga Health disclosure update",
+              "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health-december-11-update/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Albury Wodonga Health said it was checking a claim about data held on its systems. Patient care continued.",
+          "sources": [
+            {
+              "title": "Albury Wodonga Health investigation update",
+              "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health-2/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Albury Wodonga Health reported unauthorised access to internal information. It said care and appointments were continuing as usual.",
+          "sources": [
+            {
+              "title": "Albury Wodonga Health initial statement",
+              "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/"
             }
           ]
         }
@@ -1771,7 +2121,7 @@
       "sector": "Healthcare",
       "type": "Cyberattack",
       "status": "Investigating",
-      "firstReported": "2026-12-17",
+      "firstReported": "2026-12-08",
       "lastUpdated": "2026-12-17",
       "summary": "Unauthorised access to internal information; operations unaffected.",
       "affected": "Data types and individuals not yet confirmed.",
@@ -1788,6 +2138,16 @@
         {
           "date": "2026-12-17",
           "text": "Unauthorised access to internal information; operations unaffected. Data types and individuals not yet confirmed.",
+          "sources": [
+            {
+              "title": "Hospital statement",
+              "url": "https://www.svha.org.au/news/latest/data-breach-at-st-vincent-s-hospital-melbourne"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "text": "St Vincent’s Hospital Melbourne reported a breach involving internal information and began investigating which records were affected.",
           "sources": [
             {
               "title": "Hospital statement",
@@ -2047,33 +2407,94 @@
       ]
     },
     {
-      "id": "mind",
-      "organisation": "Mind Australia",
+      "id": "virgin-australia",
+      "organisation": "Virgin Australia / staff enquiries provider",
       "country": "Australia",
-      "sector": "Healthcare",
-      "type": "Cyberattack",
-      "status": "Investigating",
-      "firstReported": "2026-12-15",
-      "lastUpdated": "2026-12-15",
-      "summary": "Some systems accessed without authorisation; services normal.",
-      "affected": "Data type and scope unknown.",
+      "sector": "Travel",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-11",
+      "lastUpdated": "2026-12-16",
+      "summary": "An intruder accessed staff records through a provider that handles employee enquiries for Virgin Australia.",
+      "affected": "Names, work email addresses and job titles of current and former employees and contractors were involved. Virgin said customers and flights were unaffected.",
       "tags": [
-        "Unknown"
+        "Personal information"
       ],
       "sources": [
         {
-          "title": "Latest reporting",
-          "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
+          "title": "The Nightly’s timeline of Australian incidents",
+          "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+        },
+        {
+          "title": "Virgin Australia statement to Australian Aviation",
+          "url": "https://australianaviation.com.au/2026/12/customers-not-affected-in-recent-data-breach-says-virgin-australia/"
         }
       ],
       "updates": [
         {
-          "date": "2026-12-15",
-          "text": "Some systems accessed without authorisation; services normal. Data type and scope unknown.",
+          "date": "2026-12-16",
+          "text": "The airline confirmed which staff details were involved and said its own systems remained secure.",
           "sources": [
             {
-              "title": "Latest reporting",
-              "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
+              "title": "Virgin Australia statement to Australian Aviation",
+              "url": "https://australianaviation.com.au/2026/12/customers-not-affected-in-recent-data-breach-says-virgin-australia/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Virgin Australia confirmed a breach of staff information held by a third party.",
+          "sources": [
+            {
+              "title": "The Nightly’s timeline of Australian incidents",
+              "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "triple-whale",
+      "organisation": "Triple Whale / Scanlan Theodore and Hello Molly",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-07",
+      "lastUpdated": "2026-12-16",
+      "summary": "Customer records from two Australian fashion retailers were copied from the analytics provider Triple Whale.",
+      "affected": "Records included names, email addresses and spending totals. Some also included phone numbers and postal addresses.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Scanlan Theodore customer notice",
+          "url": "https://www.scanlantheodore.com/au/customer-statement"
+        },
+        {
+          "title": "7NEWS on the Hello Molly notification",
+          "url": "https://7news.com.au/news/cyber-attack/australian-fashion-brands-hello-molly-scanlan-theodore-in-international-data-breach-after-us-tech-provider-hacked-c-23311800"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "text": "Hello Molly notified Australian customers that its own customer records were also involved in the Triple Whale incident.",
+          "sources": [
+            {
+              "title": "7NEWS on the Hello Molly notification",
+              "url": "https://7news.com.au/news/cyber-attack/australian-fashion-brands-hello-molly-scanlan-theodore-in-international-data-breach-after-us-tech-provider-hacked-c-23311800"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Scanlan Theodore said about 44% of its Australian online store’s customer records had been copied. It said passwords and card details were unaffected.",
+          "sources": [
+            {
+              "title": "Scanlan Theodore customer notice",
+              "url": "https://www.scanlantheodore.com/au/customer-statement"
             }
           ]
         }
@@ -2156,6 +2577,111 @@
       ]
     },
     {
+      "id": "mind",
+      "organisation": "Mind Australia",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-11",
+      "lastUpdated": "2026-12-15",
+      "summary": "Some systems accessed without authorisation; services normal.",
+      "affected": "Data type and scope unknown.",
+      "tags": [
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Latest reporting",
+          "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
+        },
+        {
+          "title": "Mind Australia statement to Cyber Daily",
+          "url": "https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims"
+        },
+        {
+          "title": "Mind Australia notice to service users",
+          "url": "https://www.mindaustralia.org.au/news/notice-service-users-cyber-security-incident"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-15",
+          "text": "Some systems accessed without authorisation; services normal. Data type and scope unknown.",
+          "sources": [
+            {
+              "title": "Latest reporting",
+              "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Mind Australia confirmed unauthorised access to its system. It was still investigating what information might have been affected.",
+          "sources": [
+            {
+              "title": "Mind Australia notice to service users",
+              "url": "https://www.mindaustralia.org.au/news/notice-service-users-cyber-security-incident"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Mind Australia said it was investigating claims that information had been taken from its systems.",
+          "sources": [
+            {
+              "title": "Mind Australia statement to Cyber Daily",
+              "url": "https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tfe-hotels",
+      "organisation": "TFE Hotels / guest app provider",
+      "country": "Australia",
+      "sector": "Hospitality",
+      "type": "Supplier breach",
+      "status": "Contained",
+      "firstReported": "2026-12-09",
+      "lastUpdated": "2026-12-15",
+      "summary": "A provider supporting the hotel group’s guest app reported unauthorised access to reservation details. TFE restricted the app while hotel check-ins continued.",
+      "affected": "Guest names, contact information, dates of stay and booking references may have been involved. TFE excluded cards, bank details and identity documents.",
+      "tags": [
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "TFE Hotels guest notices",
+          "url": "https://www.tfehotels.com/en/important-notice/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-15",
+          "text": "TFE confirmed it had contacted all affected guests at the email addresses used for their bookings.",
+          "sources": [
+            {
+              "title": "TFE Hotels guest notices",
+              "url": "https://www.tfehotels.com/en/important-notice/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "text": "TFE said the incident at the guest app provider was contained and that the main reservation system was unaffected.",
+          "sources": [
+            {
+              "title": "TFE Hotels guest notices",
+              "url": "https://www.tfehotels.com/en/important-notice/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "1bill",
       "organisation": "Origin Energy / 1Bill",
       "country": "Australia",
@@ -2190,16 +2716,129 @@
       ]
     },
     {
+      "id": "bunnings",
+      "organisation": "Bunnings",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-10",
+      "lastUpdated": "2026-12-14",
+      "summary": "Initial breach affected about 70,000 customer and supplier records; later confirmed online order data accessed in AU/NZ.",
+      "affected": "Names, contacts, order data; passwords and cards not accessed; additional count unknown.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Bunnings",
+          "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
+        },
+        {
+          "title": "Bunnings’ update",
+          "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident"
+        },
+        {
+          "title": "Wesfarmers ASX announcement",
+          "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077q5yw6jc2746.pdf#page=1"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-14",
+          "text": "Initial breach affected about 70,000 customer and supplier records; later confirmed online order data accessed in AU/NZ. Names, contacts, order data; passwords and cards not accessed; additional count unknown.",
+          "sources": [
+            {
+              "title": "Bunnings",
+              "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
+            },
+            {
+              "title": "Bunnings’ update",
+              "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Around 70,000 customer and supplier records affected in initial report.",
+          "sources": [
+            {
+              "title": "www.bunnings.com.au",
+              "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Wesfarmers disclosed access to about 70,000 Bunnings customer and supplier records. The initial findings covered names, email addresses and some phone numbers.",
+          "sources": [
+            {
+              "title": "Wesfarmers ASX announcement",
+              "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077q5yw6jc2746.pdf#page=1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "petsure",
+      "organisation": "PetSure",
+      "country": "Australia",
+      "sector": "Insurance",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2026-12-05",
+      "lastUpdated": "2026-12-14",
+      "summary": "PetSure contained unauthorised access to documents submitted through its veterinary claims portal. The portal reopened after a temporary shutdown.",
+      "affected": "Only a small share of claim documents was affected. Most of the personal information involved was customer names and contact details.",
+      "tags": [
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "PetSure customer notice",
+          "url": "https://petsure.com.au/knowledge-hub/petsure-cyber-incident"
+        },
+        {
+          "title": "PetSure statement to Insurance News",
+          "url": "https://www.insurancenews.com.au/corporate/hackers-target-pet-sure-customer-portal"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-14",
+          "text": "PetSure told Insurance News it had contacted customers who might be affected.",
+          "sources": [
+            {
+              "title": "PetSure statement to Insurance News",
+              "url": "https://www.insurancenews.com.au/corporate/hackers-target-pet-sure-customer-portal"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "text": "PetSure described the incident in a customer notice and said it had found no evidence of access to insurance policy records.",
+          "sources": [
+            {
+              "title": "PetSure customer notice",
+              "url": "https://petsure.com.au/knowledge-hub/petsure-cyber-incident"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "monash-ivf",
       "organisation": "Monash IVF",
       "country": "Australia",
       "sector": "Healthcare",
       "type": "Data breach",
       "status": "Confirmed",
-      "firstReported": "2026-12-12",
+      "firstReported": "2026-12-04",
       "lastUpdated": "2026-12-14",
       "summary": "Provider said compromised information published; treatment continues.",
-      "affected": "53 patients' financial details accessed, mostly accounts; other information under investigation.",
+      "affected": "Health and treatment information was involved. Monash IVF also reported access to financial details for 53 patients, mostly bank account information.",
       "tags": [
         "Financial information",
         "Health information",
@@ -2209,6 +2848,14 @@
         {
           "title": "Official update and patient support",
           "url": "https://monashivf.com/statement-from-monash-ivf/"
+        },
+        {
+          "title": "Monash IVF Group initial statement",
+          "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/"
+        },
+        {
+          "title": "Australian Computer Society reporting on Monash IVF",
+          "url": "https://ia.acs.org.au/article/2026/health-and-treatment-data-stolen-in-monash-ivf-hack.html"
         }
       ],
       "updates": [
@@ -2235,55 +2882,24 @@
               "url": "https://monashivf.com/statement-from-monash-ivf/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "bunnings",
-      "organisation": "Bunnings",
-      "country": "Australia",
-      "sector": "Retail",
-      "type": "Data breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-11",
-      "lastUpdated": "2026-12-14",
-      "summary": "Initial breach affected about 70,000 customer and supplier records; later confirmed online order data accessed in AU/NZ.",
-      "affected": "Names, contacts, order data; passwords and cards not accessed; additional count unknown.",
-      "tags": [
-        "Personal information"
-      ],
-      "sources": [
-        {
-          "title": "Bunnings",
-          "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
         },
         {
-          "title": "Bunnings’ update",
-          "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-14",
-          "text": "Initial breach affected about 70,000 customer and supplier records; later confirmed online order data accessed in AU/NZ. Names, contacts, order data; passwords and cards not accessed; additional count unknown.",
+          "date": "2026-12-07",
+          "text": "Monash IVF reported that health and treatment information was involved, along with contact details or government identifiers for some patients.",
           "sources": [
             {
-              "title": "Bunnings",
-              "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
-            },
-            {
-              "title": "Bunnings’ update",
-              "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident"
+              "title": "Australian Computer Society reporting on Monash IVF",
+              "url": "https://ia.acs.org.au/article/2026/health-and-treatment-data-stolen-in-monash-ivf-hack.html"
             }
           ]
         },
         {
-          "date": "2026-12-11",
-          "text": "Around 70,000 customer and supplier records affected in initial report.",
+          "date": "2026-12-04",
+          "text": "Monash IVF disclosed unauthorised access to some of its data. The company said treatment continued as scheduled and stored eggs, sperm and embryos were unaffected.",
           "sources": [
             {
-              "title": "www.bunnings.com.au",
-              "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
+              "title": "Monash IVF Group initial statement",
+              "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/"
             }
           ]
         }
@@ -2352,6 +2968,1563 @@
             {
               "title": "Reuters",
               "url": "https://www.reuters.com/legal/litigation/australias-david-jones-reports-cyber-incident-affecting-customer-information-2026-12-11/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regional-australia-bank",
+      "organisation": "Regional Australia Bank",
+      "country": "Australia",
+      "sector": "Finance",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-11",
+      "lastUpdated": "2026-12-11",
+      "summary": "Regional Australia Bank investigated unauthorised access to bank information. It said its core banking system, internet banking and mobile app were unaffected.",
+      "affected": "Customer contact details, account information and past transactions may have been involved. The bank was still identifying affected members.",
+      "tags": [
+        "Personal information",
+        "Financial information"
+      ],
+      "sources": [
+        {
+          "title": "Regional Australia Bank incident FAQs",
+          "url": "https://www.regionalaustraliabank.com.au/help-and-support/faqs"
+        },
+        {
+          "title": "Banking Day on the customer alerts",
+          "url": "https://www.bankingday.com/regional-australia-bank-is-investigating-a-cyber-security-incident-and-potential-data-breach"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-11",
+          "text": "The bank alerted customers by text message about a possible impact on their information after detecting the incident on 9 December.",
+          "sources": [
+            {
+              "title": "Regional Australia Bank incident FAQs",
+              "url": "https://www.regionalaustraliabank.com.au/help-and-support/faqs"
+            },
+            {
+              "title": "Banking Day on the customer alerts",
+              "url": "https://www.bankingday.com/regional-australia-bank-is-investigating-a-cyber-security-incident-and-potential-data-breach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4wd-supacentre",
+      "organisation": "4WD Supacentre / Adventure Kings",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "summary": "Adventure Kings took the 4WD Supacentre website offline after finding suspicious activity at checkout.",
+      "affected": "Customers who paid online from 30 November to 9 December may have had their card details captured.",
+      "tags": [
+        "Financial information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "ABC News on the checkout incident",
+          "url": "https://www.abc.net.au/news/2026-12-10/4wd-supacentre-website-hacked-exposing-customer-payment-details/107483570"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-10",
+          "text": "The retailer warned online shoppers that criminals may have intercepted payment details and said it was investigating.",
+          "sources": [
+            {
+              "title": "ABC News on the checkout incident",
+              "url": "https://www.abc.net.au/news/2026-12-10/4wd-supacentre-website-hacked-exposing-customer-payment-details/107483570"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boost-juice",
+      "organisation": "Boost Juice / Vibe Rewards",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Supplier breach",
+      "status": "Reported",
+      "firstReported": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "summary": "Boost Juice reported a breach at a provider that helps run its rewards program.",
+      "affected": "About 15,000 customers were reportedly affected. Details included names, dates of birth, gender, contact information and postcodes. Financial details and passwords were unaffected.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "The Guardian on Retail Zoo’s announcement",
+          "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks"
+        },
+        {
+          "title": "SBS News on the Boost Juice disclosure",
+          "url": "https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-10",
+          "text": "Retail Zoo said it had notified about 15,000 customers and that Vibe Rewards continued operating.",
+          "sources": [
+            {
+              "title": "The Guardian on Retail Zoo’s announcement",
+              "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks"
+            },
+            {
+              "title": "SBS News on the Boost Juice disclosure",
+              "url": "https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemist-warehouse",
+      "organisation": "Chemist Warehouse",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Precautionary action",
+      "status": "Confirmed",
+      "firstReported": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "summary": "Sigma Healthcare temporarily took the Chemist Warehouse website offline for preventive security work.",
+      "affected": "The shutdown affected access to the website. Sigma said no data breach had occurred.",
+      "tags": [
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Sigma Healthcare statement",
+          "url": "https://sigmahealthcare.com.au/keeping-our-websites-safe-from-cyber-attack/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-10",
+          "text": "Sigma said it had taken the website offline to strengthen security following attacks elsewhere in the retail sector.",
+          "sources": [
+            {
+              "title": "Sigma Healthcare statement",
+              "url": "https://sigmahealthcare.com.au/keeping-our-websites-safe-from-cyber-attack/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcphersons",
+      "organisation": "McPherson’s",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Cyberattack",
+      "status": "Contained",
+      "firstReported": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "summary": "The health and beauty supplier could not fulfil new orders after someone accessed its systems without permission.",
+      "affected": "Orders placed from 9 December were disrupted. The company did not specify whether personal data was involved.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "McPherson’s ASX announcement",
+          "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pjg7zpnkhzy.pdf#page=1"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-10",
+          "text": "McPherson’s told the ASX it had contained the incident and was restoring systems needed to fulfil orders.",
+          "sources": [
+            {
+              "title": "McPherson’s ASX announcement",
+              "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pjg7zpnkhzy.pdf#page=1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turnitin",
+      "organisation": "Turnitin / Murdoch University",
+      "country": "Australia",
+      "sector": "Education",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-11-23",
+      "lastUpdated": "2026-12-10",
+      "summary": "Turnitin reported unauthorised access to systems used to check academic work. Murdoch University confirmed some of its data was affected.",
+      "affected": "Some users’ names and email addresses may have been exposed. Turnitin found no indication that student submissions were accessed.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Turnitin security updates",
+          "url": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-December-10-2026-Security-Incident-Update"
+        },
+        {
+          "title": "Murdoch University announcement",
+          "url": "https://www.murdoch.edu.au/mymurdoch/announcements/cybersecurity-incident--turnitin"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-10",
+          "text": "Turnitin said affected institutions had received individual reports about the incident.",
+          "sources": [
+            {
+              "title": "Turnitin security updates",
+              "url": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-December-10-2026-Security-Incident-Update"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Murdoch University reported that some of its data was affected. It found no evidence of a breach of the university network and said passwords were unaffected.",
+          "sources": [
+            {
+              "title": "Murdoch University announcement",
+              "url": "https://www.murdoch.edu.au/mymurdoch/announcements/cybersecurity-incident--turnitin"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Turnitin told affected institutions that account details may have been accessed and outlined which products were involved.",
+          "sources": [
+            {
+              "title": "Turnitin security updates",
+              "url": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-December-10-2026-Security-Incident-Update"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "text": "Turnitin alerted institutions to an incident involving its academic integrity products.",
+          "sources": [
+            {
+              "title": "Turnitin security updates",
+              "url": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-December-10-2026-Security-Incident-Update"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4cyte",
+      "organisation": "4Cyte Pathology",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "summary": "4Cyte contained unauthorised access to one device. Its pathology services continued.",
+      "affected": "Some employee records may have been affected. The provider found no evidence that anyone accessed patient test results.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "4Cyte statement to Cyber Daily",
+          "url": "https://www.cyberdaily.au/security/14556-exclusive-4cyte-pathology-investigating-data-breach-hacker-claims-lab-data-exposed"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-09",
+          "text": "4Cyte said its initial investigation pointed to a limited number of staff records and that it was still assessing the impact.",
+          "sources": [
+            {
+              "title": "4Cyte statement to Cyber Daily",
+              "url": "https://www.cyberdaily.au/security/14556-exclusive-4cyte-pathology-investigating-data-breach-hacker-claims-lab-data-exposed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "megaport",
+      "organisation": "Megaport / Latitude.sh",
+      "country": "Australia",
+      "sector": "Technology",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "summary": "Megaport reported an incident at its Latitude.sh cloud service and notified customers it knew were affected.",
+      "affected": "The company reported five compromised servers. A database holding limited customer information also appeared to have been accessed.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Megaport ASX announcement",
+          "url": "https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf#page=1"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-09",
+          "text": "Megaport disclosed that investigators had found unauthorised access to infrastructure used by its cloud service. The full impact was still under review.",
+          "sources": [
+            {
+              "title": "Megaport ASX announcement",
+              "url": "https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf#page=1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nab",
+      "organisation": "National Australia Bank (NAB)",
+      "country": "Australia",
+      "sector": "Finance",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "summary": "A flood of automated traffic disrupted NAB online banking. The bank began restoring services the same day.",
+      "affected": "Customers had trouble accessing online banking. NAB found no evidence that accounts or customer data were compromised.",
+      "tags": [
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "ABC News on the NAB outage",
+          "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-09",
+          "text": "NAB identified a distributed denial-of-service (DDoS) attack as the cause of the outage and reported that services were coming back online.",
+          "sources": [
+            {
+              "title": "ABC News on the NAB outage",
+              "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estia-health",
+      "organisation": "Estia Health",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-08",
+      "lastUpdated": "2026-12-08",
+      "summary": "Estia Health confirmed that someone accessed its systems without permission. Its aged care homes continued to provide care.",
+      "affected": "The provider was investigating a claim that information had been taken. It had yet to establish the type or amount of data involved.",
+      "tags": [
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Estia Health statement",
+          "url": "https://www.estiahealth.com.au/news/media-releases/cyber-security-incident/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-08",
+          "text": "Estia Health said it had taken containment measures, engaged independent specialists and notified Australian authorities.",
+          "sources": [
+            {
+              "title": "Estia Health statement",
+              "url": "https://www.estiahealth.com.au/news/media-releases/cyber-security-incident/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doordash",
+      "organisation": "DoorDash Australia",
+      "country": "Australia",
+      "sector": "Technology",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-04",
+      "lastUpdated": "2026-12-04",
+      "summary": "DoorDash notified Australian users after outsiders accessed delivery information. Some delivery workers were also affected.",
+      "affected": "Customer names, emails, phone numbers and delivery locations were exposed. DoorDash said card information and passwords were unaffected.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Australian Computer Society reporting on DoorDash",
+          "url": "https://ia.acs.org.au/article/2026/australians-caught-up-in-doordash-data-breach.html"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-04",
+          "text": "DoorDash disclosed that customer details and some delivery workers’ activity records had been accessed in November.",
+          "sources": [
+            {
+              "title": "Australian Computer Society reporting on DoorDash",
+              "url": "https://ia.acs.org.au/article/2026/australians-caught-up-in-doordash-data-breach.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maytronics",
+      "organisation": "Maytronics Australia",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-04",
+      "lastUpdated": "2026-12-04",
+      "summary": "Maytronics said an intruder took customer information from its online systems. It temporarily suspended some digital services.",
+      "affected": "Contact details, orders, product registrations, usernames and protected passwords may have been exposed. Maytronics ruled out card and bank account details.",
+      "tags": [
+        "Personal information",
+        "Credentials",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Maytronics Australia customer notice",
+          "url": "https://www.maytronics.com.au/public-notice-dec-2026/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-04",
+          "text": "Maytronics said it was assessing the scope of the incident and restoring services. It advised users of its apps to change their passwords.",
+          "sources": [
+            {
+              "title": "Maytronics Australia customer notice",
+              "url": "https://www.maytronics.com.au/public-notice-dec-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "village-roadshow-accesso",
+      "organisation": "Village Roadshow Theme Parks / accesso",
+      "country": "Australia",
+      "sector": "Hospitality",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-04",
+      "lastUpdated": "2026-12-04",
+      "summary": "Village Roadshow warned guests after an intruder accessed online ticket records held by ticketing provider accesso.",
+      "affected": "Names, contact details, birth dates, addresses and some ticket barcodes may have been involved. The provider found no evidence that banking or payment details were affected.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Australasian Leisure Management on the guest notice",
+          "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident"
+        },
+        {
+          "title": "7NEWS on ticket replacements",
+          "url": "https://7news.com.au/news/cyber-attack/urgent-warning-for-gold-coast-theme-park-visitors-after-village-roadshow-data-breach-exposes-personal-details-c-23255728.amp"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-04",
+          "text": "Village Roadshow warned customers about the ticketing incident. Existing tickets remained valid at parks including Movie World, Sea World and Wet’n’Wild.",
+          "sources": [
+            {
+              "title": "Australasian Leisure Management on the guest notice",
+              "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident"
+            },
+            {
+              "title": "7NEWS on ticket replacements",
+              "url": "https://7news.com.au/news/cyber-attack/urgent-warning-for-gold-coast-theme-park-visitors-after-village-roadshow-data-breach-exposes-personal-details-c-23255728.amp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crown-rewards",
+      "organisation": "Crown Resorts / Crown Rewards",
+      "country": "Australia",
+      "sector": "Hospitality",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-03",
+      "lastUpdated": "2026-12-03",
+      "summary": "Crown Resorts began contacting customers after a supplier reported unauthorised access to customer information.",
+      "affected": "The information varied by customer and included details collected when people joined Crown Rewards or had a membership card reprinted.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Crown Resorts customer update",
+          "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-03",
+          "text": "Crown said it had established which information was affected and was notifying customers individually by email or text message.",
+          "sources": [
+            {
+              "title": "Crown Resorts customer update",
+              "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dan-murphys",
+      "organisation": "Dan Murphy’s / My Dan’s",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-03",
+      "lastUpdated": "2026-12-03",
+      "summary": "Someone accessed personal information on the My Dan’s membership platform. Dan Murphy’s contacted affected customers.",
+      "affected": "Names, email addresses, phone numbers and birth dates were involved. The retailer estimated that fewer than 0.5% of members may have been affected.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "ABC News on the My Dan’s breach",
+          "url": "https://www.abc.net.au/news/2026-12-03/dan-murphys-my-dans-customer-information-data-breach/107459406"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-03",
+          "text": "Dan Murphy’s confirmed the membership breach and said payment details and passwords were unaffected.",
+          "sources": [
+            {
+              "title": "ABC News on the My Dan’s breach",
+              "url": "https://www.abc.net.au/news/2026-12-03/dan-murphys-my-dans-customer-information-data-breach/107459406"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chung-wah-community-care",
+      "organisation": "Chung Wah Community Care",
+      "country": "Australia",
+      "sector": "Nonprofit",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2026-12-02",
+      "lastUpdated": "2026-12-02",
+      "summary": "Automated software operated by an external company accessed personal records on an internal platform without permission.",
+      "affected": "About 4,000 records were involved, potentially including client and staff information. The provider ruled out banking details, Medicare numbers and identity documents.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Chung Wah Community Care notice",
+          "url": "https://chungwahcc.org.au/en/our-community/latest-news/information-security-incident-notice"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-02",
+          "text": "Chung Wah Community Care said it had secured the platform and was notifying clients after its service provider reviewed the records involved.",
+          "sources": [
+            {
+              "title": "Chung Wah Community Care notice",
+              "url": "https://chungwahcc.org.au/en/our-community/latest-news/information-security-incident-notice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kinatico",
+      "organisation": "Kinatico / Cited",
+      "country": "Australia",
+      "sector": "Technology",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2026-11-27",
+      "lastUpdated": "2026-12-02",
+      "summary": "Kinatico took its Cited platform offline after unauthorised access and later closed its investigation.",
+      "affected": "Personal details of 320 people were accessed. For 19 of them, the information included a passport number, driver licence number or both.",
+      "tags": [
+        "Personal information",
+        "Identity documents"
+      ],
+      "sources": [
+        {
+          "title": "Kinatico ASX announcement",
+          "url": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf#page=1"
+        },
+        {
+          "title": "Kinatico investigation outcome",
+          "url": "https://announcements.asx.com.au/asxpdf/20261202/pdf/077d1y0h51fk4p.pdf#page=1"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-02",
+          "text": "Kinatico concluded its investigation with no further impact identified. Its other services were unaffected.",
+          "sources": [
+            {
+              "title": "Kinatico investigation outcome",
+              "url": "https://announcements.asx.com.au/asxpdf/20261202/pdf/077d1y0h51fk4p.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "text": "Kinatico disclosed the incident, identified the types of personal information involved and said it had contained the access.",
+          "sources": [
+            {
+              "title": "Kinatico ASX announcement",
+              "url": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf#page=1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bookeasy",
+      "organisation": "Bookeasy / Queensland National Parks and local councils",
+      "country": "Australia",
+      "sector": "Travel",
+      "type": "Supplier breach",
+      "status": "Restored",
+      "firstReported": "2026-11-11",
+      "lastUpdated": "2026-12-01",
+      "summary": "A breach at Bookeasy affected park and council bookings. Queensland temporarily suspended its online booking service.",
+      "affected": "Customer names, contact information and booking details were likely accessed. Bookeasy found no evidence of access to payment card details.",
+      "tags": [
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Queensland Government announcement",
+          "url": "https://www.detsi.qld.gov.au/our-department/news-media/mediareleases/booking-site-data-breach"
+        },
+        {
+          "title": "Wingecarribee Shire Council notice",
+          "url": "https://www.wsc.nsw.gov.au/News/Community-Announcements-and-Statement/Council-Warns-Customers-Following-Bookeasy-Security-Incident"
+        },
+        {
+          "title": "Queensland Parks booking notice and reopening update",
+          "url": "https://parks.qld.gov.au/contactus/important-security-update"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "text": "Queensland reported that online bookings had reopened and normal permit requirements had resumed.",
+          "sources": [
+            {
+              "title": "Queensland Parks booking notice and reopening update",
+              "url": "https://parks.qld.gov.au/contactus/important-security-update"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "text": "Queensland listed the contact and reservation details likely to have been accessed, including booking references and park locations.",
+          "sources": [
+            {
+              "title": "Queensland Parks booking notice and reopening update",
+              "url": "https://parks.qld.gov.au/contactus/important-security-update"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "text": "Queensland warned park visitors about the breach. Wingecarribee Shire Council also reported suspicious messages about bookings.",
+          "sources": [
+            {
+              "title": "Queensland Government announcement",
+              "url": "https://www.detsi.qld.gov.au/our-department/news-media/mediareleases/booking-site-data-breach"
+            },
+            {
+              "title": "Wingecarribee Shire Council notice",
+              "url": "https://www.wsc.nsw.gov.au/News/Community-Announcements-and-Statement/Council-Warns-Customers-Following-Bookeasy-Security-Incident"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lorna-jane",
+      "organisation": "Lorna Jane",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Supplier breach",
+      "status": "Reported",
+      "firstReported": "2026-11-30",
+      "lastUpdated": "2026-11-30",
+      "summary": "Lorna Jane warned customers that someone accessed their information through a third-party provider.",
+      "affected": "The customer notice listed names, contact details and online purchase history. It said bank details were safe.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "News.com.au on the customer email",
+          "url": "https://www.news.com.au/finance/business/retail/lorna-jane-hacked-warns-customers-to-please-be-cautious/news-story/5e1e895692cbc61c68df62cf7f922abc"
+        },
+        {
+          "title": "SmartCompany on the affected customer information",
+          "url": "https://www.smartcompany.com.au/information-technology/biggest-australian-business-data-breaches-of-2026/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "text": "News.com.au reported that Lorna Jane had emailed customers about the incident and the risk of scam messages.",
+          "sources": [
+            {
+              "title": "News.com.au on the customer email",
+              "url": "https://www.news.com.au/finance/business/retail/lorna-jane-hacked-warns-customers-to-please-be-cautious/news-story/5e1e895692cbc61c68df62cf7f922abc"
+            },
+            {
+              "title": "SmartCompany on the affected customer information",
+              "url": "https://www.smartcompany.com.au/information-technology/biggest-australian-business-data-breaches-of-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peninsula-energy",
+      "organisation": "Peninsula Energy / Lance uranium project",
+      "country": "United States",
+      "sector": "Energy",
+      "type": "Cyberattack",
+      "status": "Contained",
+      "firstReported": "2026-11-23",
+      "lastUpdated": "2026-11-30",
+      "summary": "An incident at the Australian company’s Wyoming uranium project halted operations. Peninsula restored the affected software and announced a staged restart.",
+      "affected": "Plant and wellfield operations were affected. The company reported that its corporate systems appeared unaffected.",
+      "tags": [
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Peninsula Energy trading halt request",
+          "url": "https://announcements.asx.com.au/asxpdf/20261123/pdf/076xp3zgpmxkky.pdf#page=2"
+        },
+        {
+          "title": "Peninsula Energy operational update",
+          "url": "https://announcements.asx.com.au/asxpdf/20261125/pdf/07713j5lcmq88h.pdf#page=1"
+        },
+        {
+          "title": "Peninsula Energy recovery update",
+          "url": "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777cc8n2rjqp7.pdf#page=1"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "text": "Peninsula reported that the incident was contained and that it had restored the operating software from backups in preparation for reopening.",
+          "sources": [
+            {
+              "title": "Peninsula Energy recovery update",
+              "url": "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777cc8n2rjqp7.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "text": "The company said the disruption appeared limited to systems that run the plant and wellfield.",
+          "sources": [
+            {
+              "title": "Peninsula Energy operational update",
+              "url": "https://announcements.asx.com.au/asxpdf/20261125/pdf/07713j5lcmq88h.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "text": "Peninsula Energy requested a trading halt while it assessed disruption at its US project.",
+          "sources": [
+            {
+              "title": "Peninsula Energy trading halt request",
+              "url": "https://announcements.asx.com.au/asxpdf/20261123/pdf/076xp3zgpmxkky.pdf#page=2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower-records-japan",
+      "organisation": "Tower Records Japan",
+      "country": "Japan",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-11-21",
+      "lastUpdated": "2026-11-30",
+      "summary": "Tower Records Japan revised its estimate of the online store breach to about 13.1 million customer records, including some former members.",
+      "affected": "The data included email addresses, user IDs, protected password data, membership details and delivery addresses.",
+      "tags": [
+        "Personal information",
+        "Credentials"
+      ],
+      "sources": [
+        {
+          "title": "Online Shopping Magazine on the revised estimate (Japanese)",
+          "url": "https://nethanbai.co.jp/archives/18331"
+        },
+        {
+          "title": "ScanNetSecurity on the initial disclosure (Japanese)",
+          "url": "https://s.netsecurity.ne.jp/article/2026/12/16/57070.html"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "text": "The retailer revised its estimate to about 13.1 million records and said some former members were also affected.",
+          "sources": [
+            {
+              "title": "Online Shopping Magazine on the revised estimate (Japanese)",
+              "url": "https://nethanbai.co.jp/archives/18331"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-21",
+          "text": "Tower Records Japan reported that about 11 million membership records were exposed after an intrusion into its online store.",
+          "sources": [
+            {
+              "title": "ScanNetSecurity on the initial disclosure (Japanese)",
+              "url": "https://s.netsecurity.ne.jp/article/2026/12/16/57070.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bell-financial",
+      "organisation": "Bell Financial Group / Bell Potter",
+      "country": "Australia",
+      "sector": "Finance",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2026-11-20",
+      "lastUpdated": "2026-11-30",
+      "summary": "Bell Financial Group contained unauthorised access to some of its systems. Bell Potter later confirmed that client information was involved.",
+      "affected": "The notices did not specify all the client details involved. Bell said client assets remained safe and business continued as usual.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Bell Financial Group ASX announcement",
+          "url": "https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz17bd60wwg.pdf#page=1"
+        },
+        {
+          "title": "Bell Potter client update",
+          "url": "https://bellpotter.com.au/data-security-incident/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "text": "Bell Potter confirmed that some client data had been accessed and said it had contacted affected clients.",
+          "sources": [
+            {
+              "title": "Bell Potter client update",
+              "url": "https://bellpotter.com.au/data-security-incident/"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "text": "Bell Financial Group reported that someone had accessed its systems and may have reached client data.",
+          "sources": [
+            {
+              "title": "Bell Financial Group ASX announcement",
+              "url": "https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz17bd60wwg.pdf#page=1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tca-accountants",
+      "organisation": "TCA Accountants and Bookkeepers",
+      "country": "Australia",
+      "sector": "Finance",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-11-24",
+      "lastUpdated": "2026-11-25",
+      "summary": "The Darwin accounting firm confirmed unauthorised access to part of its systems after reports of a data leak.",
+      "affected": "TCA was still investigating whether personal information was involved. It had not confirmed the scope of the reported leak.",
+      "tags": [
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Cyber Daily report and TCA response",
+          "url": "https://www.cyberdaily.au/security/14487-exclusive-darwin-based-accountancy-firm-listed-by-hyflock-ransomware"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-25",
+          "text": "TCA confirmed that an outside party had accessed its systems and said it had engaged specialists to determine what information was involved.",
+          "sources": [
+            {
+              "title": "Cyber Daily report and TCA response",
+              "url": "https://www.cyberdaily.au/security/14487-exclusive-darwin-based-accountancy-firm-listed-by-hyflock-ransomware"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "text": "Cyber Daily reported claims that historical client documents had been exposed.",
+          "sources": [
+            {
+              "title": "Cyber Daily report and TCA response",
+              "url": "https://www.cyberdaily.au/security/14487-exclusive-darwin-based-accountancy-firm-listed-by-hyflock-ransomware"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seekom",
+      "organisation": "Seekom / iBex",
+      "country": "New Zealand",
+      "sector": "Travel",
+      "type": "Supplier breach",
+      "status": "Contained",
+      "firstReported": "2026-11-23",
+      "lastUpdated": "2026-11-25",
+      "summary": "New Zealand booking provider Seekom confirmed that an intruder accessed guest information held for accommodation providers.",
+      "affected": "Contact details, birth dates and masked payment information may have been involved. Some booking notes also contained identity document numbers or card details.",
+      "tags": [
+        "Personal information",
+        "Identity documents",
+        "Financial information"
+      ],
+      "sources": [
+        {
+          "title": "Seekom initial notice",
+          "url": "https://www.seekom.com/update-1-23-nov-update-on-a-security-incident-at-seekom/"
+        },
+        {
+          "title": "Seekom guest information update",
+          "url": "https://www.seekom.com/seekom-cyber-security-incident-further-update/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-25",
+          "text": "Seekom confirmed that someone had accessed guest information and said it had removed the unauthorised access.",
+          "sources": [
+            {
+              "title": "Seekom guest information update",
+              "url": "https://www.seekom.com/seekom-cyber-security-incident-further-update/"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "text": "Seekom alerted accommodation providers to unauthorised access and reports of suspicious messages about bookings.",
+          "sources": [
+            {
+              "title": "Seekom initial notice",
+              "url": "https://www.seekom.com/update-1-23-nov-update-on-a-security-incident-at-seekom/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "merici-college",
+      "organisation": "Merici College",
+      "country": "Australia",
+      "sector": "Education",
+      "type": "Precautionary action",
+      "status": "Investigating",
+      "firstReported": "2026-11-24",
+      "lastUpdated": "2026-11-24",
+      "summary": "The Canberra school took its systems offline as a precaution while it investigated a possible cyber incident.",
+      "affected": "Students and staff lost access to email and other school systems. A data breach had not been confirmed.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Region Canberra on the school’s letter",
+          "url": "https://region.com.au/merici-college-shuts-down-it-systems-following-a-potential-cyber-incident/1018390/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-24",
+          "text": "The college advised families of the shutdown in a letter reported by Region Canberra. The school was working with its education office to investigate.",
+          "sources": [
+            {
+              "title": "Region Canberra on the school’s letter",
+              "url": "https://region.com.au/merici-college-shuts-down-it-systems-following-a-potential-cyber-incident/1018390/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snowys",
+      "organisation": "Snowys Camping Goods / Snowys Outdoors",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Cyberattack",
+      "status": "Reported",
+      "firstReported": "2026-11-24",
+      "lastUpdated": "2026-11-24",
+      "summary": "The retailer warned shoppers that its website may have collected information as they checked out, signed in or registered between 5 October and 16 November.",
+      "affected": "Contact details and account passwords entered during that period may have been captured.",
+      "tags": [
+        "Personal information",
+        "Credentials"
+      ],
+      "sources": [
+        {
+          "title": "YourLifeChoices on the customer warning",
+          "url": "https://www.yourlifechoices.com.au/technology/bought-camping-gear-online-retailer-warns-customers-passwords-may-be-exposed/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-24",
+          "text": "The retailer told customers that it had removed the malicious code and blocked the remaining unauthorised access.",
+          "sources": [
+            {
+              "title": "YourLifeChoices on the customer warning",
+              "url": "https://www.yourlifechoices.com.au/technology/bought-camping-gear-online-retailer-warns-customers-passwords-may-be-exposed/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rakuten-securities",
+      "organisation": "Rakuten Securities",
+      "country": "Japan",
+      "sector": "Finance",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-11-17",
+      "lastUpdated": "2026-11-24",
+      "summary": "The Japanese brokerage confirmed that customer and applicant information leaked after someone accessed a test system.",
+      "affected": "About 4.41 million records included personal details such as names and contact information. Some also included financial information. Rakuten said it had found no related unauthorised trades.",
+      "tags": [
+        "Personal information",
+        "Financial information"
+      ],
+      "sources": [
+        {
+          "title": "Rakuten Securities initial notice (Japanese)",
+          "url": "https://www.rakuten-sec.co.jp/smartphone/info/info20261117-02.html"
+        },
+        {
+          "title": "Rakuten Securities investigation update (Japanese)",
+          "url": "https://www.rakuten-sec.co.jp/smartphone/info/info20261124-04.html"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-24",
+          "text": "The brokerage confirmed the leak and distinguished records for existing accounts from those for people who had applied but had not opened accounts.",
+          "sources": [
+            {
+              "title": "Rakuten Securities investigation update (Japanese)",
+              "url": "https://www.rakuten-sec.co.jp/smartphone/info/info20261124-04.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "text": "Rakuten warned that information held in a test system might have been exposed.",
+          "sources": [
+            {
+              "title": "Rakuten Securities initial notice (Japanese)",
+              "url": "https://www.rakuten-sec.co.jp/smartphone/info/info20261117-02.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chase-marketing",
+      "organisation": "JPMorgan Chase / marketing providers",
+      "country": "United States",
+      "sector": "Finance",
+      "type": "Supplier breach",
+      "status": "Investigating",
+      "firstReported": "2026-11-20",
+      "lastUpdated": "2026-11-20",
+      "summary": "Chase said attackers accessed marketing data held by external providers. Banking services continued.",
+      "affected": "Chase said the information may have included some customers’ names and email addresses.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Cyber Daily on the Chase statement",
+          "url": "https://www.cyberdaily.au/security/14470-chase-bank-visa-and-mastercard-confirm-third-party-cyber-attacks"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "text": "Chase said the supplier incident was separate from a recent service outage and that it would contact affected customers where appropriate.",
+          "sources": [
+            {
+              "title": "Cyber Daily on the Chase statement",
+              "url": "https://www.cyberdaily.au/security/14470-chase-bank-visa-and-mastercard-confirm-third-party-cyber-attacks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "optimizely",
+      "organisation": "Optimizely / Australian websites",
+      "country": "Australia",
+      "sector": "Technology",
+      "type": "Supplier breach",
+      "status": "Contained",
+      "firstReported": "2026-11-17",
+      "lastUpdated": "2026-11-19",
+      "summary": "Attackers added malicious code to websites through Optimizely’s testing service. Australian sites included Vodafone Australia and HSBC Australia.",
+      "affected": "The code could collect card details entered into some website forms. The number of people affected in Australia was unclear.",
+      "tags": [
+        "Financial information"
+      ],
+      "sources": [
+        {
+          "title": "Optimizely incident report",
+          "url": "https://pages.optimizely.com/rs/947-RKE-048/images/Security%20Incident%20Report%20-%20Optimizely%20Web%20Experimentation%20-%20Nov%2017%202026.pdf#page=1"
+        },
+        {
+          "title": "iTnews on Australian websites",
+          "url": "https://www.itnews.com.au/news/hijacked-website-testing-tool-plants-card-skimmer-on-australian-brands-sites-630407"
+        },
+        {
+          "title": "Optimizely customer advisory",
+          "url": "https://support.optimizely.com/hc/en-us/articles/50521849710605-Security-Advisory-Web-Experimentation-Security-Incident-Updated-November-19-2026"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-19",
+          "text": "Optimizely said it had contacted all customers of the affected product to tell them whether their projects were involved.",
+          "sources": [
+            {
+              "title": "Optimizely customer advisory",
+              "url": "https://support.optimizely.com/hc/en-us/articles/50521849710605-Security-Advisory-Web-Experimentation-Security-Incident-Updated-November-19-2026"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-18",
+          "text": "iTnews identified Australian businesses among the organisations whose websites used the affected service.",
+          "sources": [
+            {
+              "title": "iTnews on Australian websites",
+              "url": "https://www.itnews.com.au/news/hijacked-website-testing-tool-plants-card-skimmer-on-australian-brands-sites-630407"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "text": "Optimizely reported removing unauthorised code from affected website projects.",
+          "sources": [
+            {
+              "title": "Optimizely incident report",
+              "url": "https://pages.optimizely.com/rs/947-RKE-048/images/Security%20Incident%20Report%20-%20Optimizely%20Web%20Experimentation%20-%20Nov%2017%202026.pdf#page=1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cabcharge",
+      "organisation": "Cabcharge",
+      "country": "Australia",
+      "sector": "Transport",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-11-12",
+      "lastUpdated": "2026-11-18",
+      "summary": "An intruder accessed personal information in a system managed by Cabcharge’s website supplier.",
+      "affected": "Older records related to some account applicants and former cardholders. Payment details were inaccessible.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Cabcharge public notice",
+          "url": "https://www.cabcharge.com.au/cabcharge-data-breach"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-18",
+          "text": "Cabcharge published a notice explaining that the affected information dated from before November 2022.",
+          "sources": [
+            {
+              "title": "Cabcharge public notice",
+              "url": "https://www.cabcharge.com.au/cabcharge-data-breach"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "text": "Cabcharge emailed affected people about which of their personal details were involved.",
+          "sources": [
+            {
+              "title": "Cabcharge public notice",
+              "url": "https://www.cabcharge.com.au/cabcharge-data-breach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gratifii",
+      "organisation": "Gratifii Connect",
+      "country": "Australia",
+      "sector": "Technology",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-11-16",
+      "lastUpdated": "2026-11-16",
+      "summary": "Gratifii temporarily removed gift cards from its rewards platform after a wider incident affecting gift card providers.",
+      "affected": "Gift card availability was affected. Gratifii said no customer or client data was accessed.",
+      "tags": [
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Gratifii ASX announcement",
+          "url": "https://announcements.asx.com.au/asxpdf/20261116/pdf/076nddm0c9b7nk.pdf#page=1"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-16",
+          "text": "Gratifii told the ASX that its Connect service was affected and explained why it temporarily removed gift cards.",
+          "sources": [
+            {
+              "title": "Gratifii ASX announcement",
+              "url": "https://announcements.asx.com.au/asxpdf/20261116/pdf/076nddm0c9b7nk.pdf#page=1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vcaa",
+      "organisation": "Victorian Curriculum and Assessment Authority (VCAA)",
+      "country": "Australia",
+      "sector": "Education",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-11-11",
+      "lastUpdated": "2026-11-11",
+      "summary": "Someone altered the VCAA website during Victoria’s VCE exams and claimed to have obtained exam papers.",
+      "affected": "The public website was altered. The VCAA said it found no evidence that anyone had accessed or released exam papers.",
+      "tags": [
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "ABC News on the VCAA response",
+          "url": "https://www.abc.net.au/news/2026-11-11/vcaa-website-hacked-during-exam-period/107375210"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-11",
+          "text": "The VCAA launched an investigation into changes to its public website. Students continued to sit exams.",
+          "sources": [
+            {
+              "title": "ABC News on the VCAA response",
+              "url": "https://www.abc.net.au/news/2026-11-11/vcaa-website-hacked-during-exam-period/107375210"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calvary-christian-college",
+      "organisation": "Calvary Christian College, Townsville",
+      "country": "Australia",
+      "sector": "Education",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-11-10",
+      "lastUpdated": "2026-11-10",
+      "summary": "The college confirmed unauthorised access to one system used for school permission forms.",
+      "affected": "The college said other systems were unaffected. It did not confirm which personal details, if any, were taken.",
+      "tags": [
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "College statement to Cyber Daily",
+          "url": "https://www.cyberdaily.au/security/14423-exclusive-townsville-s-calvary-christian-college-investigating-cyber-incident"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-10",
+          "text": "The school confirmed the scope of the system access while investigating claims that data had been stolen.",
+          "sources": [
+            {
+              "title": "College statement to Cyber Daily",
+              "url": "https://www.cyberdaily.au/security/14423-exclusive-townsville-s-calvary-christian-college-investigating-cyber-incident"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "who-gives-a-crap",
+      "organisation": "Who Gives A Crap",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Supplier breach",
+      "status": "Contained",
+      "firstReported": "2026-11-07",
+      "lastUpdated": "2026-11-07",
+      "summary": "A breach at a marketing software provider affected customers of the Australian, UK and US online stores.",
+      "affected": "Names, contact details and total spending were involved. The company said payment details and passwords were unaffected.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Who Gives A Crap customer notice",
+          "url": "https://support.whogivesacrap.org/hc/en-us/articles/64058672573721-7-November-2026-Data-Breach-Notification"
+        },
+        {
+          "title": "ABC News on the notifications",
+          "url": "https://www.abc.net.au/news/2026-11-08/who-gives-a-crap-hack/107359858"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-07",
+          "text": "Who Gives A Crap notified customers after its US marketing provider confirmed unauthorised access to customer information.",
+          "sources": [
+            {
+              "title": "Who Gives A Crap customer notice",
+              "url": "https://support.whogivesacrap.org/hc/en-us/articles/64058672573721-7-November-2026-Data-Breach-Notification"
+            },
+            {
+              "title": "ABC News on the notifications",
+              "url": "https://www.abc.net.au/news/2026-11-08/who-gives-a-crap-hack/107359858"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nsw-health-oral",
+      "organisation": "NSW Health – Oral Health Fee For Service Scheme",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-11-04",
+      "lastUpdated": "2026-11-06",
+      "summary": "NSW Police investigated unauthorised access to the website for a public dental voucher scheme.",
+      "affected": "NSW officials said the information related to dental providers and that patient data was unaffected.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "ABC News on the NSW Police investigation",
+          "url": "https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174"
+        },
+        {
+          "title": "NSW Privacy Commissioner statement",
+          "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-health-cyber-incident"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-06",
+          "text": "The NSW Privacy Commissioner acknowledged the reports and outlined the process for assessing possible harm and notifying affected people.",
+          "sources": [
+            {
+              "title": "NSW Privacy Commissioner statement",
+              "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-health-cyber-incident"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "text": "NSW officials described the breach as limited to one website and said it involved personal information about dental providers.",
+          "sources": [
+            {
+              "title": "ABC News on the NSW Police investigation",
+              "url": "https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epichealth",
+      "organisation": "Epichealth Medical Clinics",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2026-11-04",
+      "lastUpdated": "2026-11-04",
+      "summary": "Epichealth restored its systems after an intruder gained access to part of its network.",
+      "affected": "Depending on the patient, the information could include contact details, dates of birth, Medicare numbers and health information.",
+      "tags": [
+        "Personal information",
+        "Health information",
+        "Identity documents"
+      ],
+      "sources": [
+        {
+          "title": "Epichealth patient notice",
+          "url": "https://www.epichealth.com.au/important-update-from-epichealth-cyber-incident/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-04",
+          "text": "The Victorian clinic group published a patient notice explaining which details could be involved and said it had reported the incident to Australian authorities.",
+          "sources": [
+            {
+              "title": "Epichealth patient notice",
+              "url": "https://www.epichealth.com.au/important-update-from-epichealth-cyber-incident/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-state-auctions",
+      "organisation": "First State Auctions",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-11-03",
+      "lastUpdated": "2026-11-03",
+      "summary": "The Sydney auction house contacted clients after an outsider accessed a system holding customer information.",
+      "affected": "The initial review pointed mainly to contact details. The auction house found no evidence that card details or passwords were affected.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "First State Auctions statement to Cyber Daily",
+          "url": "https://www.cyberdaily.au/security/14393-exclusive-sydney-based-first-state-auctions-customer-data-impacted-by-cyber-incident"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-03",
+          "text": "First State Auctions confirmed the incident and said trading continued while specialists investigated.",
+          "sources": [
+            {
+              "title": "First State Auctions statement to Cyber Daily",
+              "url": "https://www.cyberdaily.au/security/14393-exclusive-sydney-based-first-state-auctions-customer-data-impacted-by-cyber-incident"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amadeus",
+      "organisation": "Amadeus / Qantas and Malaysia Airlines",
+      "country": "Australia",
+      "sector": "Travel",
+      "type": "Supplier breach",
+      "status": "Investigating",
+      "firstReported": "2026-11-01",
+      "lastUpdated": "2026-11-02",
+      "summary": "Qantas and Malaysia Airlines investigated whether a breach at booking provider Amadeus exposed passenger details.",
+      "affected": "Booking information may have been exposed. Amadeus found no evidence of access to payment details. The impact on Qantas passengers was still being assessed.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Reuters on Malaysia Airlines",
+          "url": "https://www.reuters.com/legal/litigation/malaysia-airlines-says-customers-may-be-affected-by-amadeus-breach-2026-11-01/"
+        },
+        {
+          "title": "Bernama on the airline’s statement",
+          "url": "https://www.bernama.com/en/news.php?id=2628529"
+        },
+        {
+          "title": "7NEWS on the Qantas investigation",
+          "url": "https://7news.com.au/news/qantas-among-travel-companies-probing-data-breach-and-customer-booking-impacts-after-amadeus-cyber-attack-c-23102073"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-02",
+          "text": "Qantas said it had notified the Australian Cyber Security Centre and was investigating whether any of its customer information was affected.",
+          "sources": [
+            {
+              "title": "7NEWS on the Qantas investigation",
+              "url": "https://7news.com.au/news/qantas-among-travel-companies-probing-data-breach-and-customer-booking-impacts-after-amadeus-cyber-attack-c-23102073"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-01",
+          "text": "Malaysia Airlines warned that some customer information processed through Amadeus may have been affected. It said its own systems had not been compromised.",
+          "sources": [
+            {
+              "title": "Reuters on Malaysia Airlines",
+              "url": "https://www.reuters.com/legal/litigation/malaysia-airlines-says-customers-may-be-affected-by-amadeus-breach-2026-11-01/"
+            },
+            {
+              "title": "Bernama on the airline’s statement",
+              "url": "https://www.bernama.com/en/news.php?id=2628529"
             }
           ]
         }
