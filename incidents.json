@@ -1,6 +1,83 @@
 {
-  "updatedAt": "2026-12-24T09:09:26Z",
+  "updatedAt": "2026-12-25T09:23:28Z",
   "incidents": [
+    {
+      "id": "electrolux-australia",
+      "organisation": "Electrolux Australia / Westinghouse / AEG / BeefEater / Unilux",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-25",
+      "lastUpdated": "2026-12-25",
+      "summary": "Electrolux is investigating payment-card skimming reported on five Australian online shops; payment gateways were disabled.",
+      "affected": "Customer checkout and payment information may be exposed. Actual theft, duration and affected customer count remain unconfirmed.",
+      "tags": [
+        "Financial information",
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "ABC News, Electrolux Australian websites investigation",
+          "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-25",
+          "text": "ABC reported independent confirmation of malicious checkout activity across the five brands; Electrolux confirmed the investigation and payment suspension.",
+          "sources": [
+            {
+              "title": "ABC News, Electrolux Australian websites investigation",
+              "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "korea-customs-service",
+      "organisation": "Korea Customs Service",
+      "country": "South Korea",
+      "sector": "Government",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-25",
+      "lastUpdated": "2026-12-25",
+      "summary": "South Korea's travel customs declaration website was attacked; authorities estimate about 860,000 travellers may be affected.",
+      "affected": "Potential exposure of names, birth dates, partial passport numbers, declaration details, family-member counts and crew status. Exact scope remains under investigation.",
+      "tags": [
+        "Personal information",
+        "Identity documents"
+      ],
+      "sources": [
+        {
+          "title": "Yonhap, Korea Customs Service disclosure",
+          "url": "https://en.yna.co.kr/view/AEN20261225002551320?section=economy-finance%2Feconomy"
+        },
+        {
+          "title": "Reuters, traveller declaration data incident",
+          "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-25",
+          "text": "The agency reported estimated exposure, said suspicious access had been blocked on 22 December and planned individual notifications.",
+          "sources": [
+            {
+              "title": "Yonhap, Korea Customs Service disclosure",
+              "url": "https://en.yna.co.kr/view/AEN20261225002551320?section=economy-finance%2Feconomy"
+            },
+            {
+              "title": "Reuters, traveller declaration data incident",
+              "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "entertainment-com-au",
       "organisation": "Entertainment.com.au",
@@ -29,6 +106,39 @@
             {
               "title": "Guardian Australia, breach at MatchWorks and Entertainment",
               "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipc-health",
+      "organisation": "IPC Health",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-24",
+      "lastUpdated": "2026-12-24",
+      "summary": "Western Melbourne community healthcare provider confirmed unauthorised access and download of files containing personal information.",
+      "affected": "The individuals, data categories and count are being established. Electronic clinical records and client information systems were not compromised; care and services were unaffected.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "IPC Health public incident notice",
+          "url": "https://www.ipchealth.com.au/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "Public notice available by 24 December describes the 10 December incident and confirms some files were downloaded; affected individuals will be contacted where required.",
+          "sources": [
+            {
+              "title": "IPC Health public incident notice",
+              "url": "https://www.ipchealth.com.au/"
             }
           ]
         }
@@ -77,6 +187,74 @@
       ]
     },
     {
+      "id": "nhg-health-synapxe",
+      "organisation": "NHG Health / Synapxe",
+      "country": "Singapore",
+      "sector": "Healthcare",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-24",
+      "lastUpdated": "2026-12-24",
+      "summary": "Singapore healthcare group confirmed unauthorised access to information about approximately 1.1 million individuals in a customer relationship management system.",
+      "affected": "Names, contact and national ID details, age and administrative chronic-disease codes. Separate medical records and bank or payment-card data were unaffected.",
+      "tags": [
+        "Personal information",
+        "Identity documents",
+        "Health information"
+      ],
+      "sources": [
+        {
+          "title": "Synapxe, NHG Health joint incident release",
+          "url": "https://www.synapxe.sg/media-releases/cybersecurity/cybersecurity-incident-involving-customer-relationship-management-system"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "NHG Health and Synapxe disclosed the incident, detected 22 December, investigated historic access and suspended the affected survey service.",
+          "sources": [
+            {
+              "title": "Synapxe, NHG Health joint incident release",
+              "url": "https://www.synapxe.sg/media-releases/cybersecurity/cybersecurity-incident-involving-customer-relationship-management-system"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "papercut-customer-deployments",
+      "organisation": "PaperCut NG/MF customer deployments",
+      "country": "Australia",
+      "sector": "Technology",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-12-24",
+      "lastUpdated": "2026-12-24",
+      "summary": "Melbourne-founded software provider reported active targeted attacks against customer-managed print servers. This is not a confirmed breach of PaperCut's own systems.",
+      "affected": "Affected customer environments and information are not quantified; Australian customer impact unknown. Other PaperCut products named in the advisory are unaffected.",
+      "tags": [
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "PaperCut security update notice",
+          "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "PaperCut warned customers of active attacks and scheduled a security release for 29 December. It recommended protective isolation and checking for compromise.",
+          "sources": [
+            {
+              "title": "PaperCut security update notice",
+              "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "praemium-powerwrap",
       "organisation": "Praemium / Powerwrap",
       "country": "Australia",
@@ -119,6 +297,81 @@
       ]
     },
     {
+      "id": "supre",
+      "organisation": "Supré / Cotton On Group",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2026-12-24",
+      "lastUpdated": "2026-12-24",
+      "summary": "A card-skimming incident on Supré's online shop potentially affected 32,462 customers; the company notified them and says the site is secure.",
+      "affected": "Payment-card and personal information entered during online checkout between 10 November and 24 December 2026. Affected shoppers should contact their card issuer.",
+      "tags": [
+        "Personal information",
+        "Financial information"
+      ],
+      "sources": [
+        {
+          "title": "7NEWS, Supré company statement",
+          "url": "https://7news.com.au/news/cyber-attack/more-than-30000-supr-customers-caught-up-in-card-skimming-cyberattack-c-23339727.amp"
+        },
+        {
+          "title": "ABC News, Supré payment-card exposure",
+          "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "Supré confirmed the incident and said all 32,462 potentially affected customers were contacted; security specialists verified the site was operating securely.",
+          "sources": [
+            {
+              "title": "7NEWS, Supré company statement",
+              "url": "https://7news.com.au/news/cyber-attack/more-than-30000-supr-customers-caught-up-in-card-skimming-cyberattack-c-23339727.amp"
+            },
+            {
+              "title": "ABC News, Supré payment-card exposure",
+              "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tga-precaution",
+      "organisation": "Therapeutic Goods Administration (TGA)",
+      "country": "Australia",
+      "sector": "Government",
+      "type": "Precautionary action",
+      "status": "Confirmed",
+      "firstReported": "2026-12-24",
+      "lastUpdated": "2026-12-24",
+      "summary": "TGA temporarily disconnected some online systems due to heightened cyber risk over the holidays; no confirmed TGA breach.",
+      "affected": "Access to online forms and reporting may be disrupted; a conditional temporary no-action position applies to reporting delays attributable to closures.",
+      "tags": [
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "TGA holiday systems and reporting notice",
+          "url": "https://www.tga.gov.au/contact-us/contacting-us-over-holiday-period-2026-27"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "TGA announced precautionary disconnections and reporting relief from 24 December to 4 January 2027.",
+          "sources": [
+            {
+              "title": "TGA holiday systems and reporting notice",
+              "url": "https://www.tga.gov.au/contact-us/contacting-us-over-holiday-period-2026-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "matchworks",
       "organisation": "MatchWorks / genU",
       "country": "Australia",
@@ -127,8 +380,8 @@
       "status": "Confirmed",
       "firstReported": "2026-12-23",
       "lastUpdated": "2026-12-24",
-      "summary": "Employment services provider confirms client files were downloaded without permission; direct notifications issued.",
-      "affected": "Exposure varies; a client notice reviewed by the Guardian identified contact details, date of birth, government ID, medical and allowance information. Total count undisclosed.",
+      "summary": "Employment services provider confirmed client files were taken without permission and notified 25,000 affected clients.",
+      "affected": "Data varies by person and may include contact details, date of birth, government ID, Centrelink reference numbers and allowance or disability/health information. Some information is only a status indicator.",
       "tags": [
         "Personal information",
         "Health information",
@@ -143,9 +396,27 @@
         {
           "title": "Guardian Australia, breach at MatchWorks and Entertainment",
           "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked"
+        },
+        {
+          "title": "ABC News, MatchWorks confirms 25,000 clients notified",
+          "url": "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "MatchWorks told ABC it notified 25,000 affected clients; some records included Centrelink identifiers and health or disability information. Services Australia is applying protections.",
+          "sources": [
+            {
+              "title": "ABC News, MatchWorks confirms 25,000 clients notified",
+              "url": "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
+            },
+            {
+              "title": "MatchWorks dated incident notices",
+              "url": "https://www.matchworks.com.au/news/data-breach-december-2026/"
+            }
+          ]
+        },
         {
           "date": "2026-12-24",
           "text": "MatchWorks confirmed downloads of client files and direct notices to affected clients. Services Australia is assisting with additional protections.",
@@ -514,6 +785,141 @@
       ]
     },
     {
+      "id": "iris-plaza-unidy",
+      "organisation": "Iris Plaza / Iris Ohyama / Unidy",
+      "country": "Japan",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-10-29",
+      "lastUpdated": "2026-12-24",
+      "summary": "Large Japanese online retailer confirmed some personal data was obtained; its December investigation expanded potential scope to about 8.75 million.",
+      "affected": "Potentially 5,844,429 member records including some passwords, 2,903,544 non-member contact records and 4,579 Unidy enquiries. Actual affected people and fields remain uncertain; credit card information unaffected.",
+      "tags": [
+        "Personal information",
+        "Credentials",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Iris Ohyama third notice, completed investigation",
+          "url": "https://www.irisohyama.co.jp/news/2026/?date=1224"
+        },
+        {
+          "title": "Iris Ohyama second notice",
+          "url": "https://www.irisohyama.co.jp/news/2026/?date=1105"
+        },
+        {
+          "title": "Iris Ohyama first notice",
+          "url": "https://www.irisohyama.co.jp/news/2026/amp/?date=1029"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "Completed investigation increased the potential scope to roughly 8.75 million and confirmed some personal data had been obtained. Affected sites remain offline pending mitigation; notifications are continuing.",
+          "sources": [
+            {
+              "title": "Iris Ohyama third notice, completed investigation",
+              "url": "https://www.irisohyama.co.jp/news/2026/?date=1224"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "text": "Iris Plaza reported possible personal data exposure; multiple websites were suspended while investigations continued.",
+          "sources": [
+            {
+              "title": "Iris Ohyama second notice",
+              "url": "https://www.irisohyama.co.jp/news/2026/?date=1105"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-29",
+          "text": "First notice confirmed unauthorised access and temporary site closure, with no card-data leak identified at that stage.",
+          "sources": [
+            {
+              "title": "Iris Ohyama first notice",
+              "url": "https://www.irisohyama.co.jp/news/2026/amp/?date=1029"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ofx",
+      "organisation": "OFX Group",
+      "country": "Australia",
+      "sector": "Finance",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-10-02",
+      "lastUpdated": "2026-12-24",
+      "summary": "Sydney-based financial services provider confirmed unauthorised access to files in October; later public notice addresses people it could not reach directly.",
+      "affected": "Information varies and may include contact details, DOB, security-question answers, bank account and transaction information, recipient details, government ID numbers and partial inactive card details. No identified access to customer accounts or funds.",
+      "tags": [
+        "Personal information",
+        "Financial information",
+        "Credentials",
+        "Identity documents"
+      ],
+      "sources": [
+        {
+          "title": "OFX public notification",
+          "url": "https://www.ofx.com/en-au/security/cyber-statement-of-notification/"
+        },
+        {
+          "title": "Breach Help, dated summary of OFX notification",
+          "url": "https://breachhelp.au/what-happened/"
+        },
+        {
+          "title": "OFX 15 October ASX announcement",
+          "url": "https://www.listcorp.com/asx/ofx/ofx-group-limited/news/update-on-cybersecurity-incident-3422419.html"
+        },
+        {
+          "title": "OFX 2 October ASX announcement",
+          "url": "https://www.marketindex.com.au/data-api/api/v1/announcements/XASX%3AOFX%3A2A1701353/pdf/inline/cybersecurity-incident"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "Independent Breach Help dates OFX's public notification for affected individuals not reached directly to 24 December; the notification itself is undated.",
+          "sources": [
+            {
+              "title": "OFX public notification",
+              "url": "https://www.ofx.com/en-au/security/cyber-statement-of-notification/"
+            },
+            {
+              "title": "Breach Help, dated summary of OFX notification",
+              "url": "https://breachhelp.au/what-happened/"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-15",
+          "text": "OFX confirmed that customer-platform databases had not been accessed, found personal information in some affected files and reported normal services.",
+          "sources": [
+            {
+              "title": "OFX 15 October ASX announcement",
+              "url": "https://www.listcorp.com/asx/ofx/ofx-group-limited/news/update-on-cybersecurity-incident-3422419.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-02",
+          "text": "OFX first disclosed unauthorised access to data and began notifying regulators.",
+          "sources": [
+            {
+              "title": "OFX 2 October ASX announcement",
+              "url": "https://www.marketindex.com.au/data-api/api/v1/announcements/XASX%3AOFX%3A2A1701353/pdf/inline/cybersecurity-incident"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "asic",
       "organisation": "ASIC",
       "country": "Australia",
@@ -541,6 +947,83 @@
             {
               "title": "ASIC update",
               "url": "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ato-precaution",
+      "organisation": "Australian Taxation Office (ATO)",
+      "country": "Australia",
+      "sector": "Government",
+      "type": "Precautionary action",
+      "status": "Confirmed",
+      "firstReported": "2026-12-23",
+      "lastUpdated": "2026-12-23",
+      "summary": "Some ATO services are temporarily unavailable during the holiday period to reduce exposure to cyber threats; no confirmed ATO breach.",
+      "affected": "Affected digital services include some superannuation functions. Main individual, business and tax-agent services remain open; planned restoration 4 January.",
+      "tags": [
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "iTnews, government service pauses",
+          "url": "https://www.itnews.com.au/news/asic-finance-ato-to-pause-some-online-services-for-over-a-week-631249"
+        },
+        {
+          "title": "ATO superannuation live status dashboard",
+          "url": "https://sses.status.ato.gov.au/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-23",
+          "text": "Reporting confirmed certain ATO systems would be suspended as a precaution from 24 December to 4 January.",
+          "sources": [
+            {
+              "title": "iTnews, government service pauses",
+              "url": "https://www.itnews.com.au/news/asic-finance-ato-to-pause-some-online-services-for-over-a-week-631249"
+            },
+            {
+              "title": "ATO superannuation live status dashboard",
+              "url": "https://sses.status.ato.gov.au/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kfc-japan",
+      "organisation": "KFC Japan",
+      "country": "Japan",
+      "sector": "Hospitality",
+      "type": "Supplier breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-23",
+      "lastUpdated": "2026-12-23",
+      "summary": "Unauthorised access to a third-party analytics service put up to 17.45 million app members in scope; actual number affected remains unknown.",
+      "affected": "Possible contact and birth-date information, membership identifiers, prepaid card numbers and PINs, linked loyalty identifiers and employee information. Credit card numbers and login passwords were not held.",
+      "tags": [
+        "Personal information",
+        "Financial information",
+        "Credentials",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "KFC Japan, supplier incident notice",
+          "url": "https://japan.kfc.co.jp/news_release/8208"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-23",
+          "text": "KFC Japan reported a supplier incident, restricted some prepaid card functions and continued investigating. Ordering and pickup remained available.",
+          "sources": [
+            {
+              "title": "KFC Japan, supplier incident notice",
+              "url": "https://japan.kfc.co.jp/news_release/8208"
             }
           ]
         }
@@ -575,6 +1058,40 @@
             {
               "title": "7NEWS",
               "url": "https://7news.com.au/news/cyber-attack/australian-petbarn-customers-sent-warning-after-data-breach-involving-paypal-and-ip-addresses-c-23335441"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priceline-pulse-rewards",
+      "organisation": "Priceline / Wesfarmers Health Pulse Rewards",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2026-12-23",
+      "lastUpdated": "2026-12-23",
+      "summary": "Wesfarmers Health confirmed an incident affecting its loyalty programme; it notified affected members and contained the access.",
+      "affected": "A small subset of members may have had name, contact details, gender, birth date, membership number and voucher information accessed. No passwords, payment card or health data compromised; app offline and rewards limited to stores.",
+      "tags": [
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Priceline, Wesfarmers Health incident notice",
+          "url": "https://www.priceline.com.au/newsroom/cyber-security-incident"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-23",
+          "text": "Wesfarmers Health disclosed the 17 December incident. Stores and online orders continued operating, with the app and online loyalty functionality temporarily unavailable.",
+          "sources": [
+            {
+              "title": "Priceline, Wesfarmers Health incident notice",
+              "url": "https://www.priceline.com.au/newsroom/cyber-security-incident"
             }
           ]
         }
@@ -724,6 +1241,40 @@
             {
               "title": "Official notice",
               "url": "https://www.thesmithfamily.com.au/donor-support"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thirdwave-dospara",
+      "organisation": "Thirdwave / Dospara",
+      "country": "Japan",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-23",
+      "lastUpdated": "2026-12-23",
+      "summary": "Japanese computer retailer disclosed potential exposure affecting 7,275,328 customers. It identified this as separate from the Yotpo incident.",
+      "affected": "Potential membership, contact, demographic, bank account and purchase or quotation information collected from 2000 to 2026. Credit cards, login passwords and ID documents excluded; actual misuse not confirmed.",
+      "tags": [
+        "Personal information",
+        "Financial information"
+      ],
+      "sources": [
+        {
+          "title": "Dospara, Thirdwave security notice",
+          "url": "https://www.dospara.co.jp/event/info-261223.html"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-23",
+          "text": "Thirdwave said customer data may have been viewed and isolated the affected system; individual notifications were underway.",
+          "sources": [
+            {
+              "title": "Dospara, Thirdwave security notice",
+              "url": "https://www.dospara.co.jp/event/info-261223.html"
             }
           ]
         }
@@ -2095,6 +2646,40 @@
       ]
     },
     {
+      "id": "home-affairs",
+      "organisation": "Department of Home Affairs",
+      "country": "Australia",
+      "sector": "Government",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-20",
+      "lastUpdated": "2026-12-20",
+      "summary": "Department confirmed a cyber incident involving a public-facing system supporting a limited business function, outside core operations.",
+      "affected": "Some online forms and portals were taken offline as a precaution; alternative arrangements available. No personal data exposure or affected count disclosed.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Home Affairs, cyber incident affecting online services",
+          "url": "https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1245"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-20",
+          "text": "Department announced a non-core system incident and temporary service changes pending investigation.",
+          "sources": [
+            {
+              "title": "Home Affairs, cyber incident affecting online services",
+              "url": "https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1245"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "us-enrolment",
       "organisation": "Illinois and Nevada health insurance enrolment provider",
       "country": "United States",
@@ -3278,6 +3863,54 @@
             {
               "title": "The Nightly’s timeline of Australian incidents",
               "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bendigo-health",
+      "organisation": "Bendigo Health",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-07",
+      "lastUpdated": "2026-12-16",
+      "summary": "Victorian public healthcare service confirmed unauthorised access to internal information. Subsequent reporting identified it among healthcare providers whose patient information was stolen.",
+      "affected": "Specific information and affected count have not been disclosed by Bendigo Health. Patient care continued without disruption.",
+      "tags": [
+        "Personal information",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Brisbane Times, Victorian healthcare incidents",
+          "url": "https://www.brisbanetimes.com.au/national/victoria/sensitive-patient-data-stolen-as-victoria-s-health-system-comes-under-attack-20261216-p61mzu.html"
+        },
+        {
+          "title": "Bendigo Health incident notice",
+          "url": "https://www.bendigohealth.org.au/news/page/2849"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "text": "Reporting identified Bendigo Health among providers affected by theft of patient information; individual categories were not specified.",
+          "sources": [
+            {
+              "title": "Brisbane Times, Victorian healthcare incidents",
+              "url": "https://www.brisbanetimes.com.au/national/victoria/sensitive-patient-data-stolen-as-victoria-s-health-system-comes-under-attack-20261216-p61mzu.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Bendigo Health disclosed unauthorised access detected 3 December, said investigation was underway and care continued.",
+          "sources": [
+            {
+              "title": "Bendigo Health incident notice",
+              "url": "https://www.bendigohealth.org.au/news/page/2849"
             }
           ]
         }
