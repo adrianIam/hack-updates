@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-25T09:23:28Z",
+  "updatedAt": "2026-12-26T09:54:54Z",
   "incidents": [
+    {
+      "id": "hellofresh",
+      "organisation": "HelloFresh Group / Australia",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-24",
+      "lastUpdated": "2026-12-26",
+      "summary": "HelloFresh confirmed access to customer information across its brands; affected Australian customers notified on 26 December.",
+      "affected": "Potential names, contact details, postal and billing addresses and order information. Passwords and full payment information unaffected; account access not indicated. Count and partial-payment exposure unknown.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "GC Magazine, Australian customer notification",
+          "url": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/"
+        },
+        {
+          "title": "HelloFresh Group, update on recent security incident",
+          "url": "https://www.hellofreshgroup.com/en/newsroom/press-releases/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-26",
+          "text": "Australian recipients notified of potential exposure of contact, address and order information. Number not disclosed.",
+          "sources": [
+            {
+              "title": "GC Magazine, Australian customer notification",
+              "url": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Group announced customer-data access and investigation; business operations unaffected.",
+          "sources": [
+            {
+              "title": "HelloFresh Group, update on recent security incident",
+              "url": "https://www.hellofreshgroup.com/en/newsroom/press-releases/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "electrolux-australia",
       "organisation": "Electrolux Australia / Westinghouse / AEG / BeefEater / Unilux",
@@ -31,6 +78,50 @@
             {
               "title": "ABC News, Electrolux Australian websites investigation",
               "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "japan-mynaportal",
+      "organisation": "Japan Digital Agency / Mynaportal",
+      "country": "Japan",
+      "sector": "Government",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-12-25",
+      "lastUpdated": "2026-12-25",
+      "summary": "Unauthorised access to government application and corporate-formation services used by Mynaportal; affected functions suspended pending restoration.",
+      "affected": "About 300,000 potentially affected, including names, contact details and addresses; about 9,000 national ID numbers and 11,000 bank account numbers potentially involved. No confirmed misuse; card authentication unaffected.",
+      "tags": [
+        "Personal information",
+        "Identity documents",
+        "Financial information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Japan Digital Agency, incident disclosure",
+          "url": "https://www.digital.go.jp/en/press/20261225_01"
+        },
+        {
+          "title": "Japan Digital Agency, incident FAQ",
+          "url": "https://www.digital.go.jp/en/press/20261225_01/FAQ"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-25",
+          "text": "Digital Agency confirmed access detected on 19 December, suspended affected application services and expects restoration in January; scope still under investigation.",
+          "sources": [
+            {
+              "title": "Japan Digital Agency, incident disclosure",
+              "url": "https://www.digital.go.jp/en/press/20261225_01"
+            },
+            {
+              "title": "Japan Digital Agency, incident FAQ",
+              "url": "https://www.digital.go.jp/en/press/20261225_01/FAQ"
             }
           ]
         }
@@ -79,26 +170,190 @@
       ]
     },
     {
+      "id": "orlando-health",
+      "organisation": "Orlando Health",
+      "country": "United States",
+      "sector": "Healthcare",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-12-22",
+      "lastUpdated": "2026-12-25",
+      "summary": "Healthcare network confirmed cyberattack and took selected IT systems offline; care continued with alternate processes.",
+      "affected": "Patient appointment, billing and prescription systems disrupted. Florida emergency rooms remain open; no verified patient-data exposure or affected count.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Orlando Health, cyber event updates",
+          "url": "https://www.orlandohealth.com/updates"
+        },
+        {
+          "title": "Healthcare Dive, Orlando Health incident",
+          "url": "https://www.healthcaredive.com/news/orlando-health-reports-cyber-incident-disrupting-phones-it-systems/886564/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-25",
+          "text": "Orlando Health continued recovery and password resets; paper prescription processes approved and emergency rooms remain open.",
+          "sources": [
+            {
+              "title": "Orlando Health, cyber event updates",
+              "url": "https://www.orlandohealth.com/updates"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Healthcare Dive reported cyber incident and disrupted phone and IT systems.",
+          "sources": [
+            {
+              "title": "Healthcare Dive, Orlando Health incident",
+              "url": "https://www.healthcaredive.com/news/orlando-health-reports-cyber-incident-disrupting-phones-it-systems/886564/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fujifilm-business-innovation-cloud",
+      "organisation": "FUJIFILM Business Innovation cloud services",
+      "country": "Japan",
+      "sector": "Technology",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-12-18",
+      "lastUpdated": "2026-12-25",
+      "summary": "Cloud service authentication infrastructure accessed without authorisation; services restricted from 18 December and gradually restored from 24 December. Separate from Reimagine retail photo incident.",
+      "affected": "15 customer email addresses, 684 application integration secrets, 15,761 authentication tokens and 354 federation configurations potentially exposed (items, not individuals); no confirmed external leakage or misuse. Australian scope unknown.",
+      "tags": [
+        "Personal information",
+        "Credentials",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "FUJIFILM Business Innovation, service and security notice",
+          "url": "https://www.fujifilm.com/fb/en/news/14943"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-25",
+          "text": "Company provided potential exposure counts, reported staged restoration and planned mandatory multifactor authentication from February.",
+          "sources": [
+            {
+              "title": "FUJIFILM Business Innovation, 25 December update",
+              "url": "https://www.fujifilm.com/fb/en/news/14943"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Company disclosed access and suspended or restricted affected cloud services.",
+          "sources": [
+            {
+              "title": "FUJIFILM Business Innovation, service and security notice",
+              "url": "https://www.fujifilm.com/fb/en/news/14943"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fujifilm-reimagine",
+      "organisation": "FUJIFILM Reimagine / Officeworks photo printing",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-11",
+      "lastUpdated": "2026-12-25",
+      "summary": "Photo-printing services at Officeworks and other retailers were suspended following a third-party cyber incident; Officeworks reported possible contact-information access.",
+      "affected": "Some Officeworks customers' emails and telephone numbers may have been accessed; no payment information affected. Count, photo exposure and exposure at Big W or Harvey Norman unconfirmed.",
+      "tags": [
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Officeworks, FUJIFILM media statement",
+          "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/media_release_fujifilm.pdf"
+        },
+        {
+          "title": "OzBreach, date and scope of Officeworks statement",
+          "url": "https://ozbreach.com/incidents/officeworks-fujifilm-photo-printing-december-2026"
+        },
+        {
+          "title": "SBS, retail photo services outage",
+          "url": "https://www.sbs.com.au/news/article/fujifilm-officeworks-big-w-harvey-norman-photo-services-outage/w9dk2u8kg"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-25",
+          "text": "Officeworks notice, first documented on 25 December, identified potential access to some customer contact details; payment information unaffected.",
+          "sources": [
+            {
+              "title": "Officeworks, FUJIFILM media statement",
+              "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/media_release_fujifilm.pdf"
+            },
+            {
+              "title": "OzBreach, date and scope of Officeworks statement",
+              "url": "https://ozbreach.com/incidents/officeworks-fujifilm-photo-printing-december-2026"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Photo services at Officeworks, Big W and Harvey Norman suspended as a precaution following the supplier incident.",
+          "sources": [
+            {
+              "title": "SBS, retail photo services outage",
+              "url": "https://www.sbs.com.au/news/article/fujifilm-officeworks-big-w-harvey-norman-photo-services-outage/w9dk2u8kg"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "entertainment-com-au",
       "organisation": "Entertainment.com.au",
       "country": "Australia",
       "sector": "Retail",
       "type": "Data breach",
-      "status": "Reported",
+      "status": "Restored",
       "firstReported": "2026-12-24",
       "lastUpdated": "2026-12-24",
-      "summary": "Membership service reportedly disclosed a cyberattack.",
-      "affected": "Member names, contact details, dates of birth and order histories reportedly exposed; count unverified.",
+      "summary": "Entertainment Rewards confirmed customer information was compromised. App and website have been restored; impacted members notified.",
+      "affected": "Customer information compromised; names, contact details, dates of birth and order histories were reported. Company says passwords and payment-card details were unaffected. Count unknown.",
       "tags": [
-        "Personal information"
+        "Personal information",
+        "Service disruption"
       ],
       "sources": [
+        {
+          "title": "Entertainment Rewards cyber incident update",
+          "url": "https://www.entertainment.com.au/cyber-incident"
+        },
         {
           "title": "Guardian Australia, breach at MatchWorks and Entertainment",
           "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked"
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "The company confirmed its app and website were restored and affected members notified; credit card information and passwords were not affected.",
+          "sources": [
+            {
+              "title": "Entertainment Rewards cyber incident update",
+              "url": "https://www.entertainment.com.au/cyber-incident"
+            }
+          ]
+        },
         {
           "date": "2026-12-24",
           "text": "Guardian Australia reported exposure of membership data; public company notice not independently located.",
@@ -372,6 +627,73 @@
       ]
     },
     {
+      "id": "qld-health-everlight-radiology",
+      "organisation": "Everlight Radiology / Queensland Health and Canberra Health Services",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-23",
+      "lastUpdated": "2026-12-24",
+      "summary": "Radiology provider confirmed unauthorised access to patient information from Queensland and ACT hospitals through a staff account; the incident is contained.",
+      "affected": "Queensland: 15 patients identified, including names, addresses, DOB and Medicare details. ACT: personal and clinical information of imaging patients at Canberra and North Canberra hospitals between 2019 and 2025; count unknown.",
+      "tags": [
+        "Personal information",
+        "Health information",
+        "Identity documents"
+      ],
+      "sources": [
+        {
+          "title": "Canberra Health Services, Everlight Radiology incident",
+          "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
+        },
+        {
+          "title": "Queensland Government, 23–24 December cyber response",
+          "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+        },
+        {
+          "title": "Brisbane Times, five additional supplier incidents",
+          "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "Canberra Health Services confirmed personal and clinical imaging information was accessed; affected patients will be contacted directly. Everlight reported the account was secured.",
+          "sources": [
+            {
+              "title": "Canberra Health Services, Everlight Radiology incident",
+              "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Affected patients are being contacted and investigation continues; no revised count provided.",
+          "sources": [
+            {
+              "title": "Queensland Government, 23–24 December cyber response",
+              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Queensland Health disclosed the separate Everlight incident involving 15 patients.",
+          "sources": [
+            {
+              "title": "Queensland Government, 23–24 December cyber response",
+              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+            },
+            {
+              "title": "Brisbane Times, five additional supplier incidents",
+              "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "matchworks",
       "organisation": "MatchWorks / genU",
       "country": "Australia",
@@ -444,59 +766,6 @@
       ]
     },
     {
-      "id": "qld-health-everlight-radiology",
-      "organisation": "Queensland Health / Everlight Radiology",
-      "country": "Australia",
-      "sector": "Healthcare",
-      "type": "Supplier breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-23",
-      "lastUpdated": "2026-12-24",
-      "summary": "Radiology supplier breach identified patient information from Gold Coast and Sunshine Coast health services.",
-      "affected": "15 patients identified on 23 December; names, addresses, DOB and Medicare details.",
-      "tags": [
-        "Personal information",
-        "Health information",
-        "Identity documents"
-      ],
-      "sources": [
-        {
-          "title": "Queensland Government, 23–24 December cyber response",
-          "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
-        },
-        {
-          "title": "Brisbane Times, five additional supplier incidents",
-          "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-24",
-          "text": "Affected patients are being contacted and investigation continues; no revised count provided.",
-          "sources": [
-            {
-              "title": "Queensland Government, 23–24 December cyber response",
-              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "text": "Queensland Health disclosed the separate Everlight incident involving 15 patients.",
-          "sources": [
-            {
-              "title": "Queensland Government, 23–24 December cyber response",
-              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
-            },
-            {
-              "title": "Brisbane Times, five additional supplier incidents",
-              "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "qld-health-optml",
       "organisation": "Queensland Health / OpTML",
       "country": "Australia",
@@ -543,6 +812,67 @@
             {
               "title": "Brisbane Times, five additional supplier incidents",
               "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basware",
+      "organisation": "Basware / invoice processing customers",
+      "country": "Finland",
+      "sector": "Technology",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-22",
+      "lastUpdated": "2026-12-24",
+      "summary": "Invoice-processing provider incident affected customers across several countries, including Ramirent and Islington Council; payments and invoices delayed.",
+      "affected": "Historical invoice and supplier data accessed; some supplier bank and contact details may be involved. Global affected count unknown.",
+      "tags": [
+        "Personal information",
+        "Financial information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Ramirent, Basware security incident",
+          "url": "https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/"
+        },
+        {
+          "title": "Islington Council, supplier data security incident",
+          "url": "https://www.islington.gov.uk/about-the-council/cyber-security/information-for-suppliers-on-data-security-incident"
+        },
+        {
+          "title": "ENGIE Belgium, Basware invoicing update",
+          "url": "https://www.engie.be/nl/professionals/support/faq/factuur/basware-beveiliging/?ebl_location=footer"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "Ramirent said only limited business information was involved, with no indication of misuse. Other customers reported historical invoice and supplier data exposure and invoicing delays.",
+          "sources": [
+            {
+              "title": "Ramirent, 24 December update",
+              "url": "https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/"
+            },
+            {
+              "title": "Islington Council, supplier data security incident",
+              "url": "https://www.islington.gov.uk/about-the-council/cyber-security/information-for-suppliers-on-data-security-incident"
+            },
+            {
+              "title": "ENGIE Belgium, Basware invoicing update",
+              "url": "https://www.engie.be/nl/professionals/support/faq/factuur/basware-beveiliging/?ebl_location=footer"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Ramirent reported unauthorised access to customer data and unavailable invoice systems, with possible payment delays.",
+          "sources": [
+            {
+              "title": "Ramirent, Basware security incident",
+              "url": "https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/"
             }
           ]
         }
@@ -646,12 +976,16 @@
       "status": "Confirmed",
       "firstReported": "2026-12-10",
       "lastUpdated": "2026-12-24",
-      "summary": "Shared provider breach affected Kathmandu, Rip Curl, Sportscraft, Purebaby, Bonds, Kmart, IKEA, Maggie Beer, The Hamper Emporium, Gifts Australia and Fantastic Furniture.",
+      "summary": "Shared provider breach affected Kathmandu, Rip Curl, Sportscraft, Purebaby, Bonds, Kmart, IKEA, Maggie Beer, The Hamper Emporium, Gifts Australia, Fantastic Furniture, Billabong, Quiksilver, Roxy, Surf Dive 'n Ski and Volcom.",
       "affected": "Names, contacts, orders and products depending on brand; total unknown. Fantastic Furniture says its own website and systems unaffected.",
       "tags": [
         "Personal information"
       ],
       "sources": [
+        {
+          "title": "Quiksilver group, Yotpo security incident notice",
+          "url": "https://quiksilver.gorgias.help/en-US/yotpo-data-security-incident-9574228?isEmbedded=true"
+        },
         {
           "title": "ABC News, Fantastic Furniture customer notification",
           "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
@@ -723,6 +1057,16 @@
           ]
         },
         {
+          "date": "2026-12-20",
+          "text": "Quiksilver group's customer notice included Billabong, Quiksilver, Roxy, Surf Dive 'n Ski and Volcom. Contact, postal and order information may have been involved; passwords and payment details were not affected.",
+          "sources": [
+            {
+              "title": "Quiksilver group, Yotpo security incident notice",
+              "url": "https://quiksilver.gorgias.help/en-US/yotpo-data-security-incident-9574228?isEmbedded=true"
+            }
+          ]
+        },
+        {
           "date": "2026-12-19",
           "text": "Kmart confirmed participation in same supplier incident.",
           "sources": [
@@ -779,6 +1123,67 @@
             {
               "title": "Yotpo’s notice",
               "url": "https://www.yotpo.com/blog/notice-of-security-incident/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "triple-whale",
+      "organisation": "Triple Whale / Scanlan Theodore, Hello Molly and Papinelle",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-07",
+      "lastUpdated": "2026-12-24",
+      "summary": "Australian fashion retailers reported customer records copied or potentially accessed through analytics provider Triple Whale.",
+      "affected": "Names, contact details, addresses, customer segment and spending totals depending on retailer. Scanlan Theodore estimated 44% of Australian online-store records; Papinelle described a large proportion potentially accessed with no count. No evidence of password or payment-card exposure.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Papinelle Australian customer notice, 24 December",
+          "url": "https://www.papinelle.com/pages/faq"
+        },
+        {
+          "title": "Scanlan Theodore customer notice",
+          "url": "https://www.scanlantheodore.com/au/customer-statement"
+        },
+        {
+          "title": "7NEWS on the Hello Molly notification",
+          "url": "https://7news.com.au/news/cyber-attack/australian-fashion-brands-hello-molly-scanlan-theodore-in-international-data-breach-after-us-tech-provider-hacked-c-23311800"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "Papinelle disclosed possible access to a large proportion of Australian online-store customer records and ended its agreement with Triple Whale. US and NZ stores were not involved.",
+          "sources": [
+            {
+              "title": "Papinelle Australian customer notice, 24 December",
+              "url": "https://www.papinelle.com/pages/faq"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Hello Molly notified Australian customers that its own customer records were also involved in the Triple Whale incident.",
+          "sources": [
+            {
+              "title": "7NEWS on the Hello Molly notification",
+              "url": "https://7news.com.au/news/cyber-attack/australian-fashion-brands-hello-molly-scanlan-theodore-in-international-data-breach-after-us-tech-provider-hacked-c-23311800"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Scanlan Theodore said about 44% of its Australian online store’s customer records had been copied. It said passwords and card details were unaffected.",
+          "sources": [
+            {
+              "title": "Scanlan Theodore customer notice",
+              "url": "https://www.scanlantheodore.com/au/customer-statement"
             }
           ]
         }
@@ -961,12 +1366,16 @@
       "status": "Confirmed",
       "firstReported": "2026-12-23",
       "lastUpdated": "2026-12-23",
-      "summary": "Some ATO services are temporarily unavailable during the holiday period to reduce exposure to cyber threats; no confirmed ATO breach.",
+      "summary": "ATO temporarily suspended some services for cyber-risk reduction; it explicitly says its systems have not been breached and taxpayer data has not been compromised.",
       "affected": "Affected digital services include some superannuation functions. Main individual, business and tax-agent services remain open; planned restoration 4 January.",
       "tags": [
         "Service disruption"
       ],
       "sources": [
+        {
+          "title": "ATO, precautionary steps to strengthen security",
+          "url": "https://www.ato.gov.au/media-centre/ato-takes-precautionary-steps-to-strengthen-system-security"
+        },
         {
           "title": "iTnews, government service pauses",
           "url": "https://www.itnews.com.au/news/asic-finance-ato-to-pause-some-online-services-for-over-a-week-631249"
@@ -977,6 +1386,16 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-23",
+          "text": "The ATO clarified that the holiday precaution was not a response to a breach of its systems or compromise of taxpayer data.",
+          "sources": [
+            {
+              "title": "ATO, precautionary steps to strengthen security",
+              "url": "https://www.ato.gov.au/media-centre/ato-takes-precautionary-steps-to-strengthen-system-security"
+            }
+          ]
+        },
         {
           "date": "2026-12-23",
           "text": "Reporting confirmed certain ATO systems would be suspended as a precaution from 24 December to 4 January.",
@@ -3917,53 +4336,6 @@
       ]
     },
     {
-      "id": "triple-whale",
-      "organisation": "Triple Whale / Scanlan Theodore and Hello Molly",
-      "country": "Australia",
-      "sector": "Retail",
-      "type": "Supplier breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-07",
-      "lastUpdated": "2026-12-16",
-      "summary": "Customer records from two Australian fashion retailers were copied from the analytics provider Triple Whale.",
-      "affected": "Records included names, email addresses and spending totals. Some also included phone numbers and postal addresses.",
-      "tags": [
-        "Personal information"
-      ],
-      "sources": [
-        {
-          "title": "Scanlan Theodore customer notice",
-          "url": "https://www.scanlantheodore.com/au/customer-statement"
-        },
-        {
-          "title": "7NEWS on the Hello Molly notification",
-          "url": "https://7news.com.au/news/cyber-attack/australian-fashion-brands-hello-molly-scanlan-theodore-in-international-data-breach-after-us-tech-provider-hacked-c-23311800"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-16",
-          "text": "Hello Molly notified Australian customers that its own customer records were also involved in the Triple Whale incident.",
-          "sources": [
-            {
-              "title": "7NEWS on the Hello Molly notification",
-              "url": "https://7news.com.au/news/cyber-attack/australian-fashion-brands-hello-molly-scanlan-theodore-in-international-data-breach-after-us-tech-provider-hacked-c-23311800"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-07",
-          "text": "Scanlan Theodore said about 44% of its Australian online store’s customer records had been copied. It said passwords and card details were unaffected.",
-          "sources": [
-            {
-              "title": "Scanlan Theodore customer notice",
-              "url": "https://www.scanlantheodore.com/au/customer-statement"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "workforce-health",
       "organisation": "Workforce Health Assessors",
       "country": "Australia",
@@ -5783,6 +6155,83 @@
       ]
     },
     {
+      "id": "amadeus",
+      "organisation": "Amadeus / Qantas, Malaysia Airlines and Thai Airways",
+      "country": "Australia",
+      "sector": "Travel",
+      "type": "Supplier breach",
+      "status": "Investigating",
+      "firstReported": "2026-11-01",
+      "lastUpdated": "2026-11-10",
+      "summary": "Booking provider Amadeus incident affected Thai Airways passenger records; Qantas and Malaysia Airlines investigated possible exposure.",
+      "affected": "Thai Airways reported 60,529 passenger booking records accessed, potentially including contact, passport, frequent-flyer and travel details; card details unaffected. Qantas passenger impact still unconfirmed.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Thai PBS World, 60,529 booking records",
+          "url": "https://www.thaipbsworld.com/travel-tourism/572501"
+        },
+        {
+          "title": "Thai Airways, Amadeus reports unauthorised access",
+          "url": "https://www.thaiairways.com/en-ca/content/news-and-announcements/amadeus-reports-unauthorized-access-to-thai-passenger-data/"
+        },
+        {
+          "title": "Reuters on Malaysia Airlines",
+          "url": "https://www.reuters.com/legal/litigation/malaysia-airlines-says-customers-may-be-affected-by-amadeus-breach-2026-11-01/"
+        },
+        {
+          "title": "Bernama on the airline’s statement",
+          "url": "https://www.bernama.com/en/news.php?id=2628529"
+        },
+        {
+          "title": "7NEWS on the Qantas investigation",
+          "url": "https://7news.com.au/news/qantas-among-travel-companies-probing-data-breach-and-customer-booking-impacts-after-amadeus-cyber-attack-c-23102073"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-10",
+          "text": "Thai Airways confirmed approximately 60,529 passenger booking records were accessed. Airline systems and operations unaffected; no credit-card information affected.",
+          "sources": [
+            {
+              "title": "Thai Airways, Amadeus reports unauthorised access",
+              "url": "https://www.thaiairways.com/en-ca/content/news-and-announcements/amadeus-reports-unauthorized-access-to-thai-passenger-data/"
+            },
+            {
+              "title": "Thai PBS World, 60,529 booking records",
+              "url": "https://www.thaipbsworld.com/travel-tourism/572501"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-02",
+          "text": "Qantas said it had notified the Australian Cyber Security Centre and was investigating whether any of its customer information was affected.",
+          "sources": [
+            {
+              "title": "7NEWS on the Qantas investigation",
+              "url": "https://7news.com.au/news/qantas-among-travel-companies-probing-data-breach-and-customer-booking-impacts-after-amadeus-cyber-attack-c-23102073"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-01",
+          "text": "Malaysia Airlines warned that some customer information processed through Amadeus may have been affected. It said its own systems had not been compromised.",
+          "sources": [
+            {
+              "title": "Reuters on Malaysia Airlines",
+              "url": "https://www.reuters.com/legal/litigation/malaysia-airlines-says-customers-may-be-affected-by-amadeus-breach-2026-11-01/"
+            },
+            {
+              "title": "Bernama on the airline’s statement",
+              "url": "https://www.bernama.com/en/news.php?id=2628529"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "who-gives-a-crap",
       "organisation": "Who Gives A Crap",
       "country": "Australia",
@@ -5933,61 +6382,6 @@
             {
               "title": "First State Auctions statement to Cyber Daily",
               "url": "https://www.cyberdaily.au/security/14393-exclusive-sydney-based-first-state-auctions-customer-data-impacted-by-cyber-incident"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "amadeus",
-      "organisation": "Amadeus / Qantas and Malaysia Airlines",
-      "country": "Australia",
-      "sector": "Travel",
-      "type": "Supplier breach",
-      "status": "Investigating",
-      "firstReported": "2026-11-01",
-      "lastUpdated": "2026-11-02",
-      "summary": "Qantas and Malaysia Airlines investigated whether a breach at booking provider Amadeus exposed passenger details.",
-      "affected": "Booking information may have been exposed. Amadeus found no evidence of access to payment details. The impact on Qantas passengers was still being assessed.",
-      "tags": [
-        "Personal information"
-      ],
-      "sources": [
-        {
-          "title": "Reuters on Malaysia Airlines",
-          "url": "https://www.reuters.com/legal/litigation/malaysia-airlines-says-customers-may-be-affected-by-amadeus-breach-2026-11-01/"
-        },
-        {
-          "title": "Bernama on the airline’s statement",
-          "url": "https://www.bernama.com/en/news.php?id=2628529"
-        },
-        {
-          "title": "7NEWS on the Qantas investigation",
-          "url": "https://7news.com.au/news/qantas-among-travel-companies-probing-data-breach-and-customer-booking-impacts-after-amadeus-cyber-attack-c-23102073"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-11-02",
-          "text": "Qantas said it had notified the Australian Cyber Security Centre and was investigating whether any of its customer information was affected.",
-          "sources": [
-            {
-              "title": "7NEWS on the Qantas investigation",
-              "url": "https://7news.com.au/news/qantas-among-travel-companies-probing-data-breach-and-customer-booking-impacts-after-amadeus-cyber-attack-c-23102073"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-01",
-          "text": "Malaysia Airlines warned that some customer information processed through Amadeus may have been affected. It said its own systems had not been compromised.",
-          "sources": [
-            {
-              "title": "Reuters on Malaysia Airlines",
-              "url": "https://www.reuters.com/legal/litigation/malaysia-airlines-says-customers-may-be-affected-by-amadeus-breach-2026-11-01/"
-            },
-            {
-              "title": "Bernama on the airline’s statement",
-              "url": "https://www.bernama.com/en/news.php?id=2628529"
             }
           ]
         }
