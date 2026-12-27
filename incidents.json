@@ -1,6 +1,318 @@
 {
-  "updatedAt": "2026-12-26T09:54:54Z",
+  "updatedAt": "2026-12-27T12:35:33.381Z",
   "incidents": [
+    {
+      "id": "electrolux-australia",
+      "organisation": "Electrolux Australia / Westinghouse / AEG / BeefEater / Unilux",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Cyberattack",
+      "status": "Restored",
+      "firstReported": "2026-12-25",
+      "lastUpdated": "2026-12-27",
+      "summary": "Five Australian online stores resumed normal checkout after unauthorised payment-page activity. Electrolux estimates about 18,000 consumers may be affected; investigation continues.",
+      "affected": "Customers entering payment information between 1 September and 25 December may have had contact and card details captured. Confirmed number remains unknown; no evidence of core system or database compromise.",
+      "tags": [
+        "Financial information",
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "ABC News, Electrolux Australian websites investigation",
+          "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+        },
+        {
+          "title": "Reuters, Electrolux estimates potential consumer impact",
+          "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
+        },
+        {
+          "title": "Guardian, Electrolux and Bunnings updates",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+        },
+        {
+          "title": "AAP, Electrolux restores Australian online shops",
+          "url": "https://aapnews.aap.com.au/news/no-evidence-homeware-brand-compromised-in-card-skim"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "text": "Company estimates approximately 18,000 consumers may be affected, with potentially exposed card and contact information. Third-party supplier access was implicated; consumer notifications planned.",
+          "sources": [
+            {
+              "title": "Reuters, Electrolux estimates potential consumer impact",
+              "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
+            },
+            {
+              "title": "Guardian, Electrolux and Bunnings updates",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "All stores and payment services repaired and resumed. Electrolux identified potential exposure period as 1 September–25 December.",
+          "sources": [
+            {
+              "title": "AAP, Electrolux restores Australian online shops",
+              "url": "https://aapnews.aap.com.au/news/no-evidence-homeware-brand-compromised-in-card-skim"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "text": "ABC reported independent confirmation of malicious checkout activity across the five brands; Electrolux confirmed the investigation and payment suspension.",
+          "sources": [
+            {
+              "title": "ABC News, Electrolux Australian websites investigation",
+              "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miclub-second-incident",
+      "organisation": "MiClub (second December incident)",
+      "country": "Australia",
+      "sector": "Sport",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-24",
+      "lastUpdated": "2026-12-27",
+      "summary": "A second incident on 23 December led to a renewed nationwide MiClub outage; systems unavailable until at least 30 December.",
+      "affected": "Golf bookings, scoring, club websites, membership and account charging interrupted. Independent investigation continues; additional member-data exposure and affected population unknown.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Portsea Golf Club, MiClub incident and service updates",
+          "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+        },
+        {
+          "title": "Golf Australia, third-party club software update",
+          "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "text": "Portsea Golf Club reported alternative booking and scoring arrangements; MiClub systems still unavailable and impact on Portsea member information unknown.",
+          "sources": [
+            {
+              "title": "Portsea Golf Club, MiClub incident and service updates",
+              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "MiClub confirmed outage across club systems through at least 30 December and ongoing assessment of affected data; Golf Australia confirmed separate second incident.",
+          "sources": [
+            {
+              "title": "Portsea Golf Club, MiClub incident and service updates",
+              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+            },
+            {
+              "title": "Golf Australia, third-party club software update",
+              "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Clubs reported extended access interruption following the second incident.",
+          "sources": [
+            {
+              "title": "Portsea Golf Club, MiClub incident and service updates",
+              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bunnings",
+      "organisation": "Bunnings",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-10",
+      "lastUpdated": "2026-12-27",
+      "summary": "Initial breach affected approximately 70,000 customer and supplier records; online order information also accessed. Wider precautionary notices went to online customers on 26–27 December; additional exposure has not been established.",
+      "affected": "Names, contact and billing/delivery addresses, order information and Flybuys account numbers potentially affected. No evidence of password, date-of-birth or card exposure; additional count unknown.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Bunnings",
+          "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
+        },
+        {
+          "title": "Bunnings’ update",
+          "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident"
+        },
+        {
+          "title": "Wesfarmers ASX announcement",
+          "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077q5yw6jc2746.pdf#page=1"
+        },
+        {
+          "title": "ABC News, wider Bunnings customer notification",
+          "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944"
+        },
+        {
+          "title": "Guardian, Electrolux and Bunnings updates",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+        },
+        {
+          "title": "Nine, Boxing Day precautionary customer notices",
+          "url": "https://www.nine.com.au/australia-news/bunnings-cyberattack-number-of-customers-impacted-by-hack-20261226-p61oux.html"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "text": "Reports confirmed wider precautionary messages, including some recipients previously told they were unaffected. Additional customer exposure and count remain unknown.",
+          "sources": [
+            {
+              "title": "ABC News, wider Bunnings customer notification",
+              "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944"
+            },
+            {
+              "title": "Guardian, Electrolux and Bunnings updates",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Boxing Day notices warned additional customers about potential exposure including order details and Flybuys account numbers.",
+          "sources": [
+            {
+              "title": "Nine, Boxing Day precautionary customer notices",
+              "url": "https://www.nine.com.au/australia-news/bunnings-cyberattack-number-of-customers-impacted-by-hack-20261226-p61oux.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Initial breach affected about 70,000 customer and supplier records; later confirmed online order data accessed in AU/NZ. Names, contacts, order data; passwords and cards not accessed; additional count unknown.",
+          "sources": [
+            {
+              "title": "Bunnings",
+              "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
+            },
+            {
+              "title": "Bunnings’ update",
+              "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Around 70,000 customer and supplier records affected in initial report.",
+          "sources": [
+            {
+              "title": "www.bunnings.com.au",
+              "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Wesfarmers disclosed access to about 70,000 Bunnings customer and supplier records. The initial findings covered names, email addresses and some phone numbers.",
+          "sources": [
+            {
+              "title": "Wesfarmers ASX announcement",
+              "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077q5yw6jc2746.pdf#page=1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blackboard-lms-global",
+      "organisation": "Blackboard LMS",
+      "country": "Global",
+      "sector": "Education",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-26",
+      "lastUpdated": "2026-12-26",
+      "summary": "Blackboard took its global learning management system offline during a security investigation. Recovery expected to require at least another 24 hours from the afternoon of 26 December (EST).",
+      "affected": "Teaching and learning systems affected in Asia-Pacific, Americas, Europe, Africa and Middle East. Company believes security impact may be limited to a subset of customers; data exposure and count unknown.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Blackboard, global LMS service interruption",
+          "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-26",
+          "text": "Provider reported security issue and precautionary shutdown; later clarified regional scope and planned direct notification if customer information was affected.",
+          "sources": [
+            {
+              "title": "Blackboard, global LMS service interruption",
+              "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pointclickcare-senior-care-ehr",
+      "organisation": "PointClickCare Senior Care EHR",
+      "country": "United States / Canada",
+      "sector": "Healthcare",
+      "type": "Cyberattack",
+      "status": "Restored",
+      "firstReported": "2026-12-25",
+      "lastUpdated": "2026-12-26",
+      "summary": "Confirmed security incident led to precautionary suspension of senior-care electronic health records. Core platform returned on 26 December, with associated services still degraded or interrupted.",
+      "affected": "Clinical/operational workflows and medication-related services were disrupted across North American care providers; patient-data access or exposure and number affected remain unconfirmed.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "PointClickCare, Senior Care EHR service status",
+          "url": "https://status.pointclickcare.com/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-26",
+          "text": "Security incident confirmed; gradual recovery began and core EHR became available late that day. Monitoring continues, with related integrations and services affected.",
+          "sources": [
+            {
+              "title": "PointClickCare, Senior Care EHR service status",
+              "url": "https://status.pointclickcare.com/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Suspicious activity prompted precautionary removal of platform from service and extended downtime advice for care facilities.",
+          "sources": [
+            {
+              "title": "PointClickCare, Senior Care EHR service status",
+              "url": "https://status.pointclickcare.com/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "hellofresh",
       "organisation": "HelloFresh Group / Australia",
@@ -49,35 +361,127 @@
       ]
     },
     {
-      "id": "electrolux-australia",
-      "organisation": "Electrolux Australia / Westinghouse / AEG / BeefEater / Unilux",
+      "id": "golf-australia",
+      "organisation": "Golf Australia / MiClub",
       "country": "Australia",
-      "sector": "Retail",
-      "type": "Cyberattack",
-      "status": "Investigating",
-      "firstReported": "2026-12-25",
-      "lastUpdated": "2026-12-25",
-      "summary": "Electrolux is investigating payment-card skimming reported on five Australian online shops; payment gateways were disabled.",
-      "affected": "Customer checkout and payment information may be exposed. Actual theft, duration and affected customer count remain unconfirmed.",
+      "sector": "Sport",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-22",
+      "lastUpdated": "2026-12-26",
+      "summary": "First supplier-related incident affected 38 golf clubs; third-party connections remain suspended. MiClub subsequently reported a separate second incident, recorded separately.",
+      "affected": "4,405 golfers: names, emails, dates of birth and some home addresses; no passwords or financial data identified in first incident. Third-party handicap submissions interrupted.",
       "tags": [
-        "Financial information",
         "Personal information",
         "Service disruption"
       ],
       "sources": [
         {
-          "title": "ABC News, Electrolux Australian websites investigation",
-          "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+          "title": "Golf Australia Magazine, preliminary findings",
+          "url": "https://www.golfaustralia.com.au/golf-australia-cyber-attack"
+        },
+        {
+          "title": "Golf Australia GA CONNECT update",
+          "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+        },
+        {
+          "title": "Burleigh Golf Club handicap update",
+          "url": "https://www.burleighgolfclub.com.au/cms/2026/12/handicaps-temporarily-not-updating-to-golf-australia/"
+        },
+        {
+          "title": "Golf Australia incident update",
+          "url": "https://golf.com.au/news/ga-connect-cyber-incident-update"
+        },
+        {
+          "title": "Details",
+          "url": "https://www.ausleisure.com.au/news/golf-australia-cyber-incident-affects-4405-golfers-across-38-clubs"
+        },
+        {
+          "title": "Portsea Golf Club, MiClub incident and service updates",
+          "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-26",
+          "text": "Golf Australia confirmed a second MiClub cyber incident and continued suspension of third-party connections. The second incident's impact is being assessed separately.",
+          "sources": [
+            {
+              "title": "Golf Australia, third-party club software update",
+              "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+            },
+            {
+              "title": "Portsea Golf Club, MiClub incident and service updates",
+              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Third-party connections remain suspended; Burleigh Golf Club reported reconnection not expected before week of 4 January. Short MiClub outage resolved.",
+          "sources": [
+            {
+              "title": "Golf Australia GA CONNECT update",
+              "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+            },
+            {
+              "title": "Burleigh Golf Club handicap update",
+              "url": "https://www.burleighgolfclub.com.au/cms/2026/12/handicaps-temporarily-not-updating-to-golf-australia/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "text": "38 clubs affected by shared provider breach. 4,405 golfers: names, emails, DOB and some home addresses; no passwords or financial data.",
+          "sources": [
+            {
+              "title": "Details",
+              "url": "https://www.ausleisure.com.au/news/golf-australia-cyber-incident-affects-4405-golfers-across-38-clubs"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Preliminary findings identified records of 4,405 golfers across 38 facilities.",
+          "sources": [
+            {
+              "title": "Golf Australia Magazine, preliminary findings",
+              "url": "https://www.golfaustralia.com.au/golf-australia-cyber-attack"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fujicco-mail-order",
+      "organisation": "Fujicco",
+      "country": "Japan",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-25",
+      "lastUpdated": "2026-12-25",
+      "summary": "Japanese food company disclosed unauthorised access involving its mail-order customer system, including telephone orders. It assessed 2,434,597 data records as leaked; unique person count remains unknown.",
+      "affected": "Contact information, birth dates, demographic and order/shipping details. Records related to 150 partially masked/encrypted cards were accessed, but export of card details, credentials and some other information is unconfirmed.",
+      "tags": [
+        "Personal information",
+        "Financial information",
+        "Credentials"
+      ],
+      "sources": [
+        {
+          "title": "Fujicco, official mail-order data breach disclosure (Japanese PDF)",
+          "url": "https://www.fujicco.co.jp/corp/upload/pr_261225_3.pdf"
         }
       ],
       "updates": [
         {
           "date": "2026-12-25",
-          "text": "ABC reported independent confirmation of malicious checkout activity across the five brands; Electrolux confirmed the investigation and payment suspension.",
+          "text": "Company disclosed investigation, closure of mail-order website on 22 December and notification to privacy regulator on 24 December. Customer notifications planned; 2,434,597 is a record count, not a count of individuals.",
           "sources": [
             {
-              "title": "ABC News, Electrolux Australian websites investigation",
-              "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+              "title": "Fujicco, official mail-order data breach disclosure (Japanese PDF)",
+              "url": "https://www.fujicco.co.jp/corp/upload/pr_261225_3.pdf"
             }
           ]
         }
@@ -818,6 +1222,50 @@
       ]
     },
     {
+      "id": "sw-accountants-advisors",
+      "organisation": "SW Accountants & Advisors",
+      "country": "Australia",
+      "sector": "Finance",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-23",
+      "lastUpdated": "2026-12-24",
+      "summary": "Unauthorised access to a staff account was contained; external specialists are investigating. Services continue normally.",
+      "affected": "Some tax file numbers were involved, with ATO protective measures requested. Other data categories and affected count remain unknown.",
+      "tags": [
+        "Personal information",
+        "Financial information"
+      ],
+      "sources": [
+        {
+          "title": "SW Accountants & Advisors, incident notice updated 24 December",
+          "url": "https://www.sw-au.com/iframe/?content=10544"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "Updated statement identified tax file numbers among affected information; ATO, OAIC and ACSC notified.",
+          "sources": [
+            {
+              "title": "SW Accountants & Advisors, incident notice updated 24 December",
+              "url": "https://www.sw-au.com/iframe/?content=10544"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Firm disclosed unauthorised account access and containment; investigation underway.",
+          "sources": [
+            {
+              "title": "SW Accountants & Advisors, incident notice updated 24 December",
+              "url": "https://www.sw-au.com/iframe/?content=10544"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "basware",
       "organisation": "Basware / invoice processing customers",
       "country": "Finland",
@@ -962,6 +1410,67 @@
             {
               "title": "Dicker Data ASX update, 22 December",
               "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qld-justice",
+      "organisation": "Queensland Justice",
+      "country": "Australia",
+      "sector": "Government",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-11",
+      "lastUpdated": "2026-12-24",
+      "summary": "Investigation continues after unauthorised access to over 11,000 documents. Queensland Justice is prioritising notifications to victims, children and others named in Beenleigh court records, and contacting affected liquor and gaming stakeholders.",
+      "affected": "Criminal verdict and judgment records covering 100 days in 2022, 2025 and 2026; some court administration records and liquor/gaming licensing and venue records. Some public records contain additional personal information. No evidence of birth/death/marriage or Blue Card database access; payroll unaffected.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Queensland Justice update",
+          "url": "https://www.justice.qld.gov.au/legals/privacy/cyber-security-incident"
+        },
+        {
+          "title": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "Department clarified affected court record types and years and started notifications involving liquor and gaming records. Access contained; scope assessment continues.",
+          "sources": [
+            {
+              "title": "Queensland Department of Justice, 24 December incident update",
+              "url": "https://www.justice.qld.gov.au/legals/privacy/cyber-security-incident"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Review identified confidential information of 199 Beenleigh court crime victims. More than 11,000 documents accessed; no evidence published at time of report.",
+          "sources": [
+            {
+              "title": "Queensland Justice update",
+              "url": "https://www.justice.qld.gov.au/legals/privacy/cyber-security-incident"
+            },
+            {
+              "title": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": "More than 11,000 documents reported accessed; investigation underway.",
+          "sources": [
+            {
+              "title": "www.justice.qld.gov.au",
+              "url": "https://www.justice.qld.gov.au/legals/privacy/cyber-security-incident"
             }
           ]
         }
@@ -1833,80 +2342,6 @@
             {
               "title": "Fair Go notice",
               "url": "https://www.fairgofinance.com.au/legal-and-compliance/cyber-incident/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "golf-australia",
-      "organisation": "Golf Australia / MiClub",
-      "country": "Australia",
-      "sector": "Sport",
-      "type": "Supplier breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-22",
-      "lastUpdated": "2026-12-23",
-      "summary": "38 clubs affected by shared provider incident; third-party connections suspended until at least the week beginning 4 January.",
-      "affected": "4,405 golfers: names, emails, DOB and some home addresses; no passwords or financial data. Existing handicaps and app available but third-party score submissions disrupted.",
-      "tags": [
-        "Personal information",
-        "Service disruption"
-      ],
-      "sources": [
-        {
-          "title": "Golf Australia Magazine, preliminary findings",
-          "url": "https://www.golfaustralia.com.au/golf-australia-cyber-attack"
-        },
-        {
-          "title": "Golf Australia GA CONNECT update",
-          "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
-        },
-        {
-          "title": "Burleigh Golf Club handicap update",
-          "url": "https://www.burleighgolfclub.com.au/cms/2026/12/handicaps-temporarily-not-updating-to-golf-australia/"
-        },
-        {
-          "title": "Golf Australia incident update",
-          "url": "https://golf.com.au/news/ga-connect-cyber-incident-update"
-        },
-        {
-          "title": "Details",
-          "url": "https://www.ausleisure.com.au/news/golf-australia-cyber-incident-affects-4405-golfers-across-38-clubs"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-23",
-          "text": "Third-party connections remain suspended; Burleigh Golf Club reported reconnection not expected before week of 4 January. Short MiClub outage resolved.",
-          "sources": [
-            {
-              "title": "Golf Australia GA CONNECT update",
-              "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
-            },
-            {
-              "title": "Burleigh Golf Club handicap update",
-              "url": "https://www.burleighgolfclub.com.au/cms/2026/12/handicaps-temporarily-not-updating-to-golf-australia/"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "text": "38 clubs affected by shared provider breach. 4,405 golfers: names, emails, DOB and some home addresses; no passwords or financial data.",
-          "sources": [
-            {
-              "title": "Details",
-              "url": "https://www.ausleisure.com.au/news/golf-australia-cyber-incident-affects-4405-golfers-across-38-clubs"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-22",
-          "text": "Preliminary findings identified records of 4,405 golfers across 38 facilities.",
-          "sources": [
-            {
-              "title": "Golf Australia Magazine, preliminary findings",
-              "url": "https://www.golfaustralia.com.au/golf-australia-cyber-attack"
             }
           ]
         }
@@ -3309,57 +3744,6 @@
       ]
     },
     {
-      "id": "qld-justice",
-      "organisation": "Queensland Justice",
-      "country": "Australia",
-      "sector": "Government",
-      "type": "Data breach",
-      "status": "Investigating",
-      "firstReported": "2026-12-11",
-      "lastUpdated": "2026-12-19",
-      "summary": "Review identified confidential information of 199 Beenleigh court crime victims.",
-      "affected": "More than 11,000 documents accessed; no evidence published at time of report.",
-      "tags": [
-        "Personal information"
-      ],
-      "sources": [
-        {
-          "title": "Queensland Justice update",
-          "url": "https://www.justice.qld.gov.au/legals/privacy/cyber-security-incident"
-        },
-        {
-          "title": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-19",
-          "text": "Review identified confidential information of 199 Beenleigh court crime victims. More than 11,000 documents accessed; no evidence published at time of report.",
-          "sources": [
-            {
-              "title": "Queensland Justice update",
-              "url": "https://www.justice.qld.gov.au/legals/privacy/cyber-security-incident"
-            },
-            {
-              "title": "ABC News",
-              "url": "https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "text": "More than 11,000 documents reported accessed; investigation underway.",
-          "sources": [
-            {
-              "title": "www.justice.qld.gov.au",
-              "url": "https://www.justice.qld.gov.au/legals/privacy/cyber-security-incident"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "medmate",
       "organisation": "Medmate",
       "country": "Australia",
@@ -4545,71 +4929,6 @@
             {
               "title": "Origin statement",
               "url": "https://www.originenergy.com.au/about/investors-media/1bill-investigating-cyber-security-incident/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bunnings",
-      "organisation": "Bunnings",
-      "country": "Australia",
-      "sector": "Retail",
-      "type": "Data breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-10",
-      "lastUpdated": "2026-12-14",
-      "summary": "Initial breach affected about 70,000 customer and supplier records; later confirmed online order data accessed in AU/NZ.",
-      "affected": "Names, contacts, order data; passwords and cards not accessed; additional count unknown.",
-      "tags": [
-        "Personal information"
-      ],
-      "sources": [
-        {
-          "title": "Bunnings",
-          "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
-        },
-        {
-          "title": "Bunnings’ update",
-          "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident"
-        },
-        {
-          "title": "Wesfarmers ASX announcement",
-          "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077q5yw6jc2746.pdf#page=1"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-14",
-          "text": "Initial breach affected about 70,000 customer and supplier records; later confirmed online order data accessed in AU/NZ. Names, contacts, order data; passwords and cards not accessed; additional count unknown.",
-          "sources": [
-            {
-              "title": "Bunnings",
-              "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
-            },
-            {
-              "title": "Bunnings’ update",
-              "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "text": "Around 70,000 customer and supplier records affected in initial report.",
-          "sources": [
-            {
-              "title": "www.bunnings.com.au",
-              "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-10",
-          "text": "Wesfarmers disclosed access to about 70,000 Bunnings customer and supplier records. The initial findings covered names, email addresses and some phone numbers.",
-          "sources": [
-            {
-              "title": "Wesfarmers ASX announcement",
-              "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077q5yw6jc2746.pdf#page=1"
             }
           ]
         }
