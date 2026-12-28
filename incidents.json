@@ -1,6 +1,228 @@
 {
-  "updatedAt": "2026-12-27T12:35:33.381Z",
+  "updatedAt": "2026-12-28T09:15:47.591Z",
   "incidents": [
+    {
+      "id": "blackboard-lms-global",
+      "organisation": "Blackboard LMS",
+      "country": "Global",
+      "sector": "Education",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-12-26",
+      "lastUpdated": "2026-12-28",
+      "summary": "Blackboard confirmed unauthorised access affecting a limited subset of customers, after taking its global learning management system offline. Phased recovery began on 27 December.",
+      "affected": "Teaching and learning across regions including University of Queensland disrupted. Most customers expected to regain services in 24–36 hours after recovery began; UQ still offline on 28 December. Customer/student data exposure and affected count unknown.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Blackboard, global LMS service interruption",
+          "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+        },
+        {
+          "title": "University of Queensland, Learn.UQ and Essentials outage",
+          "url": "https://status.its.uq.edu.au/issues/20101/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-28",
+          "text": "UQ reported that the platform remained offline with at least another 24 hours expected; no UQ student-data exposure confirmed.",
+          "sources": [
+            {
+              "title": "University of Queensland, Learn.UQ and Essentials outage",
+              "url": "https://status.its.uq.edu.au/issues/20101/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Blackboard confirmed unauthorised access and communication with directly affected customers; initiated phased service recovery, expecting most services within 24–36 hours, with customer configuration changes needed in some cases.",
+          "sources": [
+            {
+              "title": "Blackboard, global LMS service interruption",
+              "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Provider reported security issue and precautionary shutdown; later clarified regional scope and planned direct notification if customer information was affected.",
+          "sources": [
+            {
+              "title": "Blackboard, global LMS service interruption",
+              "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "UQ published its notice of the Learn.UQ and Essentials outage linked to the global Blackboard event.",
+          "sources": [
+            {
+              "title": "University of Queensland, Learn.UQ and Essentials outage",
+              "url": "https://status.its.uq.edu.au/issues/20101/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maybank-singapore",
+      "organisation": "Maybank Singapore",
+      "country": "Singapore",
+      "sector": "Finance",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-12-27",
+      "lastUpdated": "2026-12-27",
+      "summary": "Maybank confirmed an incident involving its Singapore web banking platform, restricted web access and reduced transfer limits while investigating.",
+      "affected": "About 1,160 customers affected, of whom 138 experienced unauthorised transfers totalling S$227,000. Bank pledged reimbursement. Mobile banking, cards and ATMs available; data exposure not stated.",
+      "tags": [
+        "Financial information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Maybank Singapore, banking service disruption update",
+          "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "text": "Bank disclosed the number of affected customers and unauthorised transfers; web banking access restricted since 25 December.",
+          "sources": [
+            {
+              "title": "Maybank Singapore, banking service disruption update",
+              "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "synnex-australia",
+      "organisation": "Synnex Australia",
+      "country": "Australia",
+      "sector": "Technology",
+      "type": "Supplier breach",
+      "status": "Reported",
+      "firstReported": "2026-12-27",
+      "lastUpdated": "2026-12-27",
+      "summary": "Security provider Huntress suspects a compromise of the IT distributor; activity detected across Microsoft 365 customer environments. Synnex confirmation has not been located.",
+      "affected": "Huntress observed a Synnex login obtaining access tokens for at least 426 Microsoft 365 tenants it protects. What information was accessed or changed, and the wider scope, remain unknown.",
+      "tags": [
+        "Credentials",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Huntress, Synnex Australia incident advisory",
+          "url": "https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "text": "Huntress reported the suspected distributor compromise and advised customers to block or remove delegated access while reviewing their environments.",
+          "sources": [
+            {
+              "title": "Huntress, Synnex Australia incident advisory",
+              "url": "https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wallonia-brussels-federation",
+      "organisation": "Wallonia-Brussels Federation",
+      "country": "Belgium",
+      "sector": "Government",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-27",
+      "lastUpdated": "2026-12-27",
+      "summary": "Belgium's French-speaking community government disclosed a major cybersecurity incident disrupting multiple IT systems.",
+      "affected": "Some public services unavailable or difficult to access. Exact affected services, duration and whether personal information was compromised have not been determined.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Belga via Medi-Sphere, regional government statement",
+          "url": "https://medi-sphere.be/fr/actualites/la-federation-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite.html"
+        },
+        {
+          "title": "Reuters, Wallonia-Brussels Federation government incident",
+          "url": "https://www.reuters.com/legal/government/belgiums-french-speaking-regions-government-hit-by-major-cybersecurity-incident-2026-12-28/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "text": "Minister-President's office reported the incident and investigation; technical teams mobilised to secure systems. Reuters reported the statement on 28 December.",
+          "sources": [
+            {
+              "title": "Belga via Medi-Sphere, regional government statement",
+              "url": "https://medi-sphere.be/fr/actualites/la-federation-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite.html"
+            },
+            {
+              "title": "Reuters, Wallonia-Brussels Federation government incident",
+              "url": "https://www.reuters.com/legal/government/belgiums-french-speaking-regions-government-hit-by-major-cybersecurity-incident-2026-12-28/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connectwise-australia-portal",
+      "organisation": "ConnectWise Australia portal",
+      "country": "Australia",
+      "sector": "Technology",
+      "type": "Cyberattack",
+      "status": "Restored",
+      "firstReported": "2026-12-26",
+      "lastUpdated": "2026-12-27",
+      "summary": "ConnectWise took the Australian portal offline as a precaution after suspicious database activity, then contained the activity and restored service.",
+      "affected": "Australian portal and dependent services disrupted. Encrypted integration keys for a limited number of partners reset as a precaution; no evidence of downstream impact. Other regions and independent products unaffected.",
+      "tags": [
+        "Credentials",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "ConnectWise, Australian portal security notices",
+          "url": "https://www.connectwise.com/company/trust/advisories"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "text": "Company reported containment, restoration of the affected database and portal, and precautionary reset of affected partners' integration keys.",
+          "sources": [
+            {
+              "title": "ConnectWise, Australian portal security notices",
+              "url": "https://www.connectwise.com/company/trust/advisories"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "ConnectWise reported suspicious activity on Australian database servers and suspended the Australian portal pending investigation.",
+          "sources": [
+            {
+              "title": "ConnectWise, Australian portal security notices",
+              "url": "https://www.connectwise.com/company/trust/advisories"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "electrolux-australia",
       "organisation": "Electrolux Australia / Westinghouse / AEG / BeefEater / Unilux",
@@ -73,6 +295,60 @@
       ]
     },
     {
+      "id": "pointclickcare-senior-care-ehr",
+      "organisation": "PointClickCare Senior Care EHR",
+      "country": "United States / Canada",
+      "sector": "Healthcare",
+      "type": "Cyberattack",
+      "status": "Restored",
+      "firstReported": "2026-12-25",
+      "lastUpdated": "2026-12-27",
+      "summary": "Core EHR and integrated messaging are back online following the confirmed security incident. Several related services remain disrupted.",
+      "affected": "Providers instructed to ensure pharmacy, laboratory, radiology and inbound referral messages sent since 25 December are resent and processed. Remaining integrations and other services disrupted; patient data exposure and count unconfirmed.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "PointClickCare, Senior Care EHR service status",
+          "url": "https://status.pointclickcare.com/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "text": "Integrated messaging restored; care facilities asked to coordinate resending messages and referrals from 25 December. Several other related services remain unavailable.",
+          "sources": [
+            {
+              "title": "PointClickCare, Senior Care EHR service status",
+              "url": "https://status.pointclickcare.com/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Security incident confirmed; gradual recovery began and core EHR became available late that day. Monitoring continues, with related integrations and services affected.",
+          "sources": [
+            {
+              "title": "PointClickCare, Senior Care EHR service status",
+              "url": "https://status.pointclickcare.com/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Suspicious activity prompted precautionary removal of platform from service and extended downtime advice for care facilities.",
+          "sources": [
+            {
+              "title": "PointClickCare, Senior Care EHR service status",
+              "url": "https://status.pointclickcare.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "miclub-second-incident",
       "organisation": "MiClub (second December incident)",
       "country": "Australia",
@@ -129,6 +405,74 @@
             {
               "title": "Portsea Golf Club, MiClub incident and service updates",
               "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orlando-health",
+      "organisation": "Orlando Health",
+      "country": "United States",
+      "sector": "Healthcare",
+      "type": "Cyberattack",
+      "status": "Contained",
+      "firstReported": "2026-12-22",
+      "lastUpdated": "2026-12-27",
+      "summary": "Health network reported it believed its cyber incident contained, began restoring affected IT systems with vendors, and planned testing before returning its Epic electronic medical record system to service.",
+      "affected": "Hospital records, appointment, billing and prescription systems disrupted. Florida emergency departments remain open; no verified patient-data exposure or affected count.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Orlando Health, cyber event updates",
+          "url": "https://www.orlandohealth.com/updates"
+        },
+        {
+          "title": "Healthcare Dive, Orlando Health incident",
+          "url": "https://www.healthcaredive.com/news/orlando-health-reports-cyber-incident-disrupting-phones-it-systems/886564/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "text": "Orlando Health reported progress on restoring services, preparing hospital census data for Epic and planned functionality testing before reopening the application.",
+          "sources": [
+            {
+              "title": "Orlando Health, cyber event updates",
+              "url": "https://www.orlandohealth.com/updates"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Health system reported that it believed the incident was contained and was preparing restoration with its consultants and vendors.",
+          "sources": [
+            {
+              "title": "Orlando Health, cyber event updates",
+              "url": "https://www.orlandohealth.com/updates"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Orlando Health continued recovery and password resets; paper prescription processes approved and emergency rooms remain open.",
+          "sources": [
+            {
+              "title": "Orlando Health, cyber event updates",
+              "url": "https://www.orlandohealth.com/updates"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Healthcare Dive reported cyber incident and disrupted phone and IT systems.",
+          "sources": [
+            {
+              "title": "Healthcare Dive, Orlando Health incident",
+              "url": "https://www.healthcaredive.com/news/orlando-health-reports-cyber-incident-disrupting-phones-it-systems/886564/"
             }
           ]
         }
@@ -236,78 +580,34 @@
       ]
     },
     {
-      "id": "blackboard-lms-global",
-      "organisation": "Blackboard LMS",
-      "country": "Global",
-      "sector": "Education",
+      "id": "china-payment-firms",
+      "organisation": "Chinese third-party payment firms",
+      "country": "China",
+      "sector": "Finance",
       "type": "Cyberattack",
-      "status": "Investigating",
+      "status": "Reported",
       "firstReported": "2026-12-26",
       "lastUpdated": "2026-12-26",
-      "summary": "Blackboard took its global learning management system offline during a security investigation. Recovery expected to require at least another 24 hours from the afternoon of 26 December (EST).",
-      "affected": "Teaching and learning systems affected in Asia-Pacific, Americas, Europe, Africa and Middle East. Company believes security impact may be limited to a subset of customers; data exposure and count unknown.",
+      "summary": "Caixin reported a series of suspected AI-assisted cyberattacks affecting settlement accounts at more than 50 payment firms. Reuters reported the findings; independent official confirmation was not located.",
+      "affected": "One firm reportedly lost several million yuan; aggregate losses, specific firms and customer-data impact are unknown.",
       "tags": [
-        "Service disruption",
+        "Financial information",
         "Unknown"
       ],
       "sources": [
         {
-          "title": "Blackboard, global LMS service interruption",
-          "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+          "title": "Reuters, Caixin reports payment firm breaches",
+          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
         }
       ],
       "updates": [
         {
           "date": "2026-12-26",
-          "text": "Provider reported security issue and precautionary shutdown; later clarified regional scope and planned direct notification if customer information was affected.",
+          "text": "Caixin reported the incidents, citing industry sources; Reuters covered these findings on 27 December.",
           "sources": [
             {
-              "title": "Blackboard, global LMS service interruption",
-              "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pointclickcare-senior-care-ehr",
-      "organisation": "PointClickCare Senior Care EHR",
-      "country": "United States / Canada",
-      "sector": "Healthcare",
-      "type": "Cyberattack",
-      "status": "Restored",
-      "firstReported": "2026-12-25",
-      "lastUpdated": "2026-12-26",
-      "summary": "Confirmed security incident led to precautionary suspension of senior-care electronic health records. Core platform returned on 26 December, with associated services still degraded or interrupted.",
-      "affected": "Clinical/operational workflows and medication-related services were disrupted across North American care providers; patient-data access or exposure and number affected remain unconfirmed.",
-      "tags": [
-        "Service disruption",
-        "Unknown"
-      ],
-      "sources": [
-        {
-          "title": "PointClickCare, Senior Care EHR service status",
-          "url": "https://status.pointclickcare.com/"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-26",
-          "text": "Security incident confirmed; gradual recovery began and core EHR became available late that day. Monitoring continues, with related integrations and services affected.",
-          "sources": [
-            {
-              "title": "PointClickCare, Senior Care EHR service status",
-              "url": "https://status.pointclickcare.com/"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-25",
-          "text": "Suspicious activity prompted precautionary removal of platform from service and extended downtime advice for care facilities.",
-          "sources": [
-            {
-              "title": "PointClickCare, Senior Care EHR service status",
-              "url": "https://status.pointclickcare.com/"
+              "title": "Reuters, Caixin reports payment firm breaches",
+              "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
             }
           ]
         }
@@ -574,48 +874,85 @@
       ]
     },
     {
-      "id": "orlando-health",
-      "organisation": "Orlando Health",
-      "country": "United States",
+      "id": "qld-health-everlight-radiology",
+      "organisation": "Everlight Radiology / Queensland Health and Canberra Health Services",
+      "country": "Australia",
       "sector": "Healthcare",
-      "type": "Cyberattack",
+      "type": "Supplier breach",
       "status": "Confirmed",
-      "firstReported": "2026-12-22",
+      "firstReported": "2026-12-23",
       "lastUpdated": "2026-12-25",
-      "summary": "Healthcare network confirmed cyberattack and took selected IT systems offline; care continued with alternate processes.",
-      "affected": "Patient appointment, billing and prescription systems disrupted. Florida emergency rooms remain open; no verified patient-data exposure or affected count.",
+      "summary": "Radiology provider confirmed unauthorised access to patient information from Queensland and ACT hospitals through a staff account; the incident is contained.",
+      "affected": "Queensland: 15 patients identified, including names, addresses, DOB and Medicare details. ACT: personal and clinical imaging information from Canberra and North Canberra hospitals (2019–2025); Canberra Times reports over 380 patients, but health service has not published a count.",
       "tags": [
-        "Service disruption",
-        "Unknown"
+        "Personal information",
+        "Health information",
+        "Identity documents"
       ],
       "sources": [
         {
-          "title": "Orlando Health, cyber event updates",
-          "url": "https://www.orlandohealth.com/updates"
+          "title": "Canberra Health Services, Everlight Radiology incident",
+          "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
         },
         {
-          "title": "Healthcare Dive, Orlando Health incident",
-          "url": "https://www.healthcaredive.com/news/orlando-health-reports-cyber-incident-disrupting-phones-it-systems/886564/"
+          "title": "Queensland Government, 23–24 December cyber response",
+          "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+        },
+        {
+          "title": "Brisbane Times, five additional supplier incidents",
+          "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
+        },
+        {
+          "title": "Canberra Times, Everlight Radiology breach reported to affect over 380 patients",
+          "url": "https://www.canberratimes.com.au/story/9414071/everlight-radiology-breach-affects-over-380-canberra-patients/"
         }
       ],
       "updates": [
         {
           "date": "2026-12-25",
-          "text": "Orlando Health continued recovery and password resets; paper prescription processes approved and emergency rooms remain open.",
+          "text": "Canberra Times reported over 380 Canberra patients affected. Canberra Health Services has confirmed the category of information but has not published an affected count.",
           "sources": [
             {
-              "title": "Orlando Health, cyber event updates",
-              "url": "https://www.orlandohealth.com/updates"
+              "title": "Canberra Times, Everlight Radiology breach reported to affect over 380 patients",
+              "url": "https://www.canberratimes.com.au/story/9414071/everlight-radiology-breach-affects-over-380-canberra-patients/"
+            },
+            {
+              "title": "Canberra Health Services, Everlight Radiology incident",
+              "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
             }
           ]
         },
         {
-          "date": "2026-12-22",
-          "text": "Healthcare Dive reported cyber incident and disrupted phone and IT systems.",
+          "date": "2026-12-24",
+          "text": "Canberra Health Services confirmed personal and clinical imaging information was accessed; affected patients will be contacted directly. Everlight reported the account was secured.",
           "sources": [
             {
-              "title": "Healthcare Dive, Orlando Health incident",
-              "url": "https://www.healthcaredive.com/news/orlando-health-reports-cyber-incident-disrupting-phones-it-systems/886564/"
+              "title": "Canberra Health Services, Everlight Radiology incident",
+              "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Affected patients are being contacted and investigation continues; no revised count provided.",
+          "sources": [
+            {
+              "title": "Queensland Government, 23–24 December cyber response",
+              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Queensland Health disclosed the separate Everlight incident involving 15 patients.",
+          "sources": [
+            {
+              "title": "Queensland Government, 23–24 December cyber response",
+              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+            },
+            {
+              "title": "Brisbane Times, five additional supplier incidents",
+              "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
             }
           ]
         }
@@ -1025,73 +1362,6 @@
             {
               "title": "TGA holiday systems and reporting notice",
               "url": "https://www.tga.gov.au/contact-us/contacting-us-over-holiday-period-2026-27"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "qld-health-everlight-radiology",
-      "organisation": "Everlight Radiology / Queensland Health and Canberra Health Services",
-      "country": "Australia",
-      "sector": "Healthcare",
-      "type": "Supplier breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-23",
-      "lastUpdated": "2026-12-24",
-      "summary": "Radiology provider confirmed unauthorised access to patient information from Queensland and ACT hospitals through a staff account; the incident is contained.",
-      "affected": "Queensland: 15 patients identified, including names, addresses, DOB and Medicare details. ACT: personal and clinical information of imaging patients at Canberra and North Canberra hospitals between 2019 and 2025; count unknown.",
-      "tags": [
-        "Personal information",
-        "Health information",
-        "Identity documents"
-      ],
-      "sources": [
-        {
-          "title": "Canberra Health Services, Everlight Radiology incident",
-          "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
-        },
-        {
-          "title": "Queensland Government, 23–24 December cyber response",
-          "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
-        },
-        {
-          "title": "Brisbane Times, five additional supplier incidents",
-          "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-24",
-          "text": "Canberra Health Services confirmed personal and clinical imaging information was accessed; affected patients will be contacted directly. Everlight reported the account was secured.",
-          "sources": [
-            {
-              "title": "Canberra Health Services, Everlight Radiology incident",
-              "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-24",
-          "text": "Affected patients are being contacted and investigation continues; no revised count provided.",
-          "sources": [
-            {
-              "title": "Queensland Government, 23–24 December cyber response",
-              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "text": "Queensland Health disclosed the separate Everlight incident involving 15 patients.",
-          "sources": [
-            {
-              "title": "Queensland Government, 23–24 December cyber response",
-              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
-            },
-            {
-              "title": "Brisbane Times, five additional supplier incidents",
-              "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
             }
           ]
         }
@@ -4672,6 +4942,85 @@
       ]
     },
     {
+      "id": "4wd-supacentre",
+      "organisation": "4WD Supacentre / Adventure Kings",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-12-09",
+      "lastUpdated": "2026-12-16",
+      "summary": "Retailer confirmed unauthorised access to customer data across checkout and other internal systems. Replaced online store and reported no continuing service disruption.",
+      "affected": "Card details entered 30 November–9 December may have been captured. Other potentially accessed information includes contacts, billing/delivery addresses, order history, account/transaction and gift-card information; no additional card exposure identified in the expanded investigation. Count unknown.",
+      "tags": [
+        "Financial information",
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "ABC News on the checkout incident",
+          "url": "https://www.abc.net.au/news/2026-12-10/4wd-supacentre-website-hacked-exposing-customer-payment-details/107483570"
+        },
+        {
+          "title": "4WD Supacentre, incident and recovery announcements",
+          "url": "https://www.4wdsupacentre.com.au/pages/announcements"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "text": "Company confirmed wider unauthorised access to customer order records and personal information; notified OAIC. Additional payment-card access not identified.",
+          "sources": [
+            {
+              "title": "4WD Supacentre, incident and recovery announcements",
+              "url": "https://www.4wdsupacentre.com.au/pages/announcements"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Old gift-card redemption temporarily unavailable on the new e-commerce platform; new gift cards work as usual.",
+          "sources": [
+            {
+              "title": "4WD Supacentre, incident and recovery announcements",
+              "url": "https://www.4wdsupacentre.com.au/pages/announcements"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "text": "The retailer warned online shoppers that criminals may have intercepted payment details and said it was investigating.",
+          "sources": [
+            {
+              "title": "ABC News on the checkout incident",
+              "url": "https://www.abc.net.au/news/2026-12-10/4wd-supacentre-website-hacked-exposing-customer-payment-details/107483570"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Retailer reported replacement of the original e-commerce system with a new site.",
+          "sources": [
+            {
+              "title": "4WD Supacentre, incident and recovery announcements",
+              "url": "https://www.4wdsupacentre.com.au/pages/announcements"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Company disclosed unauthorised activity involving website checkout and took its site offline.",
+          "sources": [
+            {
+              "title": "4WD Supacentre, incident and recovery announcements",
+              "url": "https://www.4wdsupacentre.com.au/pages/announcements"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "bendigo-health",
       "organisation": "Bendigo Health",
       "country": "Australia",
@@ -5164,40 +5513,6 @@
             {
               "title": "Banking Day on the customer alerts",
               "url": "https://www.bankingday.com/regional-australia-bank-is-investigating-a-cyber-security-incident-and-potential-data-breach"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4wd-supacentre",
-      "organisation": "4WD Supacentre / Adventure Kings",
-      "country": "Australia",
-      "sector": "Retail",
-      "type": "Cyberattack",
-      "status": "Investigating",
-      "firstReported": "2026-12-10",
-      "lastUpdated": "2026-12-10",
-      "summary": "Adventure Kings took the 4WD Supacentre website offline after finding suspicious activity at checkout.",
-      "affected": "Customers who paid online from 30 November to 9 December may have had their card details captured.",
-      "tags": [
-        "Financial information",
-        "Service disruption"
-      ],
-      "sources": [
-        {
-          "title": "ABC News on the checkout incident",
-          "url": "https://www.abc.net.au/news/2026-12-10/4wd-supacentre-website-hacked-exposing-customer-payment-details/107483570"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-10",
-          "text": "The retailer warned online shoppers that criminals may have intercepted payment details and said it was investigating.",
-          "sources": [
-            {
-              "title": "ABC News on the checkout incident",
-              "url": "https://www.abc.net.au/news/2026-12-10/4wd-supacentre-website-hacked-exposing-customer-payment-details/107483570"
             }
           ]
         }
