@@ -1,17 +1,485 @@
 {
-  "updatedAt": "2026-12-28T09:15:47.591Z",
+  "updatedAt": "2026-12-29T09:13:55.237Z",
   "incidents": [
+    {
+      "id": "india-banking-sector-december",
+      "organisation": "Indian banking sector (December incident wave)",
+      "country": "India",
+      "sector": "Finance",
+      "type": "Cyberattack",
+      "status": "Reported",
+      "firstReported": "2026-12-28",
+      "lastUpdated": "2026-12-29",
+      "summary": "A wave of separate cyber incidents and attempted intrusions prompted a national review of banks' security preparedness. The incidents have not been established as one coordinated attack.",
+      "affected": "Multiple lenders restricted digital services temporarily. Nine lenders reported incidents or attempts as of 28 December; reporting on 29 December identifies ten. Bank of Maharashtra alleged approximately ₹925 million fraud; customer-data exposure and total sector losses unknown.",
+      "tags": [
+        "Financial information",
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Economic Times BFSI, 10 lenders report incidents",
+          "url": "https://bfsi.economictimes.indiatimes.com/amp/articles/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137121240"
+        },
+        {
+          "title": "India Ministry of Finance, public sector banks cybersecurity review",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356160&lang=2&reg=48"
+        },
+        {
+          "title": "Reuters, India asks banks to review cybersecurity preparedness",
+          "url": "https://www.reuters.com/world/india/india-asks-state-run-banks-review-cybersecurity-preparedness-after-recent-2026-12-28/"
+        },
+        {
+          "title": "The Print, regulators and security agencies meet after bank incidents",
+          "url": "https://theprint.in/tech/regulators-agencies-meet-after-9-banks-targeted-it-secy-says-cybersecurity-highest-priority/3138524/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Reports identified Bandhan Bank as the latest disclosure, bringing the reported number of lenders to ten; not all were successful intrusions and no common cause established.",
+          "sources": [
+            {
+              "title": "Economic Times BFSI, 10 lenders report incidents",
+              "url": "https://bfsi.economictimes.indiatimes.com/amp/articles/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137121240"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "text": "India's government reviewed response and recovery preparedness following several bank incidents. Industry reporting identified nine lenders reporting incidents or attempts; reported Bank of Maharashtra fraud is an individual case within the wave.",
+          "sources": [
+            {
+              "title": "India Ministry of Finance, public sector banks cybersecurity review",
+              "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356160&lang=2&reg=48"
+            },
+            {
+              "title": "Reuters, India asks banks to review cybersecurity preparedness",
+              "url": "https://www.reuters.com/world/india/india-asks-state-run-banks-review-cybersecurity-preparedness-after-recent-2026-12-28/"
+            },
+            {
+              "title": "The Print, regulators and security agencies meet after bank incidents",
+              "url": "https://theprint.in/tech/regulators-agencies-meet-after-9-banks-targeted-it-secy-says-cybersecurity-highest-priority/3138524/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "synnex-australia",
+      "organisation": "Synnex Australia",
+      "country": "Australia",
+      "sector": "Technology",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-27",
+      "lastUpdated": "2026-12-29",
+      "summary": "Synnex Australia confirmed unauthorised access involving administration of partner Microsoft services on 27 December. It secured affected internal systems and removed delegated access to customer environments.",
+      "affected": "Huntress observed access tokens obtained in at least 426 Microsoft 365 environments it protects. Synnex confirms some customer environments were accessed and notified affected resellers; exact scope and data accessed or copied remain unknown. Cloud portal planned to return 31 December.",
+      "tags": [
+        "Credentials",
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Huntress, Synnex Australia incident advisory",
+          "url": "https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability"
+        },
+        {
+          "title": "Synnex Australia, security update for CSP partners (29 December)",
+          "url": "https://synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Synnex confirmed the incident was identified on 28 December, revoked unauthorised sessions, removed delegated partner access and notified affected resellers. It advised partners to review access and logs; cloud portal restoration planned for 31 December.",
+          "sources": [
+            {
+              "title": "Synnex Australia, security update for CSP partners (29 December)",
+              "url": "https://synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Huntress reported the suspected distributor compromise and advised customers to block or remove delegated access while reviewing their environments.",
+          "sources": [
+            {
+              "title": "Huntress, Synnex Australia incident advisory",
+              "url": "https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rajasthan-state-data-centre",
+      "organisation": "Rajasthan State Data Centre",
+      "country": "India",
+      "sector": "Government",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-25",
+      "lastUpdated": "2026-12-29",
+      "summary": "Suspected ransomware incident prompted the state government to take multiple digital services offline as a precaution from 24 December; police and national cybersecurity agencies are investigating.",
+      "affected": "Property registration and several government portals disrupted; many citizen services continued. Officials reported over 60% of affected services restored by 26 December; whether data was copied or encrypted remains under investigation.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Times of India, Rajasthan police investigation",
+          "url": "https://timesofindia.indiatimes.com/city/jaipur/raj-cyber-attack-e-panjiyan-first-target-fir-registered/articleshow/137118504.cms"
+        },
+        {
+          "title": "The Tribune, Rajasthan digital services partly restored",
+          "url": "https://www.tribuneindia.com/news/rajasthan/officials-say-rajasthan-govts-digital-services-restored-after-precautionary-shutdown/"
+        },
+        {
+          "title": "India Today, Rajasthan government portals taken offline",
+          "url": "https://www.indiatoday.in/technology/news/story/rajasthan-government-pulls-plug-on-100-websites-amid-fears-of-ransomware-attack-3068639-2026-12-25"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Police case reported in connection with 23 December suspected ransomware intrusion; investigators assessing whether government data was copied or encrypted.",
+          "sources": [
+            {
+              "title": "Times of India, Rajasthan police investigation",
+              "url": "https://timesofindia.indiatimes.com/city/jaipur/raj-cyber-attack-e-panjiyan-first-target-fir-registered/articleshow/137118504.cms"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Officials said more than 60% of affected digital services were restored; security verification ongoing.",
+          "sources": [
+            {
+              "title": "The Tribune, Rajasthan digital services partly restored",
+              "url": "https://www.tribuneindia.com/news/rajasthan/officials-say-rajasthan-govts-digital-services-restored-after-precautionary-shutdown/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Media reported more than 100 government websites taken offline following detection of suspicious activity.",
+          "sources": [
+            {
+              "title": "India Today, Rajasthan government portals taken offline",
+              "url": "https://www.indiatoday.in/technology/news/story/rajasthan-government-pulls-plug-on-100-websites-amid-fears-of-ransomware-attack-3068639-2026-12-25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "papercut-customer-deployments",
+      "organisation": "PaperCut NG/MF customer deployments",
+      "country": "Australia",
+      "sector": "Technology",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-12-24",
+      "lastUpdated": "2026-12-29",
+      "summary": "PaperCut reported targeted attacks against internet-facing customer-managed NG/MF print servers and released emergency security updates on 29 December. No confirmed breach of PaperCut's own systems.",
+      "affected": "Affected customer environments and data are not quantified; specific Australian customer impact is unknown. Customers were advised to upgrade even if they had applied the 10 December updates.",
+      "tags": [
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "PaperCut security update notice",
+          "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+        },
+        {
+          "title": "PaperCut NG/MF security bulletin, 29 December",
+          "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Emergency NG/MF versions 26.0.8 and 25.0.15 released; targeted exploitation of some internet-facing customer servers confirmed. Administrators advised to patch promptly.",
+          "sources": [
+            {
+              "title": "PaperCut NG/MF security bulletin, 29 December",
+              "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+            },
+            {
+              "title": "PaperCut advance notice of 29 December release",
+              "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "text": "PaperCut warned customers of active attacks and scheduled a security release for 29 December. It recommended protective isolation and checking for compromise.",
+          "sources": [
+            {
+              "title": "PaperCut security update notice",
+              "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qld-health-everlight-radiology",
+      "organisation": "Everlight Radiology / Queensland Health and Canberra Health Services",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-23",
+      "lastUpdated": "2026-12-29",
+      "summary": "Radiology provider confirmed unauthorised access to patient information from Queensland and ACT hospitals through a staff account; the incident is contained.",
+      "affected": "Queensland: 15 patients initially identified in Sunshine Coast and Gold Coast HHS, with names, addresses, birth dates and Medicare details; Mackay, Townsville and Darling Downs patients now also confirmed affected, revised total unknown. ACT: personal and clinical imaging information from Canberra and North Canberra hospitals (2019–2025); Canberra Times reports over 380 patients; official ACT count unpublished.",
+      "tags": [
+        "Personal information",
+        "Health information",
+        "Identity documents"
+      ],
+      "sources": [
+        {
+          "title": "Canberra Health Services, Everlight Radiology incident",
+          "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
+        },
+        {
+          "title": "Queensland Government, 23–24 December cyber response",
+          "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+        },
+        {
+          "title": "Brisbane Times, five additional supplier incidents",
+          "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
+        },
+        {
+          "title": "Canberra Times, Everlight Radiology breach reported to affect over 380 patients",
+          "url": "https://www.canberratimes.com.au/story/9414071/everlight-radiology-breach-affects-over-380-canberra-patients/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Queensland confirmed the affected hospital and health service list expanded from Sunshine Coast and Gold Coast to include Mackay, Townsville and Darling Downs. Patients being contacted directly; no revised Queensland count provided.",
+          "sources": [
+            {
+              "title": "Queensland Government, cyber response and 29 December update",
+              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Canberra Times reported over 380 Canberra patients affected. Canberra Health Services has confirmed the category of information but has not published an affected count.",
+          "sources": [
+            {
+              "title": "Canberra Times, Everlight Radiology breach reported to affect over 380 patients",
+              "url": "https://www.canberratimes.com.au/story/9414071/everlight-radiology-breach-affects-over-380-canberra-patients/"
+            },
+            {
+              "title": "Canberra Health Services, Everlight Radiology incident",
+              "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Canberra Health Services confirmed personal and clinical imaging information was accessed; affected patients will be contacted directly. Everlight reported the account was secured.",
+          "sources": [
+            {
+              "title": "Canberra Health Services, Everlight Radiology incident",
+              "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Affected patients are being contacted and investigation continues; no revised count provided.",
+          "sources": [
+            {
+              "title": "Queensland Government, 23–24 December cyber response",
+              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Queensland Health disclosed the separate Everlight incident involving 15 patients.",
+          "sources": [
+            {
+              "title": "Queensland Government, 23–24 December cyber response",
+              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+            },
+            {
+              "title": "Brisbane Times, five additional supplier incidents",
+              "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "queensland-health",
+      "organisation": "Queensland Health / MAPLE",
+      "country": "Australia",
+      "sector": "Government",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-22",
+      "lastUpdated": "2026-12-29",
+      "summary": "Third-party licensing and compliance platform accessed; Queensland Government says affected individuals have now been notified.",
+      "affected": "28,965 individuals and 6,841 businesses impacted; names, dates of birth, addresses, phone numbers, email and licence details. No patient or clinical records accessed.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Report",
+          "url": "https://www.couriermail.com.au/news/queensland/qld-politics/queensland-health-data-breach-exposes-personal-details-of-nearly-30000-people/news-story/d0bcb2c6a0640635bcd284e7d9315b1f"
+        },
+        {
+          "title": "Queensland Government, cyber response and 29 December update",
+          "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Queensland Government reported notification of impacted individuals; 23 December statement recorded 28,965 individuals and 6,841 businesses, with no clinical records involved.",
+          "sources": [
+            {
+              "title": "Queensland Government, cyber response and 29 December update",
+              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Licensing platform accessed. 28,965 individuals and 6,841 businesses notified; no patient or clinical records.",
+          "sources": [
+            {
+              "title": "Report",
+              "url": "https://www.couriermail.com.au/news/queensland/qld-politics/queensland-health-data-breach-exposes-personal-details-of-nearly-30000-people/news-story/d0bcb2c6a0640635bcd284e7d9315b1f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "citrix-endpoint-management-cloud",
+      "organisation": "Citrix Endpoint Management cloud",
+      "country": "Global",
+      "sector": "Technology",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-28",
+      "lastUpdated": "2026-12-28",
+      "summary": "Citrix disclosed theft of customer data from its cloud device-management service following unauthorised access on 24 December. Affected customers were notified and the service rebuilt.",
+      "affected": "Some customer databases and backups copied; configured credentials, tokens, certificates and device information, potentially including location history, may be exposed. All cloud customers advised to replace their configured credentials. Number affected and misuse unknown; separate exploitation of customer-hosted XenMobile servers reported.",
+      "tags": [
+        "Credentials",
+        "Personal information",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "The Hacker News, Citrix confirms cloud data theft",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html?m=1"
+        },
+        {
+          "title": "Citrix, security incident notice summary",
+          "url": "https://community.citrix.com/trending/?time=now"
+        },
+        {
+          "title": "Citrix, XenMobile customer-hosted server security advisory",
+          "url": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-28",
+          "text": "Citrix disclosed intrusion and copied customer data, revoked access, rebuilt the cloud environment and rotated credentials it manages. Customer-configured credentials should be replaced; separately, customer-managed XenMobile servers require the relevant security update.",
+          "sources": [
+            {
+              "title": "The Hacker News, Citrix confirms cloud data theft",
+              "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html?m=1"
+            },
+            {
+              "title": "Citrix, security incident notice summary",
+              "url": "https://community.citrix.com/trending/?time=now"
+            },
+            {
+              "title": "Citrix, XenMobile customer-hosted server security advisory",
+              "url": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "springer-nature",
+      "organisation": "Springer Nature",
+      "country": "Global",
+      "sector": "Education",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-27",
+      "lastUpdated": "2026-12-28",
+      "summary": "Academic publisher discovered a cybersecurity incident on 24 December and suspended multiple systems to protect data. Phased recovery anticipated in the following week.",
+      "affected": "Research publishing systems and websites disrupted globally. No evidence research records were impacted; wider exposure and affected count unknown.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Springer Nature customer support update",
+          "url": "https://support.springernature.com/en/support/solutions/articles/6000206179-contact-us"
+        },
+        {
+          "title": "Springer Nature, security incident investor notice",
+          "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-28",
+          "text": "Customer support notice said some functionality remained inaccessible while teams worked on recovery.",
+          "sources": [
+            {
+              "title": "Springer Nature customer support update",
+              "url": "https://support.springernature.com/en/support/solutions/articles/6000206179-contact-us"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Company publicly confirmed precautionary shutdown and investigation, with phased restoration anticipated.",
+          "sources": [
+            {
+              "title": "Springer Nature, security incident investor notice",
+              "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "blackboard-lms-global",
       "organisation": "Blackboard LMS",
       "country": "Global",
       "sector": "Education",
       "type": "Cyberattack",
-      "status": "Confirmed",
+      "status": "Restored",
       "firstReported": "2026-12-26",
       "lastUpdated": "2026-12-28",
-      "summary": "Blackboard confirmed unauthorised access affecting a limited subset of customers, after taking its global learning management system offline. Phased recovery began on 27 December.",
-      "affected": "Teaching and learning across regions including University of Queensland disrupted. Most customers expected to regain services in 24–36 hours after recovery began; UQ still offline on 28 December. Customer/student data exposure and affected count unknown.",
+      "summary": "Blackboard confirmed unauthorised access to a limited customer subset and took its global learning platform offline. Services have returned for all but a small group of directly affected customers.",
+      "affected": "Teaching and learning across regions disrupted; University of Queensland restored staff and student access on 28 December. Data affected and count of institutions directly impacted remain undisclosed.",
       "tags": [
         "Service disruption",
         "Unknown"
@@ -27,6 +495,20 @@
         }
       ],
       "updates": [
+        {
+          "date": "2026-12-28",
+          "text": "Blackboard confirmed service restoration across environments except the small directly affected group. UQ production returned at 6:22 pm AEST and normal access was confirmed at 6:25 pm.",
+          "sources": [
+            {
+              "title": "Blackboard, global LMS service interruption",
+              "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+            },
+            {
+              "title": "University of Queensland, Learn.UQ and Essentials outage",
+              "url": "https://status.its.uq.edu.au/issues/20101/"
+            }
+          ]
+        },
         {
           "date": "2026-12-28",
           "text": "UQ reported that the platform remained offline with at least another 24 hours expected; no UQ student-data exposure confirmed.",
@@ -70,6 +552,218 @@
       ]
     },
     {
+      "id": "electrolux-australia",
+      "organisation": "Electrolux Australia / Westinghouse / AEG / BeefEater / Unilux",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Cyberattack",
+      "status": "Restored",
+      "firstReported": "2026-12-25",
+      "lastUpdated": "2026-12-28",
+      "summary": "Five Australian online stores resumed normal checkout after unauthorised payment-page activity. Electrolux now expects the number affected will be significantly below its initial 18,000 estimate; no revised figure released.",
+      "affected": "Contact and card information entered between 1 September and 25 December may have been captured. Actual theft, misuse and affected count remain unconfirmed; no evidence of core system or database compromise.",
+      "tags": [
+        "Financial information",
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "ABC News, Electrolux Australian websites investigation",
+          "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+        },
+        {
+          "title": "Reuters, Electrolux estimates potential consumer impact",
+          "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
+        },
+        {
+          "title": "Guardian, Electrolux and Bunnings updates",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+        },
+        {
+          "title": "AAP, Electrolux restores Australian online shops",
+          "url": "https://aapnews.aap.com.au/news/no-evidence-homeware-brand-compromised-in-card-skim"
+        },
+        {
+          "title": "The Next Web, Electrolux expects fewer affected consumers",
+          "url": "https://thenextweb.com/news/electrolux-card-skimmer-australia-shops-fewer-than-18000"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-28",
+          "text": "Electrolux told Bloomberg it expects substantially fewer consumers than originally estimated; no replacement count provided and potential card exposure remains.",
+          "sources": [
+            {
+              "title": "The Next Web, Electrolux expects fewer affected consumers",
+              "url": "https://thenextweb.com/news/electrolux-card-skimmer-australia-shops-fewer-than-18000"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Company estimates approximately 18,000 consumers may be affected, with potentially exposed card and contact information. Third-party supplier access was implicated; consumer notifications planned.",
+          "sources": [
+            {
+              "title": "Reuters, Electrolux estimates potential consumer impact",
+              "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
+            },
+            {
+              "title": "Guardian, Electrolux and Bunnings updates",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "All stores and payment services repaired and resumed. Electrolux identified potential exposure period as 1 September–25 December.",
+          "sources": [
+            {
+              "title": "AAP, Electrolux restores Australian online shops",
+              "url": "https://aapnews.aap.com.au/news/no-evidence-homeware-brand-compromised-in-card-skim"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "text": "ABC reported independent confirmation of malicious checkout activity across the five brands; Electrolux confirmed the investigation and payment suspension.",
+          "sources": [
+            {
+              "title": "ABC News, Electrolux Australian websites investigation",
+              "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clickdimensions-global",
+      "organisation": "Click (formerly ClickDimensions)",
+      "country": "Global",
+      "sector": "Technology",
+      "type": "Supplier breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-21",
+      "lastUpdated": "2026-12-28",
+      "summary": "Marketing automation provider took its platform offline internationally, including Australia, after unusual activity involving credentials used to connect to customers' environments.",
+      "affected": "Security provider observed unauthorised credential use in multiple environments. Queensland entities use Click, but no evidence Queensland Government data or systems were compromised. Affected organisations and data count unknown; services remained offline 28 December.",
+      "tags": [
+        "Credentials",
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "ClickDimensions, global service incident and security updates",
+          "url": "https://status.clickdimensions.com/incidents/ssjkfrq1f1h4"
+        },
+        {
+          "title": "Queensland Government, cyber response and 29 December update",
+          "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+        },
+        {
+          "title": "eSentire, observed ClickDimensions credential misuse",
+          "url": "https://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-28",
+          "text": "Provider confirmed services remained offline during the investigation and prior credential protection guidance remained in effect.",
+          "sources": [
+            {
+              "title": "ClickDimensions, global service incident and security updates",
+              "url": "https://status.clickdimensions.com/incidents/ssjkfrq1f1h4"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Click expanded credential rotation guidance to additional connectors; Queensland Government confirmed it was investigating potential impacts and had no evidence its data or systems were compromised.",
+          "sources": [
+            {
+              "title": "ClickDimensions, global service incident and security updates",
+              "url": "https://status.clickdimensions.com/incidents/ssjkfrq1f1h4"
+            },
+            {
+              "title": "Queensland Government, cyber response and 29 December update",
+              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+            },
+            {
+              "title": "eSentire, observed ClickDimensions credential misuse",
+              "url": "https://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Click reported authentication/security problems across Australia, Canada, Europe and the United States and shut down services as a precaution.",
+          "sources": [
+            {
+              "title": "ClickDimensions, global service incident and security updates",
+              "url": "https://status.clickdimensions.com/incidents/ssjkfrq1f1h4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nsw-police",
+      "organisation": "NSW Police / third-party provider",
+      "country": "Australia",
+      "sector": "Government",
+      "type": "Supplier breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-16",
+      "lastUpdated": "2026-12-28",
+      "summary": "Community and GunSafe portals suspended as a precaution after suspected third-party breach; online services remained unavailable on 28 December.",
+      "affected": "Some online crime reports, checks and administrative requests disrupted. Supplier data appears insurance-related; no evidence core police records accessed; emergency and in-person policing unaffected.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "SBS",
+          "url": "https://www.sbs.com.au/news/article/nsw-justice-system-hit-with-spate-of-cyber-attacks/a7txodj3r"
+        },
+        {
+          "title": "NSW Police statement",
+          "url": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwMjcxLmh0bWwmYWxsPTE%3D"
+        },
+        {
+          "title": "The Australian, NSW Police digital services remain offline",
+          "url": "https://www.theaustralian.com.au/nation/alarm-raised-over-nsw-polices-digital-systems-months-before-cyber-attacks/news-story/032778bc37c273cd1610a25da49e650e"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-28",
+          "text": "Reporting confirmed online police services remained unavailable on 28 December; no new confirmed data exposure.",
+          "sources": [
+            {
+              "title": "The Australian, NSW Police digital services remain offline",
+              "url": "https://www.theaustralian.com.au/nation/alarm-raised-over-nsw-polices-digital-systems-months-before-cyber-attacks/news-story/032778bc37c273cd1610a25da49e650e"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Community and GunSafe portals suspended as precaution. Supplier data appears insurance-related; no evidence core police records accessed.",
+          "sources": [
+            {
+              "title": "SBS",
+              "url": "https://www.sbs.com.au/news/article/nsw-justice-system-hit-with-spate-of-cyber-attacks/a7txodj3r"
+            },
+            {
+              "title": "NSW Police statement",
+              "url": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwMjcxLmh0bWwmYWxsPTE%3D"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "maybank-singapore",
       "organisation": "Maybank Singapore",
       "country": "Singapore",
@@ -98,40 +792,6 @@
             {
               "title": "Maybank Singapore, banking service disruption update",
               "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "synnex-australia",
-      "organisation": "Synnex Australia",
-      "country": "Australia",
-      "sector": "Technology",
-      "type": "Supplier breach",
-      "status": "Reported",
-      "firstReported": "2026-12-27",
-      "lastUpdated": "2026-12-27",
-      "summary": "Security provider Huntress suspects a compromise of the IT distributor; activity detected across Microsoft 365 customer environments. Synnex confirmation has not been located.",
-      "affected": "Huntress observed a Synnex login obtaining access tokens for at least 426 Microsoft 365 tenants it protects. What information was accessed or changed, and the wider scope, remain unknown.",
-      "tags": [
-        "Credentials",
-        "Unknown"
-      ],
-      "sources": [
-        {
-          "title": "Huntress, Synnex Australia incident advisory",
-          "url": "https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-27",
-          "text": "Huntress reported the suspected distributor compromise and advised customers to block or remove delegated access while reviewing their environments.",
-          "sources": [
-            {
-              "title": "Huntress, Synnex Australia incident advisory",
-              "url": "https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability"
             }
           ]
         }
@@ -180,6 +840,39 @@
       ]
     },
     {
+      "id": "boad-west-african-development-bank",
+      "organisation": "West African Development Bank (BOAD)",
+      "country": "Togo",
+      "sector": "Finance",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-12-27",
+      "lastUpdated": "2026-12-27",
+      "summary": "Regional development bank confirmed a ransomware incident with unauthorised disclosure of data and engaged experts to investigate.",
+      "affected": "Nature and amount of data disclosed remain unknown. Protective measures and enhanced monitoring of critical systems implemented to maintain essential operations.",
+      "tags": [
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "BOAD, official statement on cybersecurity incident",
+          "url": "https://boad.org/fr/notre-actualite/actualites/boad-communique-incident-cybersecurite-decembre-2026/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "text": "Official statement dated 26 December confirmed ransomware and observed unauthorised disclosure, with investigations and notifications to authorities underway.",
+          "sources": [
+            {
+              "title": "BOAD, official statement on cybersecurity incident",
+              "url": "https://boad.org/fr/notre-actualite/actualites/boad-communique-incident-cybersecurite-decembre-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "connectwise-australia-portal",
       "organisation": "ConnectWise Australia portal",
       "country": "Australia",
@@ -218,77 +911,6 @@
             {
               "title": "ConnectWise, Australian portal security notices",
               "url": "https://www.connectwise.com/company/trust/advisories"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "electrolux-australia",
-      "organisation": "Electrolux Australia / Westinghouse / AEG / BeefEater / Unilux",
-      "country": "Australia",
-      "sector": "Retail",
-      "type": "Cyberattack",
-      "status": "Restored",
-      "firstReported": "2026-12-25",
-      "lastUpdated": "2026-12-27",
-      "summary": "Five Australian online stores resumed normal checkout after unauthorised payment-page activity. Electrolux estimates about 18,000 consumers may be affected; investigation continues.",
-      "affected": "Customers entering payment information between 1 September and 25 December may have had contact and card details captured. Confirmed number remains unknown; no evidence of core system or database compromise.",
-      "tags": [
-        "Financial information",
-        "Personal information",
-        "Service disruption"
-      ],
-      "sources": [
-        {
-          "title": "ABC News, Electrolux Australian websites investigation",
-          "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
-        },
-        {
-          "title": "Reuters, Electrolux estimates potential consumer impact",
-          "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
-        },
-        {
-          "title": "Guardian, Electrolux and Bunnings updates",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
-        },
-        {
-          "title": "AAP, Electrolux restores Australian online shops",
-          "url": "https://aapnews.aap.com.au/news/no-evidence-homeware-brand-compromised-in-card-skim"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-27",
-          "text": "Company estimates approximately 18,000 consumers may be affected, with potentially exposed card and contact information. Third-party supplier access was implicated; consumer notifications planned.",
-          "sources": [
-            {
-              "title": "Reuters, Electrolux estimates potential consumer impact",
-              "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
-            },
-            {
-              "title": "Guardian, Electrolux and Bunnings updates",
-              "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-26",
-          "text": "All stores and payment services repaired and resumed. Electrolux identified potential exposure period as 1 September–25 December.",
-          "sources": [
-            {
-              "title": "AAP, Electrolux restores Australian online shops",
-              "url": "https://aapnews.aap.com.au/news/no-evidence-homeware-brand-compromised-in-card-skim"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-25",
-          "text": "ABC reported independent confirmation of malicious checkout activity across the five brands; Electrolux confirmed the investigation and payment suspension.",
-          "sources": [
-            {
-              "title": "ABC News, Electrolux Australian websites investigation",
-              "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
             }
           ]
         }
@@ -753,6 +1375,105 @@
       ]
     },
     {
+      "id": "dicker-data",
+      "organisation": "Dicker Data",
+      "country": "Australia",
+      "sector": "Technology",
+      "type": "Cyberattack",
+      "status": "Contained",
+      "firstReported": "2026-12-21",
+      "lastUpdated": "2026-12-26",
+      "summary": "Contained supplier incident affecting Australian and New Zealand partners; Nous Group confirmed related unauthorised access.",
+      "affected": "57 Microsoft tenancies belonging to 48 partners and end customers accessed per ASX update. Nous Group says a small number of its clients were impacted and is supporting them; exact information and count unknown. No evidence Queensland Government systems impacted.",
+      "tags": [
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Dicker Data ASX update, 22 December",
+          "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf"
+        },
+        {
+          "title": "Nous Group operational update",
+          "url": "https://nousgroup.com/news-media/operational-update-cyber-security"
+        },
+        {
+          "title": "Queensland Government, 23–24 December cyber response",
+          "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+        },
+        {
+          "title": "Company update",
+          "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-26",
+          "text": "Nous Group's updated notice reiterated containment and confirmed it was informing and supporting a small number of impacted clients; exact information and scope remain under investigation.",
+          "sources": [
+            {
+              "title": "Nous Group operational update, 26 December",
+              "url": "https://nousgroup.com/news-media/operational-update-cyber-security"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Queensland Government said there was no evidence its systems were impacted by the Nous Group incident; potential information impact being assessed.",
+          "sources": [
+            {
+              "title": "Queensland Government, 23–24 December cyber response",
+              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Nous Group confirmed access linked to Dicker Data, assessed incident as contained, and is investigating scope.",
+          "sources": [
+            {
+              "title": "Nous Group operational update",
+              "url": "https://nousgroup.com/news-media/operational-update-cyber-security"
+            },
+            {
+              "title": "Queensland Government, 23–24 December cyber response",
+              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "text": "ASX update confirmed access to 57 tenancies belonging to 48 partners and end customers; core operations and billing unaffected.",
+          "sources": [
+            {
+              "title": "Dicker Data ASX update, 22 December",
+              "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Unauthorised access removed; partners contacted. 57 environments across 48 partners initially reported targeted; several accessed, no theft evidence at that point.",
+          "sources": [
+            {
+              "title": "Company update",
+              "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Dicker Data published an initial notice, referenced in the later ASX announcement.",
+          "sources": [
+            {
+              "title": "Dicker Data ASX update, 22 December",
+              "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "fujicco-mail-order",
       "organisation": "Fujicco",
       "country": "Japan",
@@ -868,91 +1589,6 @@
             {
               "title": "Reuters, traveller declaration data incident",
               "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "qld-health-everlight-radiology",
-      "organisation": "Everlight Radiology / Queensland Health and Canberra Health Services",
-      "country": "Australia",
-      "sector": "Healthcare",
-      "type": "Supplier breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-23",
-      "lastUpdated": "2026-12-25",
-      "summary": "Radiology provider confirmed unauthorised access to patient information from Queensland and ACT hospitals through a staff account; the incident is contained.",
-      "affected": "Queensland: 15 patients identified, including names, addresses, DOB and Medicare details. ACT: personal and clinical imaging information from Canberra and North Canberra hospitals (2019–2025); Canberra Times reports over 380 patients, but health service has not published a count.",
-      "tags": [
-        "Personal information",
-        "Health information",
-        "Identity documents"
-      ],
-      "sources": [
-        {
-          "title": "Canberra Health Services, Everlight Radiology incident",
-          "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
-        },
-        {
-          "title": "Queensland Government, 23–24 December cyber response",
-          "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
-        },
-        {
-          "title": "Brisbane Times, five additional supplier incidents",
-          "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
-        },
-        {
-          "title": "Canberra Times, Everlight Radiology breach reported to affect over 380 patients",
-          "url": "https://www.canberratimes.com.au/story/9414071/everlight-radiology-breach-affects-over-380-canberra-patients/"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-25",
-          "text": "Canberra Times reported over 380 Canberra patients affected. Canberra Health Services has confirmed the category of information but has not published an affected count.",
-          "sources": [
-            {
-              "title": "Canberra Times, Everlight Radiology breach reported to affect over 380 patients",
-              "url": "https://www.canberratimes.com.au/story/9414071/everlight-radiology-breach-affects-over-380-canberra-patients/"
-            },
-            {
-              "title": "Canberra Health Services, Everlight Radiology incident",
-              "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-24",
-          "text": "Canberra Health Services confirmed personal and clinical imaging information was accessed; affected patients will be contacted directly. Everlight reported the account was secured.",
-          "sources": [
-            {
-              "title": "Canberra Health Services, Everlight Radiology incident",
-              "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-24",
-          "text": "Affected patients are being contacted and investigation continues; no revised count provided.",
-          "sources": [
-            {
-              "title": "Queensland Government, 23–24 December cyber response",
-              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "text": "Queensland Health disclosed the separate Everlight incident involving 15 patients.",
-          "sources": [
-            {
-              "title": "Queensland Government, 23–24 December cyber response",
-              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
-            },
-            {
-              "title": "Brisbane Times, five additional supplier incidents",
-              "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html"
             }
           ]
         }
@@ -1212,39 +1848,6 @@
             {
               "title": "Synapxe, NHG Health joint incident release",
               "url": "https://www.synapxe.sg/media-releases/cybersecurity/cybersecurity-incident-involving-customer-relationship-management-system"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "papercut-customer-deployments",
-      "organisation": "PaperCut NG/MF customer deployments",
-      "country": "Australia",
-      "sector": "Technology",
-      "type": "Cyberattack",
-      "status": "Confirmed",
-      "firstReported": "2026-12-24",
-      "lastUpdated": "2026-12-24",
-      "summary": "Melbourne-founded software provider reported active targeted attacks against customer-managed print servers. This is not a confirmed breach of PaperCut's own systems.",
-      "affected": "Affected customer environments and information are not quantified; Australian customer impact unknown. Other PaperCut products named in the advisory are unaffected.",
-      "tags": [
-        "Unknown"
-      ],
-      "sources": [
-        {
-          "title": "PaperCut security update notice",
-          "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-24",
-          "text": "PaperCut warned customers of active attacks and scheduled a security release for 29 December. It recommended protective isolation and checking for compromise.",
-          "sources": [
-            {
-              "title": "PaperCut security update notice",
-              "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
             }
           ]
         }
@@ -1591,95 +2194,6 @@
             {
               "title": "Ramirent, Basware security incident",
               "url": "https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dicker-data",
-      "organisation": "Dicker Data",
-      "country": "Australia",
-      "sector": "Technology",
-      "type": "Cyberattack",
-      "status": "Contained",
-      "firstReported": "2026-12-21",
-      "lastUpdated": "2026-12-24",
-      "summary": "Contained supplier incident affecting Australian and New Zealand partners; Nous Group confirmed related unauthorised access.",
-      "affected": "57 Microsoft tenancies belonging to 48 partners and end customers accessed per ASX update. Nous Group impact under investigation; no evidence Queensland Government systems impacted.",
-      "tags": [
-        "Unknown"
-      ],
-      "sources": [
-        {
-          "title": "Dicker Data ASX update, 22 December",
-          "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf"
-        },
-        {
-          "title": "Nous Group operational update",
-          "url": "https://nousgroup.com/news-media/operational-update-cyber-security"
-        },
-        {
-          "title": "Queensland Government, 23–24 December cyber response",
-          "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
-        },
-        {
-          "title": "Company update",
-          "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-24",
-          "text": "Queensland Government said there was no evidence its systems were impacted by the Nous Group incident; potential information impact being assessed.",
-          "sources": [
-            {
-              "title": "Queensland Government, 23–24 December cyber response",
-              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "text": "Nous Group confirmed access linked to Dicker Data, assessed incident as contained, and is investigating scope.",
-          "sources": [
-            {
-              "title": "Nous Group operational update",
-              "url": "https://nousgroup.com/news-media/operational-update-cyber-security"
-            },
-            {
-              "title": "Queensland Government, 23–24 December cyber response",
-              "url": "https://www.cdsb.qld.gov.au/news/cyber-response"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-22",
-          "text": "ASX update confirmed access to 57 tenancies belonging to 48 partners and end customers; core operations and billing unaffected.",
-          "sources": [
-            {
-              "title": "Dicker Data ASX update, 22 December",
-              "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-22",
-          "text": "Unauthorised access removed; partners contacted. 57 environments across 48 partners initially reported targeted; several accessed, no theft evidence at that point.",
-          "sources": [
-            {
-              "title": "Company update",
-              "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-21",
-          "text": "Dicker Data published an initial notice, referenced in the later ASX announcement.",
-          "sources": [
-            {
-              "title": "Dicker Data ASX update, 22 December",
-              "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf"
             }
           ]
         }
@@ -3033,39 +3547,6 @@
             {
               "title": "Official regulator findings",
               "url": "https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "queensland-health",
-      "organisation": "Queensland Health / MAPLE",
-      "country": "Australia",
-      "sector": "Government",
-      "type": "Supplier breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-22",
-      "lastUpdated": "2026-12-22",
-      "summary": "Licensing platform accessed.",
-      "affected": "28,965 individuals and 6,841 businesses notified; no patient or clinical records.",
-      "tags": [
-        "Personal information"
-      ],
-      "sources": [
-        {
-          "title": "Report",
-          "url": "https://www.couriermail.com.au/news/queensland/qld-politics/queensland-health-data-breach-exposes-personal-details-of-nearly-30000-people/news-story/d0bcb2c6a0640635bcd284e7d9315b1f"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-22",
-          "text": "Licensing platform accessed. 28,965 individuals and 6,841 businesses notified; no patient or clinical records.",
-          "sources": [
-            {
-              "title": "Report",
-              "url": "https://www.couriermail.com.au/news/queensland/qld-politics/queensland-health-data-breach-exposes-personal-details-of-nearly-30000-people/news-story/d0bcb2c6a0640635bcd284e7d9315b1f"
             }
           ]
         }
@@ -4673,48 +5154,6 @@
             {
               "title": "Guardian",
               "url": "https://www.theguardian.com/australia-news/2026/dec/16/anthony-albanese-calls-national-cabinet-meeting-amid-cyber-attack-crisis"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "nsw-police",
-      "organisation": "NSW Police / third-party provider",
-      "country": "Australia",
-      "sector": "Government",
-      "type": "Supplier breach",
-      "status": "Investigating",
-      "firstReported": "2026-12-16",
-      "lastUpdated": "2026-12-16",
-      "summary": "Community and GunSafe portals suspended as precaution.",
-      "affected": "Supplier data appears insurance-related; no evidence core police records accessed.",
-      "tags": [
-        "Service disruption",
-        "Unknown"
-      ],
-      "sources": [
-        {
-          "title": "SBS",
-          "url": "https://www.sbs.com.au/news/article/nsw-justice-system-hit-with-spate-of-cyber-attacks/a7txodj3r"
-        },
-        {
-          "title": "NSW Police statement",
-          "url": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwMjcxLmh0bWwmYWxsPTE%3D"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-16",
-          "text": "Community and GunSafe portals suspended as precaution. Supplier data appears insurance-related; no evidence core police records accessed.",
-          "sources": [
-            {
-              "title": "SBS",
-              "url": "https://www.sbs.com.au/news/article/nsw-justice-system-hit-with-spate-of-cyber-attacks/a7txodj3r"
-            },
-            {
-              "title": "NSW Police statement",
-              "url": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwMjcxLmh0bWwmYWxsPTE%3D"
             }
           ]
         }
