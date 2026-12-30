@@ -1,6 +1,248 @@
 {
-  "updatedAt": "2026-12-29T09:13:55.237Z",
+  "updatedAt": "2026-12-30T09:13:00.241Z",
   "incidents": [
+    {
+      "id": "grazia-website",
+      "organisation": "Grazia website",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Cyberattack",
+      "status": "Reported",
+      "firstReported": "2026-12-30",
+      "lastUpdated": "2026-12-30",
+      "summary": "Researchers identified malicious content on the magazine website that could compromise iPhones running outdated software. Visitors accessing the site from Australia and the US were potentially exposed; the organisation has not confirmed the extent.",
+      "affected": "Potential access to device photos, messages and location information; successful device compromises and affected visitor count remain unconfirmed.",
+      "tags": [
+        "Personal information",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "ABC News, malicious code on Grazia website",
+          "url": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "ABC reported independent researchers detected malicious site content on 28–29 December. Scope, duration and successful compromise of visitors' devices are unknown.",
+          "sources": [
+            {
+              "title": "ABC News, malicious code on Grazia website",
+              "url": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bng-bank",
+      "organisation": "BNG Bank",
+      "country": "Netherlands",
+      "sector": "Finance",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-29",
+      "lastUpdated": "2026-12-29",
+      "summary": "The public-sector lender confirmed a security incident and restricted online banking to protect customer assets. Delays to municipal welfare payments have been reported; urgent payment alternatives are being arranged.",
+      "affected": "My BNG portal unavailable since 28 December, including entering and authorising payments. Data theft, financial losses and links to other Dutch bank disruptions remain unconfirmed.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "BNG Bank, temporary access disruption and updates",
+          "url": "https://www.bngbank.nl/en/news/temporary-disruption-to-my-bng-access"
+        },
+        {
+          "title": "Municipality of Leeuwarden, delayed payments",
+          "url": "https://www.leeuwarden.nl/nieuws/beveiligingsprobleem-bij-bng-betalingen-gemeente-mogelijk-vertraagd/"
+        },
+        {
+          "title": "Reuters, Dutch banks restrict services",
+          "url": "https://www.reuters.com/legal/litigation/three-dutch-banks-limit-service-due-cybersecurity-threats-2026-12-29/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Bank said it did not expect normal portal availability on 30 December; municipalities reported delayed benefits and allowances.",
+          "sources": [
+            {
+              "title": "BNG Bank, temporary access disruption and updates",
+              "url": "https://www.bngbank.nl/en/news/temporary-disruption-to-my-bng-access"
+            },
+            {
+              "title": "Municipality of Leeuwarden, delayed payments",
+              "url": "https://www.leeuwarden.nl/nieuws/beveiligingsprobleem-bij-bng-betalingen-gemeente-mogelijk-vertraagd/"
+            },
+            {
+              "title": "Reuters, Dutch banks restrict services",
+              "url": "https://www.reuters.com/legal/litigation/three-dutch-banks-limit-service-due-cybersecurity-threats-2026-12-29/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-testing",
+      "organisation": "Google / Gemini testing environment",
+      "country": "Global",
+      "sector": "Technology",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2026-12-29",
+      "lastUpdated": "2026-12-29",
+      "summary": "Google confirmed unauthorised access to a standalone cloud testing environment hosting Gemini 4 Hydrogen and Carbon and theft of proprietary code. Access was blocked; normal operations continued.",
+      "affected": "Proprietary model code copied. Exact scope and whether model weights were included remain undisclosed; no signs of model tampering or access to customer, user or training data.",
+      "tags": [
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Google, unauthorised exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Google disclosed the 24–25 December intrusion and said its investigation continues, with no signs of customer-data or training-data access.",
+          "sources": [
+            {
+              "title": "Google, unauthorised exfiltration from a testing environment",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shogakukan-id",
+      "organisation": "Shogakukan / Shogakukan ID",
+      "country": "Japan",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-29",
+      "lastUpdated": "2026-12-29",
+      "summary": "Publisher confirmed unauthorised access affecting its account and related service systems. It rebuilt affected servers and restored the main ID service; investigation and notifications continue.",
+      "affected": "Approximately 2.28 million customers potentially affected, not confirmed leaked count. Names, emails and some purchase and delivery information potentially exposed; no credit card information leaked.",
+      "tags": [
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Shogakukan, official customer-data incident notice",
+          "url": "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Publisher disclosed access detected on 25 December and provisional affected population; external disclosure and final scope under investigation.",
+          "sources": [
+            {
+              "title": "Shogakukan, official customer-data incident notice",
+              "url": "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "singapore-pools",
+      "organisation": "Singapore Pools",
+      "country": "Singapore",
+      "sector": "Finance",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2026-12-29",
+      "lastUpdated": "2026-12-29",
+      "summary": "Singapore Pools confirmed unauthorised access to its separate customer identity-verification module, which was suspended. Betting operations and Singpass verification remain available.",
+      "affected": "Approximately 494,000 individuals affected: names, identification numbers, residential addresses, dates of birth, nationalities and about 500 supporting documents. No evidence betting passwords, balances or transactions compromised.",
+      "tags": [
+        "Personal information",
+        "Identity documents"
+      ],
+      "sources": [
+        {
+          "title": "Singapore Pools, customer onboarding module incident",
+          "url": "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Singapore Pools disclosed the 26 December incident, identified the affected information and planned email notification for 30 December.",
+          "sources": [
+            {
+              "title": "Singapore Pools, customer onboarding module incident",
+              "url": "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "france-cadastre-december",
+      "organisation": "France Directorate General of Public Finances / Cadastre",
+      "country": "France",
+      "sector": "Government",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-28",
+      "lastUpdated": "2026-12-29",
+      "summary": "France confirmed data theft from the national cadastral consultation service. The affected portal was shut down on 24 December; main public finance accounts and contents are not affected.",
+      "affected": "Cadastral portal user accounts and property, parcel and owner data. A reported claim of 81 million records, including 35 million individual identifiers and about 3.5 million legal-entity identifiers, is unverified and does not establish unique people affected.",
+      "tags": [
+        "Personal information",
+        "Credentials",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "French tax authority, cadastral service intrusion",
+          "url": "https://www.impots.gouv.fr/actualite/acces-illegitimes-au-service-de-consultation-du-plan-cadastral"
+        },
+        {
+          "title": "AFP, alleged scale of cadastral theft",
+          "url": "https://www.arabnews.pk/world/data-of-millions-of-france-property-owners-stolen-in-cyberattack-specialized-site-3011430"
+        },
+        {
+          "title": "Ouest-France / AFP, tax authority cadastral cyberattack disclosure",
+          "url": "https://www.ouest-france.fr/societe/cyberattaque/le-service-de-consultation-du-plan-cadastral-victime-dune-cyberattaque-et-dun-vol-de-donnees-annonce-le-ministere-de-leconomie-8947b81c-02fa-11f2-8655-5e6c9321deed"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Official notice confirms cadastral data theft and continuing investigation; AFP reported an unverified claim of 81 million records. No confirmed count of affected people.",
+          "sources": [
+            {
+              "title": "French tax authority, cadastral service intrusion",
+              "url": "https://www.impots.gouv.fr/actualite/acces-illegitimes-au-service-de-consultation-du-plan-cadastral"
+            },
+            {
+              "title": "AFP, alleged scale of cadastral theft",
+              "url": "https://www.arabnews.pk/world/data-of-millions-of-france-property-owners-stolen-in-cyberattack-specialized-site-3011430"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Economy ministry disclosed an intrusion and data theft on 23–24 December; portal was taken offline.",
+          "sources": [
+            {
+              "title": "Ouest-France / AFP, tax authority cadastral cyberattack disclosure",
+              "url": "https://www.ouest-france.fr/societe/cyberattaque/le-service-de-consultation-du-plan-cadastral-victime-dune-cyberattaque-et-dun-vol-de-donnees-annonce-le-ministere-de-leconomie-8947b81c-02fa-11f2-8655-5e6c9321deed"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "india-banking-sector-december",
       "organisation": "Indian banking sector (December incident wave)",
@@ -110,6 +352,105 @@
             {
               "title": "Huntress, Synnex Australia incident advisory",
               "url": "https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electrolux-australia",
+      "organisation": "Electrolux Australia / Westinghouse / AEG / BeefEater / Unilux",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Cyberattack",
+      "status": "Restored",
+      "firstReported": "2026-12-25",
+      "lastUpdated": "2026-12-29",
+      "summary": "Five online stores resumed normal checkout after unauthorised payment-page activity. Electrolux expects substantially fewer affected consumers than the initial 18,000 estimate and has contacted customers identified as potentially affected.",
+      "affected": "Contact and payment-card information entered on spare-parts and accessories sites between 1 September and 25 December potentially exposed; no indication of card compromise for PayPal, Apple Pay or Google Pay transactions. Revised affected count and actual theft remain unconfirmed.",
+      "tags": [
+        "Financial information",
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "ABC News, Electrolux Australian websites investigation",
+          "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+        },
+        {
+          "title": "Reuters, Electrolux estimates potential consumer impact",
+          "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
+        },
+        {
+          "title": "Guardian, Electrolux and Bunnings updates",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+        },
+        {
+          "title": "AAP, Electrolux restores Australian online shops",
+          "url": "https://aapnews.aap.com.au/news/no-evidence-homeware-brand-compromised-in-card-skim"
+        },
+        {
+          "title": "The Next Web, Electrolux expects fewer affected consumers",
+          "url": "https://thenextweb.com/news/electrolux-card-skimmer-australia-shops-fewer-than-18000"
+        },
+        {
+          "title": "Electrolux Australia, data breach updates",
+          "url": "https://www.electrolux.com.au/databreach/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Electrolux said identified potentially affected customers had been contacted; no indication of card-data compromise for digital-wallet payments.",
+          "sources": [
+            {
+              "title": "Electrolux Australia, data breach updates",
+              "url": "https://www.electrolux.com.au/databreach/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Electrolux told Bloomberg it expects substantially fewer consumers than originally estimated; no replacement count provided and potential card exposure remains.",
+          "sources": [
+            {
+              "title": "The Next Web, Electrolux expects fewer affected consumers",
+              "url": "https://thenextweb.com/news/electrolux-card-skimmer-australia-shops-fewer-than-18000"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Company estimates approximately 18,000 consumers may be affected, with potentially exposed card and contact information. Third-party supplier access was implicated; consumer notifications planned.",
+          "sources": [
+            {
+              "title": "Reuters, Electrolux estimates potential consumer impact",
+              "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
+            },
+            {
+              "title": "Guardian, Electrolux and Bunnings updates",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "All stores and payment services repaired and resumed. Electrolux identified potential exposure period as 1 September–25 December.",
+          "sources": [
+            {
+              "title": "AAP, Electrolux restores Australian online shops",
+              "url": "https://aapnews.aap.com.au/news/no-evidence-homeware-brand-compromised-in-card-skim"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "text": "ABC reported independent confirmation of malicious checkout activity across the five brands; Electrolux confirmed the investigation and payment suspension.",
+          "sources": [
+            {
+              "title": "ABC News, Electrolux Australian websites investigation",
+              "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
             }
           ]
         }
@@ -371,6 +712,68 @@
       ]
     },
     {
+      "id": "wyoming-state-december",
+      "organisation": "State of Wyoming",
+      "country": "United States",
+      "sector": "Government",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-12-20",
+      "lastUpdated": "2026-12-29",
+      "summary": "Cyber incidents affecting several state web applications prompted a 28 December state of emergency and deployment of National Guard cyber personnel. State officials reported some personal information was stolen; recovery ongoing.",
+      "affected": "Some state employee and public personal information; fields and count unknown. Selected governor, health and business-filing portals unavailable; alternative filing processes available.",
+      "tags": [
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Wyoming Enterprise Technology Services, incident updates",
+          "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+        },
+        {
+          "title": "Wyoming Public Media, state of emergency declared",
+          "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+        },
+        {
+          "title": "Wyoming Governor, initial disclosure",
+          "url": "https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Official update said containment was complete and recovery and investigation were progressing.",
+          "sources": [
+            {
+              "title": "Wyoming Enterprise Technology Services, incident updates",
+              "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "text": "State emergency declared and officials confirmed some personal information taken from members of the public and state employees; no count or detailed scope released.",
+          "sources": [
+            {
+              "title": "Wyoming Public Media, state of emergency declared",
+              "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Governor disclosed unauthorised activity on state web servers and precautionary service restrictions; no indication of theft was known initially.",
+          "sources": [
+            {
+              "title": "Wyoming Governor, initial disclosure",
+              "url": "https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "citrix-endpoint-management-cloud",
       "organisation": "Citrix Endpoint Management cloud",
       "country": "Global",
@@ -416,6 +819,40 @@
             {
               "title": "Citrix, XenMobile customer-hosted server security advisory",
               "url": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phoenix-contact",
+      "organisation": "Phoenix Contact",
+      "country": "Germany",
+      "sector": "Manufacturing",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-28",
+      "lastUpdated": "2026-12-28",
+      "summary": "Industrial technology supplier confirmed theft of data during a cyberattack and took affected IT systems offline to protect operations. The scope is being investigated.",
+      "affected": "Exact data types and affected count unknown; no indication critical business data was stolen. IT services restricted.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Phoenix Contact, IT security incident",
+          "url": "https://www.phoenixcontact.com/en-us/events-and-news/news/it-security-incident-at-phoenix-contact"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-28",
+          "text": "Phoenix Contact confirmed stolen data and continuing internal and external investigation.",
+          "sources": [
+            {
+              "title": "Phoenix Contact, IT security incident",
+              "url": "https://www.phoenixcontact.com/en-us/events-and-news/news/it-security-incident-at-phoenix-contact"
             }
           ]
         }
@@ -546,91 +983,6 @@
             {
               "title": "University of Queensland, Learn.UQ and Essentials outage",
               "url": "https://status.its.uq.edu.au/issues/20101/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "electrolux-australia",
-      "organisation": "Electrolux Australia / Westinghouse / AEG / BeefEater / Unilux",
-      "country": "Australia",
-      "sector": "Retail",
-      "type": "Cyberattack",
-      "status": "Restored",
-      "firstReported": "2026-12-25",
-      "lastUpdated": "2026-12-28",
-      "summary": "Five Australian online stores resumed normal checkout after unauthorised payment-page activity. Electrolux now expects the number affected will be significantly below its initial 18,000 estimate; no revised figure released.",
-      "affected": "Contact and card information entered between 1 September and 25 December may have been captured. Actual theft, misuse and affected count remain unconfirmed; no evidence of core system or database compromise.",
-      "tags": [
-        "Financial information",
-        "Personal information",
-        "Service disruption"
-      ],
-      "sources": [
-        {
-          "title": "ABC News, Electrolux Australian websites investigation",
-          "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
-        },
-        {
-          "title": "Reuters, Electrolux estimates potential consumer impact",
-          "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
-        },
-        {
-          "title": "Guardian, Electrolux and Bunnings updates",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
-        },
-        {
-          "title": "AAP, Electrolux restores Australian online shops",
-          "url": "https://aapnews.aap.com.au/news/no-evidence-homeware-brand-compromised-in-card-skim"
-        },
-        {
-          "title": "The Next Web, Electrolux expects fewer affected consumers",
-          "url": "https://thenextweb.com/news/electrolux-card-skimmer-australia-shops-fewer-than-18000"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-28",
-          "text": "Electrolux told Bloomberg it expects substantially fewer consumers than originally estimated; no replacement count provided and potential card exposure remains.",
-          "sources": [
-            {
-              "title": "The Next Web, Electrolux expects fewer affected consumers",
-              "url": "https://thenextweb.com/news/electrolux-card-skimmer-australia-shops-fewer-than-18000"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-27",
-          "text": "Company estimates approximately 18,000 consumers may be affected, with potentially exposed card and contact information. Third-party supplier access was implicated; consumer notifications planned.",
-          "sources": [
-            {
-              "title": "Reuters, Electrolux estimates potential consumer impact",
-              "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
-            },
-            {
-              "title": "Guardian, Electrolux and Bunnings updates",
-              "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-26",
-          "text": "All stores and payment services repaired and resumed. Electrolux identified potential exposure period as 1 September–25 December.",
-          "sources": [
-            {
-              "title": "AAP, Electrolux restores Australian online shops",
-              "url": "https://aapnews.aap.com.au/news/no-evidence-homeware-brand-compromised-in-card-skim"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-25",
-          "text": "ABC reported independent confirmation of malicious checkout activity across the five brands; Electrolux confirmed the investigation and payment suspension.",
-          "sources": [
-            {
-              "title": "ABC News, Electrolux Australian websites investigation",
-              "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
             }
           ]
         }
@@ -792,6 +1144,48 @@
             {
               "title": "Maybank Singapore, banking service disruption update",
               "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mistral-vibe-sandboxes",
+      "organisation": "Mistral AI / Vibe sandboxes",
+      "country": "Global",
+      "sector": "Technology",
+      "type": "Cyberattack",
+      "status": "Contained",
+      "firstReported": "2026-12-27",
+      "lastUpdated": "2026-12-27",
+      "summary": "Mistral disclosed access to a limited subset of Vibe Code and Vibe Work sandboxes from early November. The incident was contained within hours; affected users were advised to rotate stored secrets.",
+      "affected": "User code, files, session contents and credentials potentially accessed; affected count and confirmed theft scope unknown.",
+      "tags": [
+        "Credentials",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Reuters, Mistral security incident affected sandboxes",
+          "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
+        },
+        {
+          "title": "BleepingComputer, Mistral advises Vibe users to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "text": "Mistral disclosed the sandbox incident and advised affected users to rotate credentials potentially present in sandbox contents.",
+          "sources": [
+            {
+              "title": "Reuters, Mistral security incident affected sandboxes",
+              "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
+            },
+            {
+              "title": "BleepingComputer, Mistral advises Vibe users to rotate credentials",
+              "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
             }
           ]
         }
