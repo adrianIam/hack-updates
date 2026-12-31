@@ -1,6 +1,407 @@
 {
-  "updatedAt": "2026-12-30T09:13:00.241Z",
+  "updatedAt": "2026-12-31T09:42:31.558Z",
   "incidents": [
+    {
+      "id": "equifax-pepper-money",
+      "organisation": "Equifax Australia / Pepper Money",
+      "country": "Australia",
+      "sector": "Finance",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-31",
+      "lastUpdated": "2026-12-31",
+      "summary": "Equifax confirmed that a third party used lender Pepper Money's credentials to access Australian credit files for three days. Neither company identified compromise of its own systems.",
+      "affected": "Credit reports accessed; at least ten unexpected A$1,000 loan enquiries reported. Affected count and completed fraudulent loans not established.",
+      "tags": [
+        "Personal information",
+        "Financial information",
+        "Credentials"
+      ],
+      "sources": [
+        {
+          "title": "ABC News, Equifax and Pepper Money credit files",
+          "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766"
+        },
+        {
+          "title": "Brisbane Times, Equifax and Pepper Money incident",
+          "url": "https://www.brisbanetimes.com.au/business/consumer-affairs/three-day-window-fraudsters-breach-loan-provider-to-access-customers-credit-data-20261231-p61phb.html"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "Equifax disabled access, began blocking affected credit reports and notifying consumers. Pepper Money denied receiving related loan applications.",
+          "sources": [
+            {
+              "title": "ABC News, Equifax and Pepper Money credit files",
+              "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766"
+            },
+            {
+              "title": "Brisbane Times, Equifax and Pepper Money incident",
+              "url": "https://www.brisbanetimes.com.au/business/consumer-affairs/three-day-window-fraudsters-breach-loan-provider-to-access-customers-credit-data-20261231-p61phb.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zoho-customer-records",
+      "organisation": "Zoho",
+      "country": "Global",
+      "sector": "Technology",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2026-12-30",
+      "lastUpdated": "2026-12-31",
+      "summary": "Zoho confirmed copying of internal customer interaction records after employee accounts were compromised. Those accounts were secured and affected customers are being notified.",
+      "affected": "Contact/company details, subscriptions, invoices, contracts and support correspondence may be involved. Customer application data, credentials, card and bank numbers reportedly unaffected; regions and count unknown.",
+      "tags": [
+        "Personal information",
+        "Financial information"
+      ],
+      "sources": [
+        {
+          "title": "Zoho, customer information security notice",
+          "url": "https://www.zoho.com/blog/general/security-notice.html"
+        },
+        {
+          "title": "Indian Express, Zoho customer records breach",
+          "url": "https://indianexpress.com/article/technology/tech-news-technology/zoho-data-breach-hackers-customer-records-11027843/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "Zoho updated the notice to clarify that compromised employees lacked access to customer application data and that US law enforcement was notified.",
+          "sources": [
+            {
+              "title": "Zoho, customer information security notice",
+              "url": "https://www.zoho.com/blog/general/security-notice.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Zoho disclosed copying of internal customer interaction records and reported securing compromised accounts.",
+          "sources": [
+            {
+              "title": "Zoho, customer information security notice",
+              "url": "https://www.zoho.com/blog/general/security-notice.html"
+            },
+            {
+              "title": "Indian Express, Zoho customer records breach",
+              "url": "https://indianexpress.com/article/technology/tech-news-technology/zoho-data-breach-hackers-customer-records-11027843/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connectwise-australia-portal",
+      "organisation": "ConnectWise Australia portal",
+      "country": "Australia",
+      "sector": "Technology",
+      "type": "Cyberattack",
+      "status": "Restored",
+      "firstReported": "2026-12-26",
+      "lastUpdated": "2026-12-31",
+      "summary": "ConnectWise again isolated its Australian portal after suspicious activity on 30 December. It reported containment and restored the portal on 31 December except the password vault.",
+      "affected": "Australian portal services disrupted twice; integration keys reset and affected partners contacted. Data theft and downstream compromise unconfirmed.",
+      "tags": [
+        "Credentials",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "ConnectWise, Australian portal security notices",
+          "url": "https://www.connectwise.com/company/trust/advisories"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "ConnectWise reported portal restoration except the password vault, reset affected integration keys and contacted partners; investigation continues.",
+          "sources": [
+            {
+              "title": "ConnectWise, Australian portal security notices",
+              "url": "https://www.connectwise.com/company/trust/advisories"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "text": "The Australian portal was again taken offline following suspicious activity.",
+          "sources": [
+            {
+              "title": "ConnectWise, Australian portal security notices",
+              "url": "https://www.connectwise.com/company/trust/advisories"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Company reported containment, restoration of the affected database and portal, and precautionary reset of affected partners' integration keys.",
+          "sources": [
+            {
+              "title": "ConnectWise, Australian portal security notices",
+              "url": "https://www.connectwise.com/company/trust/advisories"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "ConnectWise reported suspicious activity on Australian database servers and suspended the Australian portal pending investigation.",
+          "sources": [
+            {
+              "title": "ConnectWise, Australian portal security notices",
+              "url": "https://www.connectwise.com/company/trust/advisories"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "woolworths-nz",
+      "organisation": "Woolworths New Zealand",
+      "country": "New Zealand",
+      "sector": "Retail",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-18",
+      "lastUpdated": "2026-12-31",
+      "summary": "The second attack affected NZ Everyday Rewards systems. Woolworths subsequently estimated NZ$90 million New Zealand Food sales impact from the group incidents.",
+      "affected": "Names, contacts, birth dates potentially exposed; passwords and payment details not believed accessed. Estimated NZ$90 million in lost sales from 8–30 December, not money stolen.",
+      "tags": [
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "1News",
+          "url": "https://www.1news.co.nz/2026/12/18/woolworths-cyber-attack-nz-customer-data-may-have-been-exposed/"
+        },
+        {
+          "title": "Woolworths, 31 December ASX cyber incident update",
+          "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf#page=2"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "Group market update estimated NZ$90 million lost sales for New Zealand Food. No revised NZ customer-data count disclosed.",
+          "sources": [
+            {
+              "title": "Woolworths, 31 December ASX cyber incident update",
+              "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Second attack separately affected NZ Everyday Rewards systems. Names, contacts and birth dates potentially exposed; passwords and payment details not believed accessed.",
+          "sources": [
+            {
+              "title": "1News",
+              "url": "https://www.1news.co.nz/2026/12/18/woolworths-cyber-attack-nz-customer-data-may-have-been-exposed/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commsec-au10tix",
+      "organisation": "CommSec / AU10TIX",
+      "country": "Australia",
+      "sector": "Finance",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-05",
+      "lastUpdated": "2026-12-31",
+      "summary": "CommSec notified some international trading clients of identity document theft from verification provider AU10TIX. The supplier reports securing the vulnerability.",
+      "affected": "Passports, driver licences and selfie images copied; affected CommSec client count unknown. Other AU10TIX customers were affected internationally.",
+      "tags": [
+        "Personal information",
+        "Identity documents"
+      ],
+      "sources": [
+        {
+          "title": "ABC News, CommSec client ID theft",
+          "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"
+        },
+        {
+          "title": "AU10TIX, security incident update",
+          "url": "https://www.au10tix.com/blog/security-incident-update/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "CommSec notified affected international trading clients this week; its own systems were not identified as compromised.",
+          "sources": [
+            {
+              "title": "ABC News, CommSec client ID theft",
+              "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "text": "AU10TIX disclosed unauthorised access affecting several client organisations, discovered 25 November. It fixed the vulnerability within hours and commissioned independent forensic validation.",
+          "sources": [
+            {
+              "title": "AU10TIX, security incident update",
+              "url": "https://www.au10tix.com/blog/security-incident-update/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "woolworths-au",
+      "organisation": "Woolworths Australia",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Cyberattack",
+      "status": "Contained",
+      "firstReported": "2026-12-04",
+      "lastUpdated": "2026-12-31",
+      "summary": "Woolworths estimated about A$1 billion in group sales lost between 8 and 30 December from two attacks. Core operational systems are functioning; Australian online shopping expected to return by end January.",
+      "affected": "Estimated sales impact A$860 million Australian Food and A$80 million BIG W, not theft or profit loss. Website browsing, prices and specials restored; online shopping still offline. Earlier accessed database held about 14 million records, not confirmed affected count.",
+      "tags": [
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "ASX notice",
+          "url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077gx3xp5414tp.pdf"
+        },
+        {
+          "title": "ABC",
+          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270"
+        },
+        {
+          "title": "Woolworths update",
+          "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/21-december-update-on-woolworths-australia.html"
+        },
+        {
+          "title": "Woolworths service update",
+          "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html"
+        },
+        {
+          "title": "Guardian reporting",
+          "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
+        },
+        {
+          "title": "Woolworths update",
+          "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/16-december-asx-announcement.pdf#page=2"
+        },
+        {
+          "title": "announcements.asx.com.au",
+          "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vcyp89z1rc9.pdf"
+        },
+        {
+          "title": "Woolworths ASX announcement on the second incident",
+          "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf#page=2"
+        },
+        {
+          "title": "Woolworths, 31 December ASX cyber incident update",
+          "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf#page=2"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "ASX update reported about A$1 billion group sales impact from 8–30 December. Warehouse, enterprise and operational cloud systems restored; website browsing resumed, full online shopping expected by end January.",
+          "sources": [
+            {
+              "title": "Woolworths, 31 December ASX cyber incident update",
+              "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Distribution recovery underway; online shopping not restored. Two attacks disrupted supply and online shopping. Database contained about 14 million records (not a confirmed affected count); in-store rewards restored.",
+          "sources": [
+            {
+              "title": "ASX notice",
+              "url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077gx3xp5414tp.pdf"
+            },
+            {
+              "title": "ABC",
+              "url": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270"
+            },
+            {
+              "title": "Woolworths update",
+              "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/21-december-update-on-woolworths-australia.html"
+            },
+            {
+              "title": "Woolworths service update",
+              "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html"
+            },
+            {
+              "title": "Guardian reporting",
+              "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
+            },
+            {
+              "title": "Woolworths update",
+              "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/16-december-asx-announcement.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Woolworths reported online services would return in stages in the new year.",
+          "sources": [
+            {
+              "title": "www.woolworthsgroup.com.au",
+              "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/16-december-asx-announcement.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Supplier Inghams withdrew its earnings forecast after disruption; not a separate Inghams breach.",
+          "sources": [
+            {
+              "title": "announcements.asx.com.au",
+              "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vcyp89z1rc9.pdf"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "text": "In-store gift card and Rewards redemption restored; online shopping still offline.",
+          "sources": [
+            {
+              "title": "www.woolworthsgroup.com.au",
+              "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Woolworths reported a second incident. It isolated systems and suspended online shopping and Everyday Rewards while stores remained open.",
+          "sources": [
+            {
+              "title": "Woolworths ASX announcement on the second incident",
+              "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Initial Australian customer database access disclosed.",
+          "sources": [
+            {
+              "title": "announcements.asx.com.au",
+              "url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077gx3xp5414tp.pdf"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "grazia-website",
       "organisation": "Grazia website",
@@ -30,6 +431,278 @@
             {
               "title": "ABC News, malicious code on Grazia website",
               "url": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rs-group",
+      "organisation": "RS Group / RS Components",
+      "country": "Global",
+      "sector": "Retail",
+      "type": "Cyberattack",
+      "status": "Contained",
+      "firstReported": "2026-12-30",
+      "lastUpdated": "2026-12-30",
+      "summary": "RS Group reported disruption in Asia-Pacific and Europe. Online stores are restored and distribution operational; remaining services may take weeks to recover.",
+      "affected": "Service disruption; Australian-specific impact and data theft unconfirmed. Potential revenue impact up to £100 million.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "RS Group, security incident market statement",
+          "url": "https://www.lse.co.uk/rns/RS1/statement-regarding-cyber-security-incident-q5a1s8i6f3apxpw.html"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "RS Group disclosed containment, phased recovery and estimated revenue effects in a market announcement.",
+          "sources": [
+            {
+              "title": "RS Group, security incident market statement",
+              "url": "https://www.lse.co.uk/rns/RS1/statement-regarding-cyber-security-incident-q5a1s8i6f3apxpw.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xchanging-italy",
+      "organisation": "Xchanging Italy / financial services clients",
+      "country": "Italy",
+      "sector": "Finance",
+      "type": "Supplier breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-30",
+      "lastUpdated": "2026-12-30",
+      "summary": "A shared IT provider breach reportedly affected about 30 financial firms, including Deutsche Bank's Italian operations and Eurizon. Regulators are investigating.",
+      "affected": "Saxo SIM confirmed current and former customer address and national ID information stolen; Eurizon reported personal investment information. Total individuals affected unknown.",
+      "tags": [
+        "Personal information",
+        "Identity documents",
+        "Financial information"
+      ],
+      "sources": [
+        {
+          "title": "Reuters, shared Italian financial IT provider cyberattack",
+          "url": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "Reuters reported the provider incident and subsequent customer notices; Saxo SIM said direct account credentials were not involved. Regulators have not confirmed the number of affected firms.",
+          "sources": [
+            {
+              "title": "Reuters, shared Italian financial IT provider cyberattack",
+              "url": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mybudget",
+      "organisation": "MyBudget",
+      "country": "Australia",
+      "sector": "Finance",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-29",
+      "lastUpdated": "2026-12-30",
+      "summary": "A cyber incident disrupted access to MyBudget's app and portal. The updated app returned; web portal remained unavailable.",
+      "affected": "MyBudget says client funds and scheduled payments are safe; personal-data exposure remains under investigation. Thousands reportedly struggled to access accounts.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "MyBudget, outage update",
+          "url": "https://www.mybudget.com.au/outage/"
+        },
+        {
+          "title": "Australian Financial Review, MyBudget disruption",
+          "url": "https://www.afr.com/companies/financial-services/cyber-incident-leaves-mybudget-clients-locked-out-for-more-than-a-week-20261230-p61pc8"
+        },
+        {
+          "title": "7NEWS, MyBudget incident confirmation",
+          "url": "https://7news.com.au/business/money/mybudget-customers-locked-out-of-finances-amid-cybercrisis-c-23355457.amp"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "MyBudget restored its updated app after security checks; portal and live messaging remained unavailable. Customers advised to update app and change password.",
+          "sources": [
+            {
+              "title": "MyBudget, outage update",
+              "url": "https://www.mybudget.com.au/outage/"
+            },
+            {
+              "title": "Australian Financial Review, MyBudget disruption",
+              "url": "https://www.afr.com/companies/financial-services/cyber-incident-leaves-mybudget-clients-locked-out-for-more-than-a-week-20261230-p61pc8"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "text": "MyBudget confirmed unusual activity detected on 20 December was cyber-related and confined to legacy client-facing services, according to subsequent reporting.",
+          "sources": [
+            {
+              "title": "7NEWS, MyBudget incident confirmation",
+              "url": "https://7news.com.au/business/money/mybudget-customers-locked-out-of-finances-amid-cybercrisis-c-23355457.amp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bank-of-valletta",
+      "organisation": "Bank of Valletta",
+      "country": "Malta",
+      "sector": "Finance",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-28",
+      "lastUpdated": "2026-12-30",
+      "summary": "Malta's largest bank suspended digital banking after suspicious activity and confirmed compromise of some customer information; essential payments partially restored.",
+      "affected": "Online banking and payments disrupted. Specific information types and affected count unknown; bank identified no unauthorised transactions or altered balances.",
+      "tags": [
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Reuters, Bank of Valletta service suspension",
+          "url": "https://www.reuters.com/technology/maltas-biggest-bank-keeps-online-services-suspended-third-day-over-cyber-fears-2026-12-30/"
+        },
+        {
+          "title": "Bank of Valletta, exchange notice",
+          "url": "https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "Reuters reported digital services remained suspended for a third day and some essential payments had resumed.",
+          "sources": [
+            {
+              "title": "Reuters, Bank of Valletta service suspension",
+              "url": "https://www.reuters.com/technology/maltas-biggest-bank-keeps-online-services-suspended-third-day-over-cyber-fears-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Bank reported suspicious activity detected on 27 December, digital banking suspension and compromise of some customer information.",
+          "sources": [
+            {
+              "title": "Bank of Valletta, exchange notice",
+              "url": "https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "access-fasttrack360",
+      "organisation": "Access Group / FastTrack360 (including Programmed)",
+      "country": "Australia",
+      "sector": "Technology",
+      "type": "Supplier breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-23",
+      "lastUpdated": "2026-12-30",
+      "summary": "Recruitment and payroll platform provider Access confirmed files were downloaded from FastTrack360 in Australia. Programmed is among the affected clients; the platform was restored.",
+      "affected": "Possible candidate and employee contact, government ID, banking, tax, payroll, health, police checks and employment records. Individual exposure and affected count unknown.",
+      "tags": [
+        "Personal information",
+        "Identity documents",
+        "Financial information",
+        "Health information"
+      ],
+      "sources": [
+        {
+          "title": "Programmed, FastTrack360 security update",
+          "url": "https://programmed.com.au/fasttrack-360-security-update/"
+        },
+        {
+          "title": "Access Software Australia, FastTrack360 cyber incident",
+          "url": "https://www.theaccessgroup.com/en-au/products/fasttrack360/cyber-incident-update/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "Programmed disclosed its supplier notified it on 22 December. It notified the OAIC and has not identified compromise of its own systems.",
+          "sources": [
+            {
+              "title": "Programmed, FastTrack360 security update",
+              "url": "https://programmed.com.au/fasttrack-360-security-update/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Access disclosed unauthorised access and copying of files, detected 17 December. It isolated and restored the platform and notified Australian and NZ privacy regulators.",
+          "sources": [
+            {
+              "title": "Access Software Australia, FastTrack360 cyber incident",
+              "url": "https://www.theaccessgroup.com/en-au/products/fasttrack360/cyber-incident-update/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oscar-health",
+      "organisation": "Oscar Health",
+      "country": "United States",
+      "sector": "Insurance",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-23",
+      "lastUpdated": "2026-12-30",
+      "summary": "Oscar Health disclosed three incidents involving member information and began notifying those affected. It is addressing fraudulent claims; services reportedly unaffected.",
+      "affected": "Potential contact details, Social Security numbers, diagnoses, treatments and claims information. SecurityWeek reported about 1.58 million affected Texans and an estimated 8.1 million nationwide; insurer has not confirmed nationwide total.",
+      "tags": [
+        "Personal information",
+        "Identity documents",
+        "Health information"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek, Oscar Health breach scale",
+          "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+        },
+        {
+          "title": "Oscar Health, data security notice",
+          "url": "https://www.hioscar.com/datasecuritynotice"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "SecurityWeek reported state-level and estimated nationwide figures; confirmed total not published by the insurer.",
+          "sources": [
+            {
+              "title": "SecurityWeek, Oscar Health breach scale",
+              "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Oscar began notifying members about three incidents and offered monitoring; fraudulent claims are being reversed.",
+          "sources": [
+            {
+              "title": "Oscar Health, data security notice",
+              "url": "https://www.hioscar.com/datasecuritynotice"
             }
           ]
         }
@@ -181,6 +854,48 @@
             {
               "title": "Singapore Pools, customer onboarding module incident",
               "url": "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "south-korea-immigration",
+      "organisation": "South Korea Ministry of Justice / immigration services",
+      "country": "South Korea",
+      "sector": "Government",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-29",
+      "lastUpdated": "2026-12-29",
+      "summary": "Justice Ministry disclosed unauthorised access involving three immigration websites, initially estimating 398,000 records.",
+      "affected": "Potential name, birth date, nationality, passport, contact and immigration details vary by service. Estimate is records, not necessarily distinct people.",
+      "tags": [
+        "Personal information",
+        "Identity documents"
+      ],
+      "sources": [
+        {
+          "title": "South Korea Ministry of Justice, immigration data notice",
+          "url": "https://www.moj.go.kr/bbs/immigration/215/613702/artclView.do"
+        },
+        {
+          "title": "Reuters, South Korean immigration records breach",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-says-398000-foreigners-personal-information-leaked-website-hacks-2026-12-29/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "text": "Ministry estimated about 12,000 travel authorisation, 352,000 visa and 34,000 residence records and said it would notify affected applicants.",
+          "sources": [
+            {
+              "title": "South Korea Ministry of Justice, immigration data notice",
+              "url": "https://www.moj.go.kr/bbs/immigration/215/613702/artclView.do"
+            },
+            {
+              "title": "Reuters, South Korean immigration records breach",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korea-says-398000-foreigners-personal-information-leaked-website-hacks-2026-12-29/"
             }
           ]
         }
@@ -774,6 +1489,57 @@
       ]
     },
     {
+      "id": "ansible-galaxy",
+      "organisation": "Ansible Galaxy / Red Hat",
+      "country": "Global",
+      "sector": "Technology",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-28",
+      "lastUpdated": "2026-12-28",
+      "summary": "The community software registry was taken offline after credentials were compromised; potential software supply-chain impact remains under investigation.",
+      "affected": "Credentials exposed; independent review of 1,026 versions found no malicious changes to reviewed installable releases, not a guarantee for all software.",
+      "tags": [
+        "Credentials",
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Ansible community, Galaxy outage",
+          "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041?page=2"
+        },
+        {
+          "title": "Lava Security, Ansible Galaxy compromise",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise"
+        },
+        {
+          "title": "StepSecurity, Ansible Galaxy review",
+          "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-28",
+          "text": "Community confirmed the registry was offline after a security incident. Independent researchers identified credential exposure and examined downloadable collections.",
+          "sources": [
+            {
+              "title": "Ansible community, Galaxy outage",
+              "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041?page=2"
+            },
+            {
+              "title": "Lava Security, Ansible Galaxy compromise",
+              "url": "https://lava.security/blog/ansible-galaxy-compromise"
+            },
+            {
+              "title": "StepSecurity, Ansible Galaxy review",
+              "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "citrix-endpoint-management-cloud",
       "organisation": "Citrix Endpoint Management cloud",
       "country": "Global",
@@ -1261,50 +2027,6 @@
             {
               "title": "BOAD, official statement on cybersecurity incident",
               "url": "https://boad.org/fr/notre-actualite/actualites/boad-communique-incident-cybersecurite-decembre-2026/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "connectwise-australia-portal",
-      "organisation": "ConnectWise Australia portal",
-      "country": "Australia",
-      "sector": "Technology",
-      "type": "Cyberattack",
-      "status": "Restored",
-      "firstReported": "2026-12-26",
-      "lastUpdated": "2026-12-27",
-      "summary": "ConnectWise took the Australian portal offline as a precaution after suspicious database activity, then contained the activity and restored service.",
-      "affected": "Australian portal and dependent services disrupted. Encrypted integration keys for a limited number of partners reset as a precaution; no evidence of downstream impact. Other regions and independent products unaffected.",
-      "tags": [
-        "Credentials",
-        "Service disruption"
-      ],
-      "sources": [
-        {
-          "title": "ConnectWise, Australian portal security notices",
-          "url": "https://www.connectwise.com/company/trust/advisories"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-27",
-          "text": "Company reported containment, restoration of the affected database and portal, and precautionary reset of affected partners' integration keys.",
-          "sources": [
-            {
-              "title": "ConnectWise, Australian portal security notices",
-              "url": "https://www.connectwise.com/company/trust/advisories"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-26",
-          "text": "ConnectWise reported suspicious activity on Australian database servers and suspended the Australian portal pending investigation.",
-          "sources": [
-            {
-              "title": "ConnectWise, Australian portal security notices",
-              "url": "https://www.connectwise.com/company/trust/advisories"
             }
           ]
         }
@@ -4092,138 +4814,6 @@
       ]
     },
     {
-      "id": "woolworths-au",
-      "organisation": "Woolworths Australia",
-      "country": "Australia",
-      "sector": "Retail",
-      "type": "Cyberattack",
-      "status": "Contained",
-      "firstReported": "2026-12-04",
-      "lastUpdated": "2026-12-22",
-      "summary": "Distribution recovery underway; online shopping not restored. Two attacks disrupted supply and online shopping.",
-      "affected": "Database contained about 14 million records (not a confirmed affected count); in-store rewards restored.",
-      "tags": [
-        "Personal information",
-        "Service disruption"
-      ],
-      "sources": [
-        {
-          "title": "ASX notice",
-          "url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077gx3xp5414tp.pdf"
-        },
-        {
-          "title": "ABC",
-          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270"
-        },
-        {
-          "title": "Woolworths update",
-          "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/21-december-update-on-woolworths-australia.html"
-        },
-        {
-          "title": "Woolworths service update",
-          "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html"
-        },
-        {
-          "title": "Guardian reporting",
-          "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
-        },
-        {
-          "title": "Woolworths update",
-          "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/16-december-asx-announcement.pdf#page=2"
-        },
-        {
-          "title": "announcements.asx.com.au",
-          "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vcyp89z1rc9.pdf"
-        },
-        {
-          "title": "Woolworths ASX announcement on the second incident",
-          "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf#page=2"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-22",
-          "text": "Distribution recovery underway; online shopping not restored. Two attacks disrupted supply and online shopping. Database contained about 14 million records (not a confirmed affected count); in-store rewards restored.",
-          "sources": [
-            {
-              "title": "ASX notice",
-              "url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077gx3xp5414tp.pdf"
-            },
-            {
-              "title": "ABC",
-              "url": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270"
-            },
-            {
-              "title": "Woolworths update",
-              "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/21-december-update-on-woolworths-australia.html"
-            },
-            {
-              "title": "Woolworths service update",
-              "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html"
-            },
-            {
-              "title": "Guardian reporting",
-              "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
-            },
-            {
-              "title": "Woolworths update",
-              "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/16-december-asx-announcement.pdf#page=2"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "text": "Woolworths reported online services would return in stages in the new year.",
-          "sources": [
-            {
-              "title": "www.woolworthsgroup.com.au",
-              "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/16-december-asx-announcement.pdf#page=2"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-15",
-          "text": "Supplier Inghams withdrew its earnings forecast after disruption; not a separate Inghams breach.",
-          "sources": [
-            {
-              "title": "announcements.asx.com.au",
-              "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vcyp89z1rc9.pdf"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "text": "In-store gift card and Rewards redemption restored; online shopping still offline.",
-          "sources": [
-            {
-              "title": "www.woolworthsgroup.com.au",
-              "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-08",
-          "text": "Woolworths reported a second incident. It isolated systems and suspended online shopping and Everyday Rewards while stores remained open.",
-          "sources": [
-            {
-              "title": "Woolworths ASX announcement on the second incident",
-              "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf#page=2"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Initial Australian customer database access disclosed.",
-          "sources": [
-            {
-              "title": "announcements.asx.com.au",
-              "url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077gx3xp5414tp.pdf"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "yazio",
       "organisation": "Yazio",
       "country": "Germany",
@@ -4721,40 +5311,6 @@
       ]
     },
     {
-      "id": "woolworths-nz",
-      "organisation": "Woolworths New Zealand",
-      "country": "New Zealand",
-      "sector": "Retail",
-      "type": "Cyberattack",
-      "status": "Investigating",
-      "firstReported": "2026-12-18",
-      "lastUpdated": "2026-12-20",
-      "summary": "Second attack separately affected NZ Everyday Rewards systems.",
-      "affected": "Names, contacts and birth dates potentially exposed; passwords and payment details not believed accessed.",
-      "tags": [
-        "Personal information",
-        "Service disruption"
-      ],
-      "sources": [
-        {
-          "title": "1News",
-          "url": "https://www.1news.co.nz/2026/12/18/woolworths-cyber-attack-nz-customer-data-may-have-been-exposed/"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-20",
-          "text": "Second attack separately affected NZ Everyday Rewards systems. Names, contacts and birth dates potentially exposed; passwords and payment details not believed accessed.",
-          "sources": [
-            {
-              "title": "1News",
-              "url": "https://www.1news.co.nz/2026/12/18/woolworths-cyber-attack-nz-customer-data-may-have-been-exposed/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "legal-aid",
       "organisation": "Legal Aid NSW",
       "country": "Australia",
@@ -5030,6 +5586,41 @@
             {
               "title": "AMP’s statement to Mortgage Professional Australia",
               "url": "https://www.mpamag.com/au/news/general/lender-data-accessed-in-simpology-cyber-incident/601576"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ohiohealth",
+      "organisation": "OhioHealth",
+      "country": "United States",
+      "sector": "Healthcare",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-18",
+      "lastUpdated": "2026-12-18",
+      "summary": "OhioHealth reported information for approximately three million patients and healthcare professionals was copied from OhioHealth and a business associate. Patient care continued.",
+      "affected": "Names, birth dates, Social Security numbers, provider names, medical record identifiers and other clinical details vary. No known misuse; notifications and identity protection offered.",
+      "tags": [
+        "Personal information",
+        "Identity documents",
+        "Health information"
+      ],
+      "sources": [
+        {
+          "title": "OhioHealth, data incident notice",
+          "url": "https://newsroom.ohiohealth.com/ohiohealth-takes-steps-to-protect-individuals-following-data-security-incident/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-18",
+          "text": "OhioHealth disclosed unauthorised access and copying in July and said it was notifying about three million people with credit monitoring and identity protection.",
+          "sources": [
+            {
+              "title": "OhioHealth, data incident notice",
+              "url": "https://newsroom.ohiohealth.com/ohiohealth-takes-steps-to-protect-individuals-following-data-security-incident/"
             }
           ]
         }
