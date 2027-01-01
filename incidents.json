@@ -1,6 +1,363 @@
 {
-  "updatedAt": "2026-12-31T09:42:31.558Z",
+  "updatedAt": "2027-01-01T09:55:11.750Z",
   "incidents": [
+    {
+      "id": "chemist-warehouse-payment-records",
+      "organisation": "Chemist Warehouse (online payment records)",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2027-01-01",
+      "lastUpdated": "2027-01-01",
+      "summary": "Retailer confirmed unauthorised access affecting about 4,300 Australian and New Zealand customers. Access was shut down 29 December and website taken offline for security work. Link to the 10 December precautionary shutdown not established.",
+      "affected": "Declined online payment records containing some personal information, last four card digits and expiry dates. No health information accessed. Affected customers to be contacted.",
+      "tags": [
+        "Personal information",
+        "Financial information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "7NEWS, Chemist Warehouse customer breach confirmation",
+          "url": "https://7news.com.au/news/cyber-security/chemist-warehouse-website-taken-offline-to-increase-security-concerns-as-wave-of-cyberattacks-hit-aussie-businesses-c-23357801"
+        },
+        {
+          "title": "Chemist Warehouse, website security maintenance",
+          "url": "https://www.chemistwarehouse.com.au/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2027-01-01",
+          "text": "Company confirmed the limited data breach in media statements; website unavailable while security is strengthened.",
+          "sources": [
+            {
+              "title": "7NEWS, Chemist Warehouse customer breach confirmation",
+              "url": "https://7news.com.au/news/cyber-security/chemist-warehouse-website-taken-offline-to-increase-security-concerns-as-wave-of-cyberattacks-hit-aussie-businesses-c-23357801"
+            },
+            {
+              "title": "Chemist Warehouse, website security maintenance",
+              "url": "https://www.chemistwarehouse.com.au/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wa-lgirs-fuelwatch",
+      "organisation": "WA LGIRS / FuelWatch",
+      "country": "Australia",
+      "sector": "Government",
+      "type": "Precautionary action",
+      "status": "Investigating",
+      "firstReported": "2027-01-01",
+      "lastUpdated": "2027-01-01",
+      "summary": "WA Department of Local Government, Industry Regulation and Safety detected cyber activity related to FuelWatch and temporarily disabled services while reviewing security.",
+      "affected": "FuelWatch, online licence renewals, forms and payments unavailable as a precaution. Data exposure not confirmed.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "WA LGIRS public release, FuelWatch and other services temporarily disabled",
+          "url": "https://www.nationaltribune.com.au/fuelwatch-website-temporarily-closed-other-lgirs-functions-disabled/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2027-01-01",
+          "text": "Department announced preventative shutdown over New Year weekend and a review before restoration.",
+          "sources": [
+            {
+              "title": "WA LGIRS public release, FuelWatch and other services temporarily disabled",
+              "url": "https://www.nationaltribune.com.au/fuelwatch-website-temporarily-closed-other-lgirs-functions-disabled/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mycar",
+      "organisation": "mycar Tyre & Auto",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2026-12-31",
+      "lastUpdated": "2027-01-01",
+      "summary": "mycar disclosed access to part of its website and online booking platform, detected 23 December and contained. It notified affected customers.",
+      "affected": "Some names, contact details, partial card numbers and expiry dates may have been accessed; no full card numbers stored or accessed. Customers booking only by telephone or in store not affected; count unknown.",
+      "tags": [
+        "Personal information",
+        "Financial information"
+      ],
+      "sources": [
+        {
+          "title": "news.com.au, mycar customer notification",
+          "url": "https://www.news.com.au/technology/online/hacking/quite-scary-partial-card-details-and-card-expiry-dates-stolen-in-mycar-data-breach/news-story/602ce96a26af89112c1559e7cdbf8d48"
+        },
+        {
+          "title": "mycar Tyre & Auto, cyber incident notice",
+          "url": "https://www.mycar.com.au/cyber-incident"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2027-01-01",
+          "text": "Reporting of the customer notification clarified partial card digits and expiry dates; number of people affected remains unknown.",
+          "sources": [
+            {
+              "title": "news.com.au, mycar customer notification",
+              "url": "https://www.news.com.au/technology/online/hacking/quite-scary-partial-card-details-and-card-expiry-dates-stolen-in-mycar-data-breach/news-story/602ce96a26af89112c1559e7cdbf8d48"
+            },
+            {
+              "title": "mycar Tyre & Auto, cyber incident notice",
+              "url": "https://www.mycar.com.au/cyber-incident"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "text": "mycar confirmed unauthorised access to part of its website and booking platform.",
+          "sources": [
+            {
+              "title": "mycar Tyre & Auto, cyber incident notice",
+              "url": "https://www.mycar.com.au/cyber-incident"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miclub-second-incident",
+      "organisation": "MiClub (second December incident)",
+      "country": "Australia",
+      "sector": "Sport",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-24",
+      "lastUpdated": "2027-01-01",
+      "summary": "Second incident on 23 December caused renewed nationwide outage. Progressive recovery planned from 4 January, administrators first; member access initially limited.",
+      "affected": "Bookings, scoring, club websites, membership and charging interrupted. Password resets required; handicap integrations remain unavailable. Additional exposure and number affected unknown.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Portsea Golf Club, MiClub incident and service updates",
+          "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+        },
+        {
+          "title": "Golf Australia, third-party club software update",
+          "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2027-01-01",
+          "text": "Portsea reported progressive restoration planned from 4 January, with password resets and restricted functionality; additional data exposure remains unconfirmed.",
+          "sources": [
+            {
+              "title": "Portsea Golf Club, MiClub incident and service updates",
+              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+            },
+            {
+              "title": "Golf Australia, third-party club software update",
+              "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Portsea Golf Club reported alternative booking and scoring arrangements; MiClub systems still unavailable and impact on Portsea member information unknown.",
+          "sources": [
+            {
+              "title": "Portsea Golf Club, MiClub incident and service updates",
+              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "MiClub confirmed outage across club systems through at least 30 December and ongoing assessment of affected data; Golf Australia confirmed separate second incident.",
+          "sources": [
+            {
+              "title": "Portsea Golf Club, MiClub incident and service updates",
+              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+            },
+            {
+              "title": "Golf Australia, third-party club software update",
+              "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Clubs reported extended access interruption following the second incident.",
+          "sources": [
+            {
+              "title": "Portsea Golf Club, MiClub incident and service updates",
+              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "golf-australia",
+      "organisation": "Golf Australia / MiClub",
+      "country": "Australia",
+      "sector": "Sport",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-22",
+      "lastUpdated": "2027-01-01",
+      "summary": "First supplier breach affected 38 clubs; third-party connections still suspended after separate second MiClub incident. Reconnection not anticipated before week of 4 January.",
+      "affected": "4,405 golfers’ names, emails, birth dates and some home addresses in first incident; no passwords or financial data identified. Handicap submissions remain disrupted.",
+      "tags": [
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Golf Australia Magazine, preliminary findings",
+          "url": "https://www.golfaustralia.com.au/golf-australia-cyber-attack"
+        },
+        {
+          "title": "Golf Australia GA CONNECT update",
+          "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+        },
+        {
+          "title": "Burleigh Golf Club handicap update",
+          "url": "https://www.burleighgolfclub.com.au/cms/2026/12/handicaps-temporarily-not-updating-to-golf-australia/"
+        },
+        {
+          "title": "Golf Australia incident update",
+          "url": "https://golf.com.au/news/ga-connect-cyber-incident-update"
+        },
+        {
+          "title": "Details",
+          "url": "https://www.ausleisure.com.au/news/golf-australia-cyber-incident-affects-4405-golfers-across-38-clubs"
+        },
+        {
+          "title": "Portsea Golf Club, MiClub incident and service updates",
+          "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+        },
+        {
+          "title": "Golf Australia, third-party club software update",
+          "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2027-01-01",
+          "text": "Portsea’s recovery timetable anticipates progressive restoration from 4 January; Golf Australia connections and handicap integration remain unavailable.",
+          "sources": [
+            {
+              "title": "Portsea Golf Club, MiClub incident and service updates",
+              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+            },
+            {
+              "title": "Golf Australia, third-party club software update",
+              "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Golf Australia confirmed a second MiClub cyber incident and continued suspension of third-party connections. The second incident's impact is being assessed separately.",
+          "sources": [
+            {
+              "title": "Golf Australia, third-party club software update",
+              "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+            },
+            {
+              "title": "Portsea Golf Club, MiClub incident and service updates",
+              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Third-party connections remain suspended; Burleigh Golf Club reported reconnection not expected before week of 4 January. Short MiClub outage resolved.",
+          "sources": [
+            {
+              "title": "Golf Australia GA CONNECT update",
+              "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+            },
+            {
+              "title": "Burleigh Golf Club handicap update",
+              "url": "https://www.burleighgolfclub.com.au/cms/2026/12/handicaps-temporarily-not-updating-to-golf-australia/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "text": "38 clubs affected by shared provider breach. 4,405 golfers: names, emails, DOB and some home addresses; no passwords or financial data.",
+          "sources": [
+            {
+              "title": "Details",
+              "url": "https://www.ausleisure.com.au/news/golf-australia-cyber-incident-affects-4405-golfers-across-38-clubs"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Preliminary findings identified records of 4,405 golfers across 38 facilities.",
+          "sources": [
+            {
+              "title": "Golf Australia Magazine, preliminary findings",
+              "url": "https://www.golfaustralia.com.au/golf-australia-cyber-attack"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "circle-health-group",
+      "organisation": "Circle Health Group",
+      "country": "United Kingdom",
+      "sector": "Healthcare",
+      "type": "Cyberattack",
+      "status": "Investigating",
+      "firstReported": "2026-12-31",
+      "lastUpdated": "2026-12-31",
+      "summary": "UK private hospital group took parts of its IT systems offline after detecting an incident on 26 December. Booking and elective care disruption reported.",
+      "affected": "Telephone, remote booking and clinical records access disrupted; patients advised to attend appointments unless contacted, NHS assisting. Data theft and affected count unconfirmed.",
+      "tags": [
+        "Service disruption",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Circle Health Group, appointments notice",
+          "url": "https://www.circlehealthgroup.co.uk/find-an-appointment?hospitalId=5a784e5e-7d54-4444-8f6f-62ff99e1c48f&treatmentId=5aa53bf8-578c-4537-8138-4ad2cddbc013"
+        },
+        {
+          "title": "The Times, Circle Health Group attack",
+          "url": "https://www.thetimes.com/uk/technology-uk/article/cyberattackers-hack-britains-biggest-private-hospital-group-n3lrqhhm6"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "Hospital group advised patients to attend appointments unless contacted; reporting described disruption and NHS assistance.",
+          "sources": [
+            {
+              "title": "Circle Health Group, appointments notice",
+              "url": "https://www.circlehealthgroup.co.uk/find-an-appointment?hospitalId=5a784e5e-7d54-4444-8f6f-62ff99e1c48f&treatmentId=5aa53bf8-578c-4537-8138-4ad2cddbc013"
+            },
+            {
+              "title": "The Times, Circle Health Group attack",
+              "url": "https://www.thetimes.com/uk/technology-uk/article/cyberattackers-hack-britains-biggest-private-hospital-group-n3lrqhhm6"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "equifax-pepper-money",
       "organisation": "Equifax Australia / Pepper Money",
@@ -39,6 +396,166 @@
             {
               "title": "Brisbane Times, Equifax and Pepper Money incident",
               "url": "https://www.brisbanetimes.com.au/business/consumer-affairs/three-day-window-fraudsters-breach-loan-provider-to-access-customers-credit-data-20261231-p61phb.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "france-titres",
+      "organisation": "France Titres (ANTS)",
+      "country": "France",
+      "sector": "Government",
+      "type": "Data breach",
+      "status": "Investigating",
+      "firstReported": "2026-12-31",
+      "lastUpdated": "2026-12-31",
+      "summary": "National identity agency confirmed compromise of data after detecting an incident on 30 December; online services suspended pending investigation.",
+      "affected": "Passport, identity card and driving licence services unavailable through at least 4 January. Personal data apparently involved; types and affected count not confirmed.",
+      "tags": [
+        "Personal information",
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "French Interior Ministry, France Titres security incident",
+          "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/france-titres-suspension-temporaire-du-site-des-services-en-ligne-a-suite-dun-incident-de-securite"
+        },
+        {
+          "title": "Reuters, France ID agency suspension",
+          "url": "https://www.reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "Interior Ministry confirmed compromise and suspended online services; Reuters reported planned suspension through Monday.",
+          "sources": [
+            {
+              "title": "French Interior Ministry, France Titres security incident",
+              "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/france-titres-suspension-temporaire-du-site-des-services-en-ligne-a-suite-dun-incident-de-securite"
+            },
+            {
+              "title": "Reuters, France ID agency suspension",
+              "url": "https://www.reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peter-alexander",
+      "organisation": "Peter Alexander",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-31",
+      "lastUpdated": "2026-12-31",
+      "summary": "Retailer confirmed unauthorised access to some Australian and New Zealand customers’ information. Affected customers were contacted by email; stores continued trading.",
+      "affected": "First names and email addresses, plus surnames and mobile numbers if provided. Passwords, birth dates, payment cards, addresses and detailed orders unaffected. Number affected and relationship to other retail incidents not established.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Peter Alexander, customer data security update",
+          "url": "https://help.peteralexander.com.au/hc/en-au/articles/51551030862733-Data-security-breach-Customer-update"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "Customer notice confirmed access to contact details and notification of affected customers.",
+          "sources": [
+            {
+              "title": "Peter Alexander, customer data security update",
+              "url": "https://help.peteralexander.com.au/hc/en-au/articles/51551030862733-Data-security-breach-Customer-update"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smiggle",
+      "organisation": "Smiggle",
+      "country": "Australia",
+      "sector": "Retail",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-31",
+      "lastUpdated": "2026-12-31",
+      "summary": "Retailer confirmed unauthorised access to some Australian and New Zealand customers’ information. Affected customers were contacted by email; stores continued trading.",
+      "affected": "First names and email addresses, plus surnames and mobile numbers if provided. Passwords, birth dates, payment cards, addresses and detailed orders unaffected. Number affected and relationship to other retail incidents not established.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Smiggle, customer data security update",
+          "url": "https://help.smiggle.com.au/hc/en-au/articles/51551246417677-Data-security-breach-Customer-update"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "Customer notice confirmed access to contact details and notification of affected customers.",
+          "sources": [
+            {
+              "title": "Smiggle, customer data security update",
+              "url": "https://help.smiggle.com.au/hc/en-au/articles/51551246417677-Data-security-breach-Customer-update"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vail-resorts",
+      "organisation": "Vail Resorts / Epic Pass",
+      "country": "United States",
+      "sector": "Travel",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-30",
+      "lastUpdated": "2026-12-31",
+      "summary": "Vail Resorts confirmed unauthorised access to part of its systems. Have I Been Pwned identified 8.9 million distinct email addresses in leaked data. Operations include Australian ski resorts.",
+      "affected": "Variable names, contact details, birth dates, family details, purchases, surveys and partial card information; some staff pay and job details. Unique email count is not a confirmed count of people or Australian customers.",
+      "tags": [
+        "Personal information",
+        "Financial information"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer, Vail Resorts breach scope",
+          "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+        },
+        {
+          "title": "Have I Been Pwned, Vail Resorts breach",
+          "url": "https://haveibeenpwned.com/Breach/Vail"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "Reporting corroborated the email-address count and Australian resort operations; company reported containment and law enforcement notification.",
+          "sources": [
+            {
+              "title": "BleepingComputer, Vail Resorts breach scope",
+              "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+            },
+            {
+              "title": "Have I Been Pwned, Vail Resorts breach",
+              "url": "https://haveibeenpwned.com/Breach/Vail"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Have I Been Pwned added the breach, identifying 8.9 million unique emails.",
+          "sources": [
+            {
+              "title": "Have I Been Pwned, Vail Resorts breach",
+              "url": "https://haveibeenpwned.com/Breach/Vail"
             }
           ]
         }
@@ -91,6 +608,53 @@
             {
               "title": "Indian Express, Zoho customer records breach",
               "url": "https://indianexpress.com/article/technology/tech-news-technology/zoho-data-breach-hackers-customer-records-11027843/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cse-italian-banks",
+      "organisation": "CSE / Italian banking consortium",
+      "country": "Italy",
+      "sector": "Finance",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-12-28",
+      "lastUpdated": "2026-12-31",
+      "summary": "Italian banking IT consortium confirmed a Christmas-period attack and suspended internet banking services for extraordinary preventive maintenance through 4 January.",
+      "affected": "Consortium serves 223 banks and around five million online users, not a count of confirmed compromised customers. Digital services disrupted; no confirmed theft of customer data or funds.",
+      "tags": [
+        "Service disruption"
+      ],
+      "sources": [
+        {
+          "title": "Reuters, CSE online services suspension",
+          "url": "https://www.reuters.com/legal/litigation/italian-banking-it-provider-cse-suspend-online-services-2026-12-31/"
+        },
+        {
+          "title": "Quotidiano Nazionale, CSE chief executive interview",
+          "url": "https://www.quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "Reuters reported multi-day planned online service shutdown through 4 January following the earlier attack.",
+          "sources": [
+            {
+              "title": "Reuters, CSE online services suspension",
+              "url": "https://www.reuters.com/legal/litigation/italian-banking-it-provider-cse-suspend-online-services-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Chief executive confirmed attack and precautionary blocking of online banking and apps.",
+          "sources": [
+            {
+              "title": "Quotidiano Nazionale, CSE chief executive interview",
+              "url": "https://www.quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g"
             }
           ]
         }
@@ -161,6 +725,50 @@
       ]
     },
     {
+      "id": "amana-living",
+      "organisation": "Amana Living",
+      "country": "Australia",
+      "sector": "Healthcare",
+      "type": "Data breach",
+      "status": "Contained",
+      "firstReported": "2026-12-18",
+      "lastUpdated": "2026-12-31",
+      "summary": "Aged care provider disclosed unauthorised access to a computer system on 11 December and limited copying. All identified affected people had been sent letters by 30 December.",
+      "affected": "Information types and number affected not specified; no banking details compromised. ASD and OAIC notified.",
+      "tags": [
+        "Personal information",
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Amana Living, cyber security incident notice",
+          "url": "https://www.amanaliving.com.au/about-us/news-and-events/cyber-security-incident"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "Organisation reported limited copying and letters sent to all identified affected individuals by 30 December.",
+          "sources": [
+            {
+              "title": "Amana Living, cyber security incident notice",
+              "url": "https://www.amanaliving.com.au/about-us/news-and-events/cyber-security-incident"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Organisation announced a cyber incident discovered 11 December.",
+          "sources": [
+            {
+              "title": "Amana Living, cyber security incident notice",
+              "url": "https://www.amanaliving.com.au/about-us/news-and-events/cyber-security-incident"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "woolworths-nz",
       "organisation": "Woolworths New Zealand",
       "country": "New Zealand",
@@ -203,6 +811,121 @@
             {
               "title": "1News",
               "url": "https://www.1news.co.nz/2026/12/18/woolworths-cyber-attack-nz-customer-data-may-have-been-exposed/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unions",
+      "organisation": "CPSU / Professionals Australia / MEAA / NTEU",
+      "country": "Australia",
+      "sector": "Nonprofit",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-17",
+      "lastUpdated": "2026-12-31",
+      "summary": "Shared union software provider incident affected multiple unions; NTEU reported restoration of its portal on 31 December while investigation continued.",
+      "affected": "Some membership contact details and possible internal documents affected depending on union. CPSU reported names, phones and email addresses, not membership system or financial details/passwords; NTEU member exposure not confirmed. Count unknown.",
+      "tags": [
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Community and Public Sector Union",
+          "url": "https://www.cpsu.org.au/CPSU/Content/Info_pages/Cyber_incident_affecting_the_CPSU.aspx"
+        },
+        {
+          "title": "Professionals Australia",
+          "url": "https://www.cyberdaily.au/security/14603-exclusive-stem-union-professionals-australia-informs-members-of-data-breach"
+        },
+        {
+          "title": "NTEU, cyber incident FAQ",
+          "url": "https://www.nteu.au/NTEU/FAQs/Cyber_Incident.aspx"
+        },
+        {
+          "title": "Cyber Daily, MEAA shared provider incident",
+          "url": "https://www.cyberdaily.au/security/14601-exclusive-meaa-confirms-cyber-incident-impacting-technology-provider-some-member-"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "NTEU restored its portal and said its own systems were not breached; MEAA also confirmed a supplier incident. Member exposure under assessment.",
+          "sources": [
+            {
+              "title": "NTEU, cyber incident FAQ",
+              "url": "https://www.nteu.au/NTEU/FAQs/Cyber_Incident.aspx"
+            },
+            {
+              "title": "Cyber Daily, MEAA shared provider incident",
+              "url": "https://www.cyberdaily.au/security/14601-exclusive-meaa-confirms-cyber-incident-impacting-technology-provider-some-member-"
+            },
+            {
+              "title": "Community and Public Sector Union",
+              "url": "https://www.cpsu.org.au/CPSU/Content/Info_pages/Cyber_incident_affecting_the_CPSU.aspx"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Shared union software provider incident. Mostly contacts; some internal documents may have been downloaded. Count unknown.",
+          "sources": [
+            {
+              "title": "Community and Public Sector Union",
+              "url": "https://www.cpsu.org.au/CPSU/Content/Info_pages/Cyber_incident_affecting_the_CPSU.aspx"
+            },
+            {
+              "title": "Professionals Australia",
+              "url": "https://www.cyberdaily.au/security/14603-exclusive-stem-union-professionals-australia-informs-members-of-data-breach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legal-aid",
+      "organisation": "Legal Aid NSW",
+      "country": "Australia",
+      "sector": "Government",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-16",
+      "lastUpdated": "2026-12-31",
+      "summary": "NSW Police advised Legal Aid NSW that illegally accessed documents were published online. The agency continues to notify identified affected people.",
+      "affected": "Some records contained bank details; the number of affected people and extent of public exposure remain unknown.",
+      "tags": [
+        "Financial information",
+        "Personal information"
+      ],
+      "sources": [
+        {
+          "title": "Official notice",
+          "url": "https://www.legalaid.nsw.gov.au/about-us/news/other-news/cyber-security-incident-december-2026"
+        },
+        {
+          "title": "Legal Aid NSW, cyber incident update",
+          "url": "https://www.legalaid.nsw.gov.au/about-us/news/other-news/cyber-security-incident-december-2026"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "Agency confirmed police advice that accessed documents had been published; notification of identified affected people continues.",
+          "sources": [
+            {
+              "title": "Legal Aid NSW, cyber incident update",
+              "url": "https://www.legalaid.nsw.gov.au/about-us/news/other-news/cyber-security-incident-december-2026"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Review found some accessed documents contained bank details. Number affected unknown.",
+          "sources": [
+            {
+              "title": "Official notice",
+              "url": "https://www.legalaid.nsw.gov.au/about-us/news/other-news/cyber-security-incident-december-2026"
             }
           ]
         }
@@ -403,6 +1126,88 @@
       ]
     },
     {
+      "id": "hong-kong-adventist-hospitals",
+      "organisation": "Hong Kong Adventist Hospital (Stubbs Road / Tsuen Wan)",
+      "country": "Hong Kong",
+      "sector": "Healthcare",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-02",
+      "lastUpdated": "2026-12-31",
+      "summary": "Department of Health confirmed the incident was more extensive than initially reported and concerned medical and personal records at two branches.",
+      "affected": "About 646,600 individuals at Stubbs Road and 965,000 at Tsuen Wan; overlap unknown. Patient records leaked, including diagnostic imaging department records. Hospitals directed to isolate affected systems and protect clinical care.",
+      "tags": [
+        "Personal information",
+        "Health information",
+        "Identity documents"
+      ],
+      "sources": [
+        {
+          "title": "Hong Kong Department of Health, expanded hospital incident",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100790.htm"
+        },
+        {
+          "title": "Hong Kong government, hospital network activity probe",
+          "url": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_102329_130.html?type=ticker"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "text": "Health department confirmed expanded scope across two branches and requested detailed investigation reports.",
+          "sources": [
+            {
+              "title": "Hong Kong Department of Health, expanded hospital incident",
+              "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100790.htm"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Health Bureau suspended Stubbs Road from eHealth following unusual activity; patient records potentially compromised.",
+          "sources": [
+            {
+              "title": "Hong Kong government, hospital network activity probe",
+              "url": "https://www.news.gov.hk/eng/2026/12/20261202/20261202_102329_130.html?type=ticker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iphone-website-campaign",
+      "organisation": "Compromised websites targeting iPhones",
+      "country": "International",
+      "sector": "Technology",
+      "type": "Cyberattack",
+      "status": "Confirmed",
+      "firstReported": "2026-12-30",
+      "lastUpdated": "2026-12-30",
+      "summary": "Researchers reported malicious code on hundreds of legitimate websites, including Roll Call and government sites, targeting visitors using outdated iPhone software.",
+      "affected": "Confirmed compromise of websites; the number of successfully infected visitors and data affected is not established. Not assumed to be the same incident as Grazia.",
+      "tags": [
+        "Unknown"
+      ],
+      "sources": [
+        {
+          "title": "Nextgov, compromised sites targeting iPhone visitors",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/roll-call-and-other-us-websites-infected-code-linked-iphone-hacking-tools-research-says/418019/"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "Nextgov reported researchers’ findings of compromised legitimate websites, including roughly 20 government sites.",
+          "sources": [
+            {
+              "title": "Nextgov, compromised sites targeting iPhone visitors",
+              "url": "https://www.nextgov.com/cybersecurity/2026/12/roll-call-and-other-us-websites-infected-code-linked-iphone-hacking-tools-research-says/418019/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "grazia-website",
       "organisation": "Grazia website",
       "country": "Australia",
@@ -500,6 +1305,54 @@
             {
               "title": "Reuters, shared Italian financial IT provider cyberattack",
               "url": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baylor-scott-white",
+      "organisation": "Baylor Scott & White Health",
+      "country": "United States",
+      "sector": "Healthcare",
+      "type": "Data breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-29",
+      "lastUpdated": "2026-12-30",
+      "summary": "Healthcare system notified individuals after confirming data was obtained in November. Texas reporting cites a regulatory filing covering 7,972,996 Texans.",
+      "affected": "Demographic and Social Security information; electronic health record system and care unaffected. Nationwide total not confirmed by organisation.",
+      "tags": [
+        "Personal information",
+        "Identity documents"
+      ],
+      "sources": [
+        {
+          "title": "KXXV, Texas Attorney General filing",
+          "url": "https://www.kxxv.com/news/texas-news/nearly-8-million-texans-impacted-by-nov-2026-baylor-scott-white-data-breach"
+        },
+        {
+          "title": "Baylor Scott & White, data security notice",
+          "url": "https://www.bswhealth.com/privacy-policies-and-patient-rights/data-security"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "Texas Attorney General filing reported nearly eight million Texas residents affected.",
+          "sources": [
+            {
+              "title": "KXXV, Texas Attorney General filing",
+              "url": "https://www.kxxv.com/news/texas-news/nearly-8-million-texans-impacted-by-nov-2026-baylor-scott-white-data-breach"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Baylor issued affected-person notification letters and confirmed data was obtained in November.",
+          "sources": [
+            {
+              "title": "Baylor Scott & White, data security notice",
+              "url": "https://www.bswhealth.com/privacy-policies-and-patient-rights/data-security"
             }
           ]
         }
@@ -604,6 +1457,55 @@
             {
               "title": "Bank of Valletta, exchange notice",
               "url": "https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nhg-health-synapxe",
+      "organisation": "NHG Health / Synapxe",
+      "country": "Singapore",
+      "sector": "Healthcare",
+      "type": "Supplier breach",
+      "status": "Confirmed",
+      "firstReported": "2026-12-24",
+      "lastUpdated": "2026-12-30",
+      "summary": "Singapore healthcare group confirmed unauthorised access to about 1.1 million individuals’ information in a customer relationship management system; further review found a subset’s additional health-related data was accessed.",
+      "affected": "Names, contact and national ID details, age and administrative chronic-disease codes; about 246,000 within the original 1.1 million also had screening, exercise/weight plans or vaccination details accessed. Separate clinical records and banking/card data unaffected.",
+      "tags": [
+        "Personal information",
+        "Identity documents",
+        "Health information"
+      ],
+      "sources": [
+        {
+          "title": "Synapxe, NHG Health joint incident release",
+          "url": "https://www.synapxe.sg/media-releases/cybersecurity/cybersecurity-incident-involving-customer-relationship-management-system"
+        },
+        {
+          "title": "Synapxe, NHG Health 30 December update",
+          "url": "https://www.synapxe.sg/media-releases/cybersecurity/update-cybersecurity-incident-involving-customer-relationship-management-system"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "NHG Health and Synapxe reported additional screening and health programme information affected for about 246,000 people within the original group; notifications underway.",
+          "sources": [
+            {
+              "title": "Synapxe, NHG Health 30 December update",
+              "url": "https://www.synapxe.sg/media-releases/cybersecurity/update-cybersecurity-incident-involving-customer-relationship-management-system"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "text": "NHG Health and Synapxe disclosed the incident, detected 22 December, investigated historic access and suspended the affected survey service.",
+          "sources": [
+            {
+              "title": "Synapxe, NHG Health joint incident release",
+              "url": "https://www.synapxe.sg/media-releases/cybersecurity/cybersecurity-incident-involving-customer-relationship-management-system"
             }
           ]
         }
@@ -2087,68 +2989,6 @@
       ]
     },
     {
-      "id": "miclub-second-incident",
-      "organisation": "MiClub (second December incident)",
-      "country": "Australia",
-      "sector": "Sport",
-      "type": "Cyberattack",
-      "status": "Investigating",
-      "firstReported": "2026-12-24",
-      "lastUpdated": "2026-12-27",
-      "summary": "A second incident on 23 December led to a renewed nationwide MiClub outage; systems unavailable until at least 30 December.",
-      "affected": "Golf bookings, scoring, club websites, membership and account charging interrupted. Independent investigation continues; additional member-data exposure and affected population unknown.",
-      "tags": [
-        "Service disruption",
-        "Unknown"
-      ],
-      "sources": [
-        {
-          "title": "Portsea Golf Club, MiClub incident and service updates",
-          "url": "https://portseagolf.com.au/member-miclub-outage-update/"
-        },
-        {
-          "title": "Golf Australia, third-party club software update",
-          "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-27",
-          "text": "Portsea Golf Club reported alternative booking and scoring arrangements; MiClub systems still unavailable and impact on Portsea member information unknown.",
-          "sources": [
-            {
-              "title": "Portsea Golf Club, MiClub incident and service updates",
-              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-26",
-          "text": "MiClub confirmed outage across club systems through at least 30 December and ongoing assessment of affected data; Golf Australia confirmed separate second incident.",
-          "sources": [
-            {
-              "title": "Portsea Golf Club, MiClub incident and service updates",
-              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
-            },
-            {
-              "title": "Golf Australia, third-party club software update",
-              "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-24",
-          "text": "Clubs reported extended access interruption following the second incident.",
-          "sources": [
-            {
-              "title": "Portsea Golf Club, MiClub incident and service updates",
-              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "orlando-health",
       "organisation": "Orlando Health",
       "country": "United States",
@@ -2393,98 +3233,6 @@
             {
               "title": "HelloFresh Group, update on recent security incident",
               "url": "https://www.hellofreshgroup.com/en/newsroom/press-releases/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "golf-australia",
-      "organisation": "Golf Australia / MiClub",
-      "country": "Australia",
-      "sector": "Sport",
-      "type": "Supplier breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-22",
-      "lastUpdated": "2026-12-26",
-      "summary": "First supplier-related incident affected 38 golf clubs; third-party connections remain suspended. MiClub subsequently reported a separate second incident, recorded separately.",
-      "affected": "4,405 golfers: names, emails, dates of birth and some home addresses; no passwords or financial data identified in first incident. Third-party handicap submissions interrupted.",
-      "tags": [
-        "Personal information",
-        "Service disruption"
-      ],
-      "sources": [
-        {
-          "title": "Golf Australia Magazine, preliminary findings",
-          "url": "https://www.golfaustralia.com.au/golf-australia-cyber-attack"
-        },
-        {
-          "title": "Golf Australia GA CONNECT update",
-          "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
-        },
-        {
-          "title": "Burleigh Golf Club handicap update",
-          "url": "https://www.burleighgolfclub.com.au/cms/2026/12/handicaps-temporarily-not-updating-to-golf-australia/"
-        },
-        {
-          "title": "Golf Australia incident update",
-          "url": "https://golf.com.au/news/ga-connect-cyber-incident-update"
-        },
-        {
-          "title": "Details",
-          "url": "https://www.ausleisure.com.au/news/golf-australia-cyber-incident-affects-4405-golfers-across-38-clubs"
-        },
-        {
-          "title": "Portsea Golf Club, MiClub incident and service updates",
-          "url": "https://portseagolf.com.au/member-miclub-outage-update/"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-26",
-          "text": "Golf Australia confirmed a second MiClub cyber incident and continued suspension of third-party connections. The second incident's impact is being assessed separately.",
-          "sources": [
-            {
-              "title": "Golf Australia, third-party club software update",
-              "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
-            },
-            {
-              "title": "Portsea Golf Club, MiClub incident and service updates",
-              "url": "https://portseagolf.com.au/member-miclub-outage-update/"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "text": "Third-party connections remain suspended; Burleigh Golf Club reported reconnection not expected before week of 4 January. Short MiClub outage resolved.",
-          "sources": [
-            {
-              "title": "Golf Australia GA CONNECT update",
-              "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
-            },
-            {
-              "title": "Burleigh Golf Club handicap update",
-              "url": "https://www.burleighgolfclub.com.au/cms/2026/12/handicaps-temporarily-not-updating-to-golf-australia/"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "text": "38 clubs affected by shared provider breach. 4,405 golfers: names, emails, DOB and some home addresses; no passwords or financial data.",
-          "sources": [
-            {
-              "title": "Details",
-              "url": "https://www.ausleisure.com.au/news/golf-australia-cyber-incident-affects-4405-golfers-across-38-clubs"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-22",
-          "text": "Preliminary findings identified records of 4,405 golfers across 38 facilities.",
-          "sources": [
-            {
-              "title": "Golf Australia Magazine, preliminary findings",
-              "url": "https://www.golfaustralia.com.au/golf-australia-cyber-attack"
             }
           ]
         }
@@ -2929,41 +3677,6 @@
             {
               "title": "News.com.au, clinic statement",
               "url": "https://www.news.com.au/technology/online/hacking/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/news-story/6539c8041ea7090ac29d8f6930dedc1a"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "nhg-health-synapxe",
-      "organisation": "NHG Health / Synapxe",
-      "country": "Singapore",
-      "sector": "Healthcare",
-      "type": "Supplier breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-24",
-      "lastUpdated": "2026-12-24",
-      "summary": "Singapore healthcare group confirmed unauthorised access to information about approximately 1.1 million individuals in a customer relationship management system.",
-      "affected": "Names, contact and national ID details, age and administrative chronic-disease codes. Separate medical records and bank or payment-card data were unaffected.",
-      "tags": [
-        "Personal information",
-        "Identity documents",
-        "Health information"
-      ],
-      "sources": [
-        {
-          "title": "Synapxe, NHG Health joint incident release",
-          "url": "https://www.synapxe.sg/media-releases/cybersecurity/cybersecurity-incident-involving-customer-relationship-management-system"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-24",
-          "text": "NHG Health and Synapxe disclosed the incident, detected 22 December, investigated historic access and suspended the affected survey service.",
-          "sources": [
-            {
-              "title": "Synapxe, NHG Health joint incident release",
-              "url": "https://www.synapxe.sg/media-releases/cybersecurity/cybersecurity-incident-involving-customer-relationship-management-system"
             }
           ]
         }
@@ -5311,40 +6024,6 @@
       ]
     },
     {
-      "id": "legal-aid",
-      "organisation": "Legal Aid NSW",
-      "country": "Australia",
-      "sector": "Government",
-      "type": "Data breach",
-      "status": "Investigating",
-      "firstReported": "2026-12-16",
-      "lastUpdated": "2026-12-20",
-      "summary": "Review found some accessed documents contained bank details.",
-      "affected": "Number affected unknown.",
-      "tags": [
-        "Financial information",
-        "Personal information"
-      ],
-      "sources": [
-        {
-          "title": "Official notice",
-          "url": "https://www.legalaid.nsw.gov.au/about-us/news/other-news/cyber-security-incident-december-2026"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-20",
-          "text": "Review found some accessed documents contained bank details. Number affected unknown.",
-          "sources": [
-            {
-              "title": "Official notice",
-              "url": "https://www.legalaid.nsw.gov.au/about-us/news/other-news/cyber-security-incident-december-2026"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "aldi",
       "organisation": "Aldi Australia",
       "country": "Australia",
@@ -6022,47 +6701,6 @@
             {
               "title": "NSW Government update",
               "url": "https://www.nsw.gov.au/ministerial-releases/corrective-services-nsw-cyber-security-update"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "unions",
-      "organisation": "CPSU / Professionals Australia",
-      "country": "Australia",
-      "sector": "Nonprofit",
-      "type": "Supplier breach",
-      "status": "Confirmed",
-      "firstReported": "2026-12-17",
-      "lastUpdated": "2026-12-17",
-      "summary": "Shared union software provider incident.",
-      "affected": "Mostly contacts; some internal documents may have been downloaded. Count unknown.",
-      "tags": [
-        "Personal information"
-      ],
-      "sources": [
-        {
-          "title": "Community and Public Sector Union",
-          "url": "https://www.cpsu.org.au/CPSU/Content/Info_pages/Cyber_incident_affecting_the_CPSU.aspx"
-        },
-        {
-          "title": "Professionals Australia",
-          "url": "https://www.cyberdaily.au/security/14603-exclusive-stem-union-professionals-australia-informs-members-of-data-breach"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-17",
-          "text": "Shared union software provider incident. Mostly contacts; some internal documents may have been downloaded. Count unknown.",
-          "sources": [
-            {
-              "title": "Community and Public Sector Union",
-              "url": "https://www.cpsu.org.au/CPSU/Content/Info_pages/Cyber_incident_affecting_the_CPSU.aspx"
-            },
-            {
-              "title": "Professionals Australia",
-              "url": "https://www.cyberdaily.au/security/14603-exclusive-stem-union-professionals-australia-informs-members-of-data-breach"
             }
           ]
         }
